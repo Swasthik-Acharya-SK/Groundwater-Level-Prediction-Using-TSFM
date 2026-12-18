@@ -1,0 +1,14 @@
+Check_ID,Submission_Requirement,Status,Actual,Expected,Evidence_or_Action
+SUB_01,All required core notebooks Steps 1-11 exist cleanly without runtime errors,PASS,"present=16/16, errors=0",16/16 error-free,Step 12 notebook 12_Final_Report_Research_Paper_and_Submission_Audit.ipynb verified upon execution.
+SUB_02,"Steps 0-11 deliverables accounted for (CSV summary, 300-DPI figures, PPTX, Step 11 pack)",PASS,"s11_tables=9, s11_figs=9, pptx=True","9 tables, 9 figures, valid PPTX","Verified alongside Steps 0-10 tables, trained checkpoints, and audit logs."
+SUB_03,All ten forecasting configurations documented in Report & Paper,PASS,"summary_models=10, report=True, paper=True",10/10 documented cleanly,"Includes 3 baselines, 3 zero-shot TSFMs, Chronos-2 Global LoRA, QuantileLSTM/NHiTS/TFT."
+SUB_04,All five wells & five horizons documented in Report & Paper,PASS,"wells=True, horizons=True",True / True,"Wells=['Netherlands', 'USA', 'Sweden_1', 'Sweden_2', 'Germany'], Horizons=[7, 30, 90, 180, 365]"
+SUB_05,Final_Research_Report.md follows 30-section academic structure,PASS,30 sections,30 sections,1. Title Page through 30. References verified cleanly.
+SUB_06,Statistical & CQR findings match Step 9D & Step 10/11 authoritative CSVs,PASS,"report_nums=True, paper_nums=True",True / True,Verified exact key metrics for Chronos-2 LoRA champion & QuantileNHiTS negative case.
+SUB_07,Genuine Step 9B & Step 11 300-DPI figures embedded via valid repo-relative paths,PASS,embedded_figures=10,>= 8 figures,All referenced PNGs verified on disk under results/graphs/.
+SUB_08,Negative findings and calibration limitations preserved without concealment,PASS,neg_findings_present=True,True,"QuantileNHiTS undercoverage, Sweden_1 DL weakness, Netherlands shift, and n=12 limitations documented."
+SUB_09,README.md and PROJECT_STATUS.md synchronized with verified final results,PASS,docs_synced=True,True,No stale baseline placeholders overriding final Steps 0-11 metrics.
+SUB_10,"Defense PPTX integrity verified (19 slides, zero corrupt zip entries)",PASS,"slides=19, corrupt=None","slides=19, corrupt=None",17 genuine 300-DPI PNG figures embedded natively.
+SUB_11,References verified against actual repo sources without fabricated DOIs/venues,WARN,"total=7, verified=2, manual_bib_required=5",Zero fabricated citations; complete external DOIs before external journal submission,"External primary PDFs [1-5], CQR, LSTM, N-HiTS, TFT flagged honestly for manual bib lookup."
+SUB_12,Institutional BCS586 DOCX/PDF export & Faculty Guide approval check,WARN,Markdown report/paper ready; Word/PDF certificate & signature offline,Advisor sign-off prior to bound/portal submission,User action required: export Final_Research_Report.md to SMVITM template & collect Dr. Surajit Deb Barma's review.
+SUB_13,Upstream Steps 0-11 CSVs remain cryptographically unmodified,PASS,5/5 unchanged,5/5 unchanged,Changed: none

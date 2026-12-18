@@ -1,0 +1,21 @@
+Evaluation_Split,Model,Family,Expected_Targets,Model_Rows_Loaded,Matched_Valid_Rows,Missing_Rows,Coverage_Pct,Duplicate_Keys,Extra_Keys,NonFinite_Point_Preds,NonFinite_Quantiles,Target_Date_Mismatches,Matched_Actual_Date_Mismatches,NonObserved_Target_Rows,Max_Actual_Abs_Diff,Raw_Quantile_Crossings,Parity_Status
+Test,Persistence,Baseline,1105,1105,1105,0,100.0,0,0,0,0,0,0,0,0.0,0,PASS
+Test,Seasonal Naive,Baseline,1105,1105,1105,0,100.0,0,0,0,0,0,0,0,0.0,0,PASS
+Test,Day-of-Year Climatology,Baseline,1105,1105,1105,0,100.0,0,0,0,0,0,0,0,0.0,0,PASS
+Test,TimesFM 2.5 (200M),Zero-Shot TSFM,1105,1105,1105,0,100.0,0,0,0,0,0,0,0,0.0,0,PASS
+Test,Chronos-2 Zero-Shot,Zero-Shot TSFM,1105,1105,1105,0,100.0,0,0,0,0,0,0,0,0.0,1,PASS
+Test,Moirai 1.1-R Base,Zero-Shot TSFM,1105,1105,1105,0,100.0,0,0,0,0,0,0,0,0.0,0,PASS
+Test,Chronos-2 Global LoRA,Fine-Tuned TSFM,1105,1105,1105,0,100.0,0,0,0,0,0,0,0,0.0,0,PASS
+Test,QuantileLSTM,Local DL,1105,1105,1105,0,100.0,0,0,0,0,0,0,0,0.0,0,PASS
+Test,QuantileNHiTS,Local DL,1105,1105,1105,0,100.0,0,0,0,0,0,0,0,0.0,0,PASS
+Test,QuantileTFT,Local DL,1105,1105,1105,0,100.0,0,0,0,0,0,0,0,0.0,0,PASS
+Conformal_Calibration,Persistence,Baseline,494,0,0,494,0.0,0,0,0,0,0,0,0,,0,N/A_POINT_BASELINE
+Conformal_Calibration,Seasonal Naive,Baseline,494,0,0,494,0.0,0,0,0,0,0,0,0,,0,N/A_POINT_BASELINE
+Conformal_Calibration,Day-of-Year Climatology,Baseline,494,0,0,494,0.0,0,0,0,0,0,0,0,,0,N/A_POINT_BASELINE
+Conformal_Calibration,TimesFM 2.5 (200M),Zero-Shot TSFM,494,494,494,0,100.0,0,0,0,0,0,0,0,0.0,0,PASS
+Conformal_Calibration,Chronos-2 Zero-Shot,Zero-Shot TSFM,494,494,494,0,100.0,0,0,0,0,0,0,0,0.0,0,PASS
+Conformal_Calibration,Moirai 1.1-R Base,Zero-Shot TSFM,494,494,494,0,100.0,0,0,0,0,0,0,0,0.0,0,PASS
+Conformal_Calibration,Chronos-2 Global LoRA,Fine-Tuned TSFM,494,494,494,0,100.0,0,0,0,0,0,0,0,0.0,0,PASS
+Conformal_Calibration,QuantileLSTM,Local DL,494,494,494,0,100.0,0,0,0,0,0,0,0,0.0,0,PASS
+Conformal_Calibration,QuantileNHiTS,Local DL,494,494,494,0,100.0,0,0,0,0,0,0,0,0.0,0,PASS
+Conformal_Calibration,QuantileTFT,Local DL,494,494,494,0,100.0,0,0,0,0,0,0,0,0.0,0,PASS

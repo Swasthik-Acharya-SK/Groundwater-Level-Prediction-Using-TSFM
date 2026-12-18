@@ -1,0 +1,25 @@
+Scope,Check_Name,Passed,Status,Detail
+Leakage_And_Splits,Four_Way_Chronological_Partitions_Disjoint,True,PASS,validate_finetuning_splits passed 5/5 rules
+Leakage_And_Splits,Train_Fit_Targets_Strictly_LE_Train_Fit_End,True,PASS,Audited 2619 Train_Fit windows; 0 overlap into Train_Val/Val_Conformal/Test
+Leakage_And_Splits,Train_Val_Windows_Untouched_ValConformal_And_Test,True,PASS,Audited 258 Train_Val windows strictly <= Train_Val_End
+Leakage_And_Splits,Zero_Interpolated_Targets_Weighted_In_Loss,True,PASS,MaskedPinballLoss target mask strictly equals observed == True
+Leakage_And_Splits,Zero_Test_Predictions_Generated_In_Step7,True,PASS,step07 test prediction files on disk = 0
+QuantileLSTM,Architecture_And_Param_Dimensions_Match,True,PASS,"class=QuantileLSTM, params=255,874, tensors=18"
+QuantileLSTM,Reloaded_Weights_Match_Saved_Best_Checkpoint,True,PASS,max_weight_diff=0.00e+00; best_vs_last_diff=3.538e-01
+QuantileLSTM,Five_Wells_And_TrainFit_Scalers_Verified,True,PASS,"wells=5/5, scaler_exact=True, seed=42"
+QuantileLSTM,Best_Epoch_Matches_Min_TrainVal_Loss,True,PASS,"best_ep=8, min_val_loss=0.165043"
+QuantileLSTM,Histories_Complete_And_Finite,True,PASS,"epochs=16/16, finite=True"
+QuantileLSTM,HeldOut_TrainVal_Q10_Q90_Finite_Ordered_And_Exact,True,PASS,"shape=(258, 365, 9), min_q_diff=2.480e-02, val_loss_diff=2.05e-07"
+QuantileNHiTS,Architecture_And_Param_Dimensions_Match,True,PASS,"class=QuantileNHiTS, params=942,190, tensors=25"
+QuantileNHiTS,Reloaded_Weights_Match_Saved_Best_Checkpoint,True,PASS,max_weight_diff=0.00e+00; best_vs_last_diff=2.399e-01
+QuantileNHiTS,Five_Wells_And_TrainFit_Scalers_Verified,True,PASS,"wells=5/5, scaler_exact=True, seed=42"
+QuantileNHiTS,Best_Epoch_Matches_Min_TrainVal_Loss,True,PASS,"best_ep=3, min_val_loss=0.190442"
+QuantileNHiTS,Histories_Complete_And_Finite,True,PASS,"epochs=11/11, finite=True"
+QuantileNHiTS,HeldOut_TrainVal_Q10_Q90_Finite_Ordered_And_Exact,True,PASS,"shape=(258, 365, 9), min_q_diff=7.344e-03, val_loss_diff=2.02e-07"
+QuantileTFT,Architecture_And_Param_Dimensions_Match,True,PASS,"class=QuantileTFT, params=160,137, tensors=57"
+QuantileTFT,Reloaded_Weights_Match_Saved_Best_Checkpoint,True,PASS,max_weight_diff=0.00e+00; best_vs_last_diff=4.215e-01
+QuantileTFT,Five_Wells_And_TrainFit_Scalers_Verified,True,PASS,"wells=5/5, scaler_exact=True, seed=42"
+QuantileTFT,Best_Epoch_Matches_Min_TrainVal_Loss,True,PASS,"best_ep=1, min_val_loss=0.177685"
+QuantileTFT,Histories_Complete_And_Finite,True,PASS,"epochs=9/9, finite=True"
+QuantileTFT,HeldOut_TrainVal_Q10_Q90_Finite_Ordered_And_Exact,True,PASS,"shape=(258, 365, 9), min_q_diff=5.609e-02, val_loss_diff=7.82e-08"
+Chronos2_Global_LoRA,Colab_GPU_Artifacts_Present,False,PENDING_COLAB_GPU,Directory/artifacts missing locally (9/9 missing); Colab execution notebook notebooks/12_Chronos2_Global_LoRA_Training.ipynb awaits GPU run.

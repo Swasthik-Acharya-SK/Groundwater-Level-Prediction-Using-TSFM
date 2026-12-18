@@ -1,0 +1,11 @@
+Check_Name,Passed,Status,Detail
+Step5_Baselines_Present,True,PASS,"Baseline rows=3315 across models=['Persistence', 'Seasonal Naive', 'Day-of-Year Climatology']"
+TIMESFM_Outputs_Present,True,PASS,TimesFM 2.5 (200M) genuine prediction CSV loaded
+CHRONOS_Outputs_Present,True,PASS,Chronos-2 genuine prediction CSV loaded
+MOIRAI_Outputs_Present,True,PASS,Moirai 1.1-R Base genuine prediction CSV loaded
+Complete_All_3_TSFMs_Present,True,PASS,"3/3 genuine TSFMs available: ['timesfm', 'chronos', 'moirai']"
+No_Duplicate_Model_Targets,True,PASS,"Duplicate (Model, Well, Origin_Date, Horizon) rows=0"
+No_Missing_Or_NaN_Predictions,True,PASS,"Non-finite predictions=0; counts per model={'Chronos-2': 1105, 'Day-of-Year Climatology': 1105, 'Moirai 1.1-R Base': 1105, 'Persistence': 1105, 'Seasonal Naive': 1105, 'TimesFM 2.5 (200M)': 1105}"
+Identical_1105_Targets_Across_All_Models,True,PASS,"Models verified=6, mismatched=[]"
+Zero_Leakage_And_Observed_Targets_Only,True,PASS,"Target_Is_Observed=True, Origin_Is_Observed=True, Causal_Context=True"
+Probabilistic_Quantile_Ordering,False,WARN_CROSSING_DETECTED,Monotonicity rate=99.97% across 3315 TSFM rows

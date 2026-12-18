@@ -1,0 +1,13 @@
+Check_Name,Status,Actual,Expected,Notes
+Critical_Artifacts_Present,PASS,30/30,30/30,Missing: none
+Five_Well_Datasets_Intact,PASS,"raw=True, processed=True","raw=True, processed=True","Wells verified: ['Netherlands', 'USA', 'Sweden_1', 'Sweden_2', 'Germany']"
+All_Four_Trained_Checkpoints_Present,PASS,4/4,4/4,"QuantileLSTM, QuantileNHiTS, QuantileTFT, Chronos-2 Global LoRA"
+Step4_Rolling_Origin_Count,PASS,"Test=222, Cal_Sched=123","Test=222, Cal_Sched=123",Verified against step04_origin_schedule.csv
+Step8_Ten_Model_Test_Target_Parity,PASS,"rows=11050, models=10","rows=11050, models=10","10 models x 1,105 identical observed Test slots"
+Step9C_Calibrated_Test_Row_Parity,PASS,"rows=7735, models=7","rows=7735, models=7","7 probabilistic models x 1,105 identical observed Test slots"
+Calibrated_Quantile_Monotonicity_And_Point_Invariance,PASS,"crossings=0, max_pt_diff=0.00e+00","crossings=0, max_pt_diff<=1e-12",CQR point-forecast invariance and Chernozhukov rearrangement monotonicity
+Notebook_Zero_Error_Audit,PASS,33/33 error-free (3 legacy/superseded unexec),33/33 error-free,"Unexecuted legacy/superseded: notebooks/04_Experimental_Design.ipynb, notebooks/10_Chronos2_FineTuning.ipynb, notebooks/12_Chronos2_Global_LoRA_Training.ipynb"
+Final_Results_Summary_Shape,PASS,"{'Horizon_Wise': 50, 'Well_Wise': 50, 'Overall': 10}","{'Overall': 10, 'Horizon_Wise': 50, 'Well_Wise': 50}",Deterministic baselines keep N/A (NaN) on probabilistic metrics
+Deterministic_Baselines_NA_Preserved,PASS,na_clean=True,na_clean=True,"Persistence, Seasonal Naive, DOY Climatology explicitly N/A for conformal calibration"
+Research_Figure_Mirror_Coverage,WARN,"results/graphs=69, presentation/figures=68",All step figures mirrored,Unmirrored in presentation/figures: step07b2_dl_smoke_comparison.png
+Upstream_Step9D_Integrity,PASS,Step9D fails=0,Step9D fails=0,Step 9D upstream SHA-256 verification status preserved

@@ -1,0 +1,11 @@
+Check_Name,Scope,Passed,Status,Detail
+No_Future_Context_Leakage,Overall,True,PASS,Checked 1599 prediction rows; max(Context_End - Origin_Date) = 0 d
+Context_Bounds_And_No_Interpolated_Targets,Overall,True,PASS,"min_non_null=391d (>=365), max_len=2048d (<=2048), all_targets_observed=True"
+Correct_Forecast_Horizons,Overall,True,PASS,"Horizons present=[7, 30, 90, 180, 365], exact_lead_delta=True"
+Daily_And_Weekly_Target_Matching,Overall,True,PASS,"daily_exact_0d=True, weekly_within_±3d=True"
+Identical_Test_Targets_As_Step5,Overall,True,PASS,TSFM test rows=1105 vs Step 5 reference=1105; exact key+actual match=True
+Calibration_Strictly_Before_Test,Overall,True,PASS,"Conformal_Calibration rows=494, matched_dates<=cal_end=True, per_well_order=True"
+No_NaN_Or_Inf_Predictions,Overall,True,PASS,"Prediction_finite=True, Q10..Q90_finite=True"
+Zero_Failed_Origins,Overall,True,PASS,failed_origins=0
+Valid_Quantile_Ordering,Overall,True,PASS,Monotonicity rate=100.00% across 1599 rows
+Execution_Device_Explicitly_Verified,Overall,True,PASS,"Device='cuda:0', Checkpoint='Salesforce/moirai-1.1-R-base'"

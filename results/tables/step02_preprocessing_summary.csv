@@ -1,0 +1,6 @@
+Well,Sampling_Type,Max_Interp_Gap_Days,Cal_Daily_Rows,Cal_Observed,Cal_Interpolated,Cal_Missing,Full_Daily_Rows,Full_Observed,Full_Interpolated,Full_Missing,Boundary_Gap_Missing_Days,Full_Spikes_Flagged,Conflict_Duplicates_Flagged
+Netherlands,Daily,4,5732,5696,3,33,7637,7223,3,411,378,464,0
+USA,Daily,4,5415,5268,20,127,7246,7042,34,170,22,454,0
+Sweden_1,Weekly,7,5475,783,4692,0,7302,1044,6258,0,0,124,1
+Sweden_2,Weekly,7,5475,783,4692,0,7302,1044,6258,0,0,90,0
+Germany,Daily,4,5359,5359,0,0,7185,7185,0,0,0,632,0

@@ -1,0 +1,10 @@
+Artifact,Directory,Exists,Is_Directory,Size_Bytes,Base_Model_In_Adapter_Config,Status
+best_lora_checkpoint,C:\Users\Swasthik Acharya\.gemini\antigravity\scratch\Groundwater_TSFM_Project\models\chronos2_global_lora,True,True,4861103,amazon/chronos-2,PRESENT
+final_lora_adapter,C:\Users\Swasthik Acharya\.gemini\antigravity\scratch\Groundwater_TSFM_Project\models\chronos2_global_lora,True,True,4861103,,PRESENT
+training_config.json,C:\Users\Swasthik Acharya\.gemini\antigravity\scratch\Groundwater_TSFM_Project\models\chronos2_global_lora,True,False,1083,,PRESENT
+training_history.csv,C:\Users\Swasthik Acharya\.gemini\antigravity\scratch\Groundwater_TSFM_Project\models\chronos2_global_lora,True,False,3059,,PRESENT
+validation_history.csv,C:\Users\Swasthik Acharya\.gemini\antigravity\scratch\Groundwater_TSFM_Project\models\chronos2_global_lora,True,False,1094,,PRESENT
+execution_log.csv,C:\Users\Swasthik Acharya\.gemini\antigravity\scratch\Groundwater_TSFM_Project\models\chronos2_global_lora,True,False,805,,PRESENT
+execution_log.json,C:\Users\Swasthik Acharya\.gemini\antigravity\scratch\Groundwater_TSFM_Project\models\chronos2_global_lora,True,False,983,,PRESENT
+gpu_memory_report.json,C:\Users\Swasthik Acharya\.gemini\antigravity\scratch\Groundwater_TSFM_Project\models\chronos2_global_lora,True,False,326,,PRESENT
+validation_checks.csv,C:\Users\Swasthik Acharya\.gemini\antigravity\scratch\Groundwater_TSFM_Project\models\chronos2_global_lora,True,False,1149,,PRESENT

@@ -1,0 +1,3 @@
+Well,Dataset,Date,Occurrences,Original_Values,Spread_m,Conflict_Flag,Policy_Applied,Resolved_Head_m
+Sweden_1,full,2016-11-01,2,"[241.51, 241.51]",0.0,False,mean,241.51
+Sweden_1,full,2017-06-13,2,"[241.58, 241.32]",0.2600000000000193,True,mean,241.45

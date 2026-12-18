@@ -1,0 +1,7 @@
+Artifact,Role,Rows,Size_KB,Timestamp_UTC
+results/tables/step04_origin_schedule.csv,Canonical Conformal Schedule (Read-Only),123,46.11,2026-12-14T18:38:51.551982+00:00
+results/tables/step08_unified_conformal_predictions.csv,Unified Conformal Input (Read-Only),3458,1877.25,2026-12-14T18:38:51.551982+00:00
+results\predictions\step06_timesfm_conformal_predictions.csv,Standalone Cross-Check (TimesFM 2.5 (200M)),494,259.67,2026-12-14T18:38:51.551982+00:00
+results\predictions\step06_chronos_conformal_predictions.csv,Standalone Cross-Check (Chronos-2 Zero-Shot),494,248.27,2026-12-14T18:38:51.551982+00:00
+results\predictions\step06_moirai_conformal_predictions.csv,Standalone Cross-Check (Moirai 1.1-R Base),494,260.42,2026-12-14T18:38:51.551982+00:00
+results\predictions\step07c_chronos2_lora_conformal_predictions.csv,Standalone Cross-Check (Chronos-2 Global LoRA),494,259.89,2026-12-14T18:38:51.551982+00:00

@@ -1,0 +1,12 @@
+Check_ID,Check_Name,Passed,Status,Detail
+STEP09B_01,Calibration_Only_Input_Verified,True,PASS,All 3458 input rows strictly from Conformal_Calibration (0 Test observations touched)
+STEP09B_02,All_7_Probabilistic_Models_And_3_NA_Baselines,True,PASS,Fitted parameters for all 7 probabilistic models; 3 baselines explicitly marked N/A
+STEP09B_03,Finite_Sample_Order_Statistic_Unit_Test,True,PASS,k=ceil((n+1)(1-alpha)): n=4 alpha=0.2 -> 0.4; n=3 alpha=0.2 -> inf (edge guard verified)
+STEP09B_04,All_Three_Strategies_Evaluated,True,PASS,"Evaluated Global (n=494), Horizon_Wise (n=62..121), and Well_Horizon (n=12..25)"
+STEP09B_05,Primary_Strategy_Finite_Sample_Adequacy,True,PASS,"Primary Horizon_Wise: min_N=62, min_margin_above_k=11, all q_adj finite"
+STEP09B_06,Well_Horizon_Small_Sample_Caveat_Logged,False,WARN,"Comparator Well_Horizon has min_N=12 (k=11/12 at 80% H=365d -> 7.69% grain, Cal Width80 jumps to 1.1960 m)"
+STEP09B_07,Calibrated_Predictions_Copy_Count_3458,True,PASS,"Calibrated Conformal rows=3458 (7 x 494 = 3,458)"
+STEP09B_08,Point_Forecast_Q50_Unchanged_By_Calibration,True,PASS,Q50_Cal == Q50_Raw identically (0.00e+00 m max diff)
+STEP09B_09,Post_Calibration_Monotonicity_Enforced,True,PASS,Pre-mono crossings=44/3458 resolved via anchored envelope -> Post-mono crossings=0/3458 (max shift=0.0319 m)
+STEP09B_10,InCalibration_Finite_Sample_Coverage_Verified,True,PASS,"In-calibration empirical coverage: 80%=81.23%, 60%=61.19%, 40%=40.89%"
+STEP09B_11,Zero_Test_Data_Or_Test_Metrics_Claimed,True,PASS,allow_test_data_in_calibration=False; ZERO Test files opened in Step 9B; raw Step 8 CSVs untouched

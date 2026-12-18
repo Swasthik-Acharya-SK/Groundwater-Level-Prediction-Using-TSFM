@@ -1,0 +1,321 @@
+Scope,Model,Family,Is_Probabilistic,Well,Horizon,Scheduled_Targets,Actual_Valid_Rows,Missing_Rows,Coverage_Pct,Raw_Crossings,Min_Target_Date,Max_Target_Date,Calibration_End,Status
+Well_Horizon,Persistence,Baseline,False,Germany,7.0,25,0,25,,0,2015-01-07,2016-12-27,2016-12-31,N/A_BASELINE
+Well_Horizon,Persistence,Baseline,False,Germany,30.0,24,0,24,,0,2015-01-30,2016-12-20,2016-12-31,N/A_BASELINE
+Well_Horizon,Persistence,Baseline,False,Germany,90.0,22,0,22,,0,2015-03-31,2016-12-20,2016-12-31,N/A_BASELINE
+Well_Horizon,Persistence,Baseline,False,Germany,180.0,19,0,19,,0,2015-06-29,2016-12-20,2016-12-31,N/A_BASELINE
+Well_Horizon,Persistence,Baseline,False,Germany,365.0,13,0,13,,0,2015-12-31,2016-12-25,2016-12-31,N/A_BASELINE
+Well_Horizon,Persistence,Baseline,False,Netherlands,7.0,25,0,25,,0,2013-09-17,2015-09-07,2015-09-10,N/A_BASELINE
+Well_Horizon,Persistence,Baseline,False,Netherlands,30.0,24,0,24,,0,2013-10-10,2015-08-31,2015-09-10,N/A_BASELINE
+Well_Horizon,Persistence,Baseline,False,Netherlands,90.0,22,0,22,,0,2013-12-09,2015-08-31,2015-09-10,N/A_BASELINE
+Well_Horizon,Persistence,Baseline,False,Netherlands,180.0,19,0,19,,0,2014-03-09,2015-08-31,2015-09-10,N/A_BASELINE
+Well_Horizon,Persistence,Baseline,False,Netherlands,365.0,13,0,13,,0,2014-09-10,2015-09-05,2015-09-10,N/A_BASELINE
+Well_Horizon,Persistence,Baseline,False,Sweden_1,7.0,24,0,24,,0,2014-02-04,2015-12-22,2015-12-29,N/A_BASELINE
+Well_Horizon,Persistence,Baseline,False,Sweden_1,30.0,23,0,23,,0,2014-02-27,2015-12-17,2015-12-29,N/A_BASELINE
+Well_Horizon,Persistence,Baseline,False,Sweden_1,90.0,21,0,21,,0,2014-04-28,2015-12-14,2015-12-29,N/A_BASELINE
+Well_Horizon,Persistence,Baseline,False,Sweden_1,180.0,18,0,18,,0,2014-07-27,2015-12-13,2015-12-29,N/A_BASELINE
+Well_Horizon,Persistence,Baseline,False,Sweden_1,365.0,12,0,12,,0,2015-01-28,2015-12-23,2015-12-29,N/A_BASELINE
+Well_Horizon,Persistence,Baseline,False,Sweden_2,7.0,24,0,24,,0,2014-02-04,2015-12-22,2015-12-29,N/A_BASELINE
+Well_Horizon,Persistence,Baseline,False,Sweden_2,30.0,23,0,23,,0,2014-02-27,2015-12-17,2015-12-29,N/A_BASELINE
+Well_Horizon,Persistence,Baseline,False,Sweden_2,90.0,21,0,21,,0,2014-04-28,2015-12-14,2015-12-29,N/A_BASELINE
+Well_Horizon,Persistence,Baseline,False,Sweden_2,180.0,18,0,18,,0,2014-07-27,2015-12-13,2015-12-29,N/A_BASELINE
+Well_Horizon,Persistence,Baseline,False,Sweden_2,365.0,12,0,12,,0,2015-01-28,2015-12-23,2015-12-29,N/A_BASELINE
+Well_Horizon,Persistence,Baseline,False,USA,7.0,23,0,23,,0,2015-01-02,2016-12-19,2016-12-26,N/A_BASELINE
+Well_Horizon,Persistence,Baseline,False,USA,30.0,21,0,21,,0,2015-01-25,2016-11-15,2016-12-26,N/A_BASELINE
+Well_Horizon,Persistence,Baseline,False,USA,90.0,20,0,20,,0,2015-03-26,2016-12-11,2016-12-26,N/A_BASELINE
+Well_Horizon,Persistence,Baseline,False,USA,180.0,16,0,16,,0,2015-06-24,2016-11-15,2016-12-26,N/A_BASELINE
+Well_Horizon,Persistence,Baseline,False,USA,365.0,12,0,12,,0,2015-12-26,2016-12-20,2016-12-26,N/A_BASELINE
+Well_Horizon,Seasonal Naive,Baseline,False,Germany,7.0,25,0,25,,0,2015-01-07,2016-12-27,2016-12-31,N/A_BASELINE
+Well_Horizon,Seasonal Naive,Baseline,False,Germany,30.0,24,0,24,,0,2015-01-30,2016-12-20,2016-12-31,N/A_BASELINE
+Well_Horizon,Seasonal Naive,Baseline,False,Germany,90.0,22,0,22,,0,2015-03-31,2016-12-20,2016-12-31,N/A_BASELINE
+Well_Horizon,Seasonal Naive,Baseline,False,Germany,180.0,19,0,19,,0,2015-06-29,2016-12-20,2016-12-31,N/A_BASELINE
+Well_Horizon,Seasonal Naive,Baseline,False,Germany,365.0,13,0,13,,0,2015-12-31,2016-12-25,2016-12-31,N/A_BASELINE
+Well_Horizon,Seasonal Naive,Baseline,False,Netherlands,7.0,25,0,25,,0,2013-09-17,2015-09-07,2015-09-10,N/A_BASELINE
+Well_Horizon,Seasonal Naive,Baseline,False,Netherlands,30.0,24,0,24,,0,2013-10-10,2015-08-31,2015-09-10,N/A_BASELINE
+Well_Horizon,Seasonal Naive,Baseline,False,Netherlands,90.0,22,0,22,,0,2013-12-09,2015-08-31,2015-09-10,N/A_BASELINE
+Well_Horizon,Seasonal Naive,Baseline,False,Netherlands,180.0,19,0,19,,0,2014-03-09,2015-08-31,2015-09-10,N/A_BASELINE
+Well_Horizon,Seasonal Naive,Baseline,False,Netherlands,365.0,13,0,13,,0,2014-09-10,2015-09-05,2015-09-10,N/A_BASELINE
+Well_Horizon,Seasonal Naive,Baseline,False,Sweden_1,7.0,24,0,24,,0,2014-02-04,2015-12-22,2015-12-29,N/A_BASELINE
+Well_Horizon,Seasonal Naive,Baseline,False,Sweden_1,30.0,23,0,23,,0,2014-02-27,2015-12-17,2015-12-29,N/A_BASELINE
+Well_Horizon,Seasonal Naive,Baseline,False,Sweden_1,90.0,21,0,21,,0,2014-04-28,2015-12-14,2015-12-29,N/A_BASELINE
+Well_Horizon,Seasonal Naive,Baseline,False,Sweden_1,180.0,18,0,18,,0,2014-07-27,2015-12-13,2015-12-29,N/A_BASELINE
+Well_Horizon,Seasonal Naive,Baseline,False,Sweden_1,365.0,12,0,12,,0,2015-01-28,2015-12-23,2015-12-29,N/A_BASELINE
+Well_Horizon,Seasonal Naive,Baseline,False,Sweden_2,7.0,24,0,24,,0,2014-02-04,2015-12-22,2015-12-29,N/A_BASELINE
+Well_Horizon,Seasonal Naive,Baseline,False,Sweden_2,30.0,23,0,23,,0,2014-02-27,2015-12-17,2015-12-29,N/A_BASELINE
+Well_Horizon,Seasonal Naive,Baseline,False,Sweden_2,90.0,21,0,21,,0,2014-04-28,2015-12-14,2015-12-29,N/A_BASELINE
+Well_Horizon,Seasonal Naive,Baseline,False,Sweden_2,180.0,18,0,18,,0,2014-07-27,2015-12-13,2015-12-29,N/A_BASELINE
+Well_Horizon,Seasonal Naive,Baseline,False,Sweden_2,365.0,12,0,12,,0,2015-01-28,2015-12-23,2015-12-29,N/A_BASELINE
+Well_Horizon,Seasonal Naive,Baseline,False,USA,7.0,23,0,23,,0,2015-01-02,2016-12-19,2016-12-26,N/A_BASELINE
+Well_Horizon,Seasonal Naive,Baseline,False,USA,30.0,21,0,21,,0,2015-01-25,2016-11-15,2016-12-26,N/A_BASELINE
+Well_Horizon,Seasonal Naive,Baseline,False,USA,90.0,20,0,20,,0,2015-03-26,2016-12-11,2016-12-26,N/A_BASELINE
+Well_Horizon,Seasonal Naive,Baseline,False,USA,180.0,16,0,16,,0,2015-06-24,2016-11-15,2016-12-26,N/A_BASELINE
+Well_Horizon,Seasonal Naive,Baseline,False,USA,365.0,12,0,12,,0,2015-12-26,2016-12-20,2016-12-26,N/A_BASELINE
+Well_Horizon,Day-of-Year Climatology,Baseline,False,Germany,7.0,25,0,25,,0,2015-01-07,2016-12-27,2016-12-31,N/A_BASELINE
+Well_Horizon,Day-of-Year Climatology,Baseline,False,Germany,30.0,24,0,24,,0,2015-01-30,2016-12-20,2016-12-31,N/A_BASELINE
+Well_Horizon,Day-of-Year Climatology,Baseline,False,Germany,90.0,22,0,22,,0,2015-03-31,2016-12-20,2016-12-31,N/A_BASELINE
+Well_Horizon,Day-of-Year Climatology,Baseline,False,Germany,180.0,19,0,19,,0,2015-06-29,2016-12-20,2016-12-31,N/A_BASELINE
+Well_Horizon,Day-of-Year Climatology,Baseline,False,Germany,365.0,13,0,13,,0,2015-12-31,2016-12-25,2016-12-31,N/A_BASELINE
+Well_Horizon,Day-of-Year Climatology,Baseline,False,Netherlands,7.0,25,0,25,,0,2013-09-17,2015-09-07,2015-09-10,N/A_BASELINE
+Well_Horizon,Day-of-Year Climatology,Baseline,False,Netherlands,30.0,24,0,24,,0,2013-10-10,2015-08-31,2015-09-10,N/A_BASELINE
+Well_Horizon,Day-of-Year Climatology,Baseline,False,Netherlands,90.0,22,0,22,,0,2013-12-09,2015-08-31,2015-09-10,N/A_BASELINE
+Well_Horizon,Day-of-Year Climatology,Baseline,False,Netherlands,180.0,19,0,19,,0,2014-03-09,2015-08-31,2015-09-10,N/A_BASELINE
+Well_Horizon,Day-of-Year Climatology,Baseline,False,Netherlands,365.0,13,0,13,,0,2014-09-10,2015-09-05,2015-09-10,N/A_BASELINE
+Well_Horizon,Day-of-Year Climatology,Baseline,False,Sweden_1,7.0,24,0,24,,0,2014-02-04,2015-12-22,2015-12-29,N/A_BASELINE
+Well_Horizon,Day-of-Year Climatology,Baseline,False,Sweden_1,30.0,23,0,23,,0,2014-02-27,2015-12-17,2015-12-29,N/A_BASELINE
+Well_Horizon,Day-of-Year Climatology,Baseline,False,Sweden_1,90.0,21,0,21,,0,2014-04-28,2015-12-14,2015-12-29,N/A_BASELINE
+Well_Horizon,Day-of-Year Climatology,Baseline,False,Sweden_1,180.0,18,0,18,,0,2014-07-27,2015-12-13,2015-12-29,N/A_BASELINE
+Well_Horizon,Day-of-Year Climatology,Baseline,False,Sweden_1,365.0,12,0,12,,0,2015-01-28,2015-12-23,2015-12-29,N/A_BASELINE
+Well_Horizon,Day-of-Year Climatology,Baseline,False,Sweden_2,7.0,24,0,24,,0,2014-02-04,2015-12-22,2015-12-29,N/A_BASELINE
+Well_Horizon,Day-of-Year Climatology,Baseline,False,Sweden_2,30.0,23,0,23,,0,2014-02-27,2015-12-17,2015-12-29,N/A_BASELINE
+Well_Horizon,Day-of-Year Climatology,Baseline,False,Sweden_2,90.0,21,0,21,,0,2014-04-28,2015-12-14,2015-12-29,N/A_BASELINE
+Well_Horizon,Day-of-Year Climatology,Baseline,False,Sweden_2,180.0,18,0,18,,0,2014-07-27,2015-12-13,2015-12-29,N/A_BASELINE
+Well_Horizon,Day-of-Year Climatology,Baseline,False,Sweden_2,365.0,12,0,12,,0,2015-01-28,2015-12-23,2015-12-29,N/A_BASELINE
+Well_Horizon,Day-of-Year Climatology,Baseline,False,USA,7.0,23,0,23,,0,2015-01-02,2016-12-19,2016-12-26,N/A_BASELINE
+Well_Horizon,Day-of-Year Climatology,Baseline,False,USA,30.0,21,0,21,,0,2015-01-25,2016-11-15,2016-12-26,N/A_BASELINE
+Well_Horizon,Day-of-Year Climatology,Baseline,False,USA,90.0,20,0,20,,0,2015-03-26,2016-12-11,2016-12-26,N/A_BASELINE
+Well_Horizon,Day-of-Year Climatology,Baseline,False,USA,180.0,16,0,16,,0,2015-06-24,2016-11-15,2016-12-26,N/A_BASELINE
+Well_Horizon,Day-of-Year Climatology,Baseline,False,USA,365.0,12,0,12,,0,2015-12-26,2016-12-20,2016-12-26,N/A_BASELINE
+Well_Horizon,TimesFM 2.5 (200M),Zero-Shot TSFM,True,Germany,7.0,25,25,0,100.0,0,2015-01-07,2016-12-27,2016-12-31,READY
+Well_Horizon,TimesFM 2.5 (200M),Zero-Shot TSFM,True,Germany,30.0,24,24,0,100.0,0,2015-01-30,2016-12-20,2016-12-31,READY
+Well_Horizon,TimesFM 2.5 (200M),Zero-Shot TSFM,True,Germany,90.0,22,22,0,100.0,0,2015-03-31,2016-12-20,2016-12-31,READY
+Well_Horizon,TimesFM 2.5 (200M),Zero-Shot TSFM,True,Germany,180.0,19,19,0,100.0,0,2015-06-29,2016-12-20,2016-12-31,READY
+Well_Horizon,TimesFM 2.5 (200M),Zero-Shot TSFM,True,Germany,365.0,13,13,0,100.0,0,2015-12-31,2016-12-25,2016-12-31,READY
+Well_Horizon,TimesFM 2.5 (200M),Zero-Shot TSFM,True,Netherlands,7.0,25,25,0,100.0,0,2013-09-17,2015-09-07,2015-09-10,READY
+Well_Horizon,TimesFM 2.5 (200M),Zero-Shot TSFM,True,Netherlands,30.0,24,24,0,100.0,0,2013-10-10,2015-08-31,2015-09-10,READY
+Well_Horizon,TimesFM 2.5 (200M),Zero-Shot TSFM,True,Netherlands,90.0,22,22,0,100.0,0,2013-12-09,2015-08-31,2015-09-10,READY
+Well_Horizon,TimesFM 2.5 (200M),Zero-Shot TSFM,True,Netherlands,180.0,19,19,0,100.0,0,2014-03-09,2015-08-31,2015-09-10,READY
+Well_Horizon,TimesFM 2.5 (200M),Zero-Shot TSFM,True,Netherlands,365.0,13,13,0,100.0,0,2014-09-10,2015-09-05,2015-09-10,READY
+Well_Horizon,TimesFM 2.5 (200M),Zero-Shot TSFM,True,Sweden_1,7.0,24,24,0,100.0,0,2014-02-04,2015-12-22,2015-12-29,READY
+Well_Horizon,TimesFM 2.5 (200M),Zero-Shot TSFM,True,Sweden_1,30.0,23,23,0,100.0,0,2014-02-27,2015-12-17,2015-12-29,READY
+Well_Horizon,TimesFM 2.5 (200M),Zero-Shot TSFM,True,Sweden_1,90.0,21,21,0,100.0,0,2014-04-28,2015-12-14,2015-12-29,READY
+Well_Horizon,TimesFM 2.5 (200M),Zero-Shot TSFM,True,Sweden_1,180.0,18,18,0,100.0,0,2014-07-27,2015-12-13,2015-12-29,READY
+Well_Horizon,TimesFM 2.5 (200M),Zero-Shot TSFM,True,Sweden_1,365.0,12,12,0,100.0,0,2015-01-28,2015-12-23,2015-12-29,READY
+Well_Horizon,TimesFM 2.5 (200M),Zero-Shot TSFM,True,Sweden_2,7.0,24,24,0,100.0,0,2014-02-04,2015-12-22,2015-12-29,READY
+Well_Horizon,TimesFM 2.5 (200M),Zero-Shot TSFM,True,Sweden_2,30.0,23,23,0,100.0,0,2014-02-27,2015-12-17,2015-12-29,READY
+Well_Horizon,TimesFM 2.5 (200M),Zero-Shot TSFM,True,Sweden_2,90.0,21,21,0,100.0,0,2014-04-28,2015-12-14,2015-12-29,READY
+Well_Horizon,TimesFM 2.5 (200M),Zero-Shot TSFM,True,Sweden_2,180.0,18,18,0,100.0,0,2014-07-27,2015-12-13,2015-12-29,READY
+Well_Horizon,TimesFM 2.5 (200M),Zero-Shot TSFM,True,Sweden_2,365.0,12,12,0,100.0,0,2015-01-28,2015-12-23,2015-12-29,READY
+Well_Horizon,TimesFM 2.5 (200M),Zero-Shot TSFM,True,USA,7.0,23,23,0,100.0,0,2015-01-02,2016-12-19,2016-12-26,READY
+Well_Horizon,TimesFM 2.5 (200M),Zero-Shot TSFM,True,USA,30.0,21,21,0,100.0,0,2015-01-25,2016-11-15,2016-12-26,READY
+Well_Horizon,TimesFM 2.5 (200M),Zero-Shot TSFM,True,USA,90.0,20,20,0,100.0,0,2015-03-26,2016-12-11,2016-12-26,READY
+Well_Horizon,TimesFM 2.5 (200M),Zero-Shot TSFM,True,USA,180.0,16,16,0,100.0,0,2015-06-24,2016-11-15,2016-12-26,READY
+Well_Horizon,TimesFM 2.5 (200M),Zero-Shot TSFM,True,USA,365.0,12,12,0,100.0,0,2015-12-26,2016-12-20,2016-12-26,READY
+By_Horizon,TimesFM 2.5 (200M),Zero-Shot TSFM,True,ALL,7.0,121,121,0,100.0,0,2013-09-17,2016-12-27,PER_WELL,READY
+By_Horizon,TimesFM 2.5 (200M),Zero-Shot TSFM,True,ALL,30.0,115,115,0,100.0,0,2013-10-10,2016-12-20,PER_WELL,READY
+By_Horizon,TimesFM 2.5 (200M),Zero-Shot TSFM,True,ALL,90.0,106,106,0,100.0,0,2013-12-09,2016-12-20,PER_WELL,READY
+By_Horizon,TimesFM 2.5 (200M),Zero-Shot TSFM,True,ALL,180.0,90,90,0,100.0,0,2014-03-09,2016-12-20,PER_WELL,READY
+By_Horizon,TimesFM 2.5 (200M),Zero-Shot TSFM,True,ALL,365.0,62,62,0,100.0,0,2014-09-10,2016-12-25,PER_WELL,READY
+By_Well,TimesFM 2.5 (200M),Zero-Shot TSFM,True,Germany,,103,103,0,100.0,0,2015-01-07,2016-12-27,2016-12-31,READY
+By_Well,TimesFM 2.5 (200M),Zero-Shot TSFM,True,Netherlands,,103,103,0,100.0,0,2013-09-17,2015-09-07,2015-09-10,READY
+By_Well,TimesFM 2.5 (200M),Zero-Shot TSFM,True,Sweden_1,,98,98,0,100.0,0,2014-02-04,2015-12-23,2015-12-29,READY
+By_Well,TimesFM 2.5 (200M),Zero-Shot TSFM,True,Sweden_2,,98,98,0,100.0,0,2014-02-04,2015-12-23,2015-12-29,READY
+By_Well,TimesFM 2.5 (200M),Zero-Shot TSFM,True,USA,,92,92,0,100.0,0,2015-01-02,2016-12-20,2016-12-26,READY
+Well_Horizon,Chronos-2 Zero-Shot,Zero-Shot TSFM,True,Germany,7.0,25,25,0,100.0,0,2015-01-07,2016-12-27,2016-12-31,READY
+Well_Horizon,Chronos-2 Zero-Shot,Zero-Shot TSFM,True,Germany,30.0,24,24,0,100.0,0,2015-01-30,2016-12-20,2016-12-31,READY
+Well_Horizon,Chronos-2 Zero-Shot,Zero-Shot TSFM,True,Germany,90.0,22,22,0,100.0,0,2015-03-31,2016-12-20,2016-12-31,READY
+Well_Horizon,Chronos-2 Zero-Shot,Zero-Shot TSFM,True,Germany,180.0,19,19,0,100.0,0,2015-06-29,2016-12-20,2016-12-31,READY
+Well_Horizon,Chronos-2 Zero-Shot,Zero-Shot TSFM,True,Germany,365.0,13,13,0,100.0,0,2015-12-31,2016-12-25,2016-12-31,READY
+Well_Horizon,Chronos-2 Zero-Shot,Zero-Shot TSFM,True,Netherlands,7.0,25,25,0,100.0,0,2013-09-17,2015-09-07,2015-09-10,READY
+Well_Horizon,Chronos-2 Zero-Shot,Zero-Shot TSFM,True,Netherlands,30.0,24,24,0,100.0,0,2013-10-10,2015-08-31,2015-09-10,READY
+Well_Horizon,Chronos-2 Zero-Shot,Zero-Shot TSFM,True,Netherlands,90.0,22,22,0,100.0,0,2013-12-09,2015-08-31,2015-09-10,READY
+Well_Horizon,Chronos-2 Zero-Shot,Zero-Shot TSFM,True,Netherlands,180.0,19,19,0,100.0,0,2014-03-09,2015-08-31,2015-09-10,READY
+Well_Horizon,Chronos-2 Zero-Shot,Zero-Shot TSFM,True,Netherlands,365.0,13,13,0,100.0,0,2014-09-10,2015-09-05,2015-09-10,READY
+Well_Horizon,Chronos-2 Zero-Shot,Zero-Shot TSFM,True,Sweden_1,7.0,24,24,0,100.0,0,2014-02-04,2015-12-22,2015-12-29,READY
+Well_Horizon,Chronos-2 Zero-Shot,Zero-Shot TSFM,True,Sweden_1,30.0,23,23,0,100.0,0,2014-02-27,2015-12-17,2015-12-29,READY
+Well_Horizon,Chronos-2 Zero-Shot,Zero-Shot TSFM,True,Sweden_1,90.0,21,21,0,100.0,0,2014-04-28,2015-12-14,2015-12-29,READY
+Well_Horizon,Chronos-2 Zero-Shot,Zero-Shot TSFM,True,Sweden_1,180.0,18,18,0,100.0,0,2014-07-27,2015-12-13,2015-12-29,READY
+Well_Horizon,Chronos-2 Zero-Shot,Zero-Shot TSFM,True,Sweden_1,365.0,12,12,0,100.0,0,2015-01-28,2015-12-23,2015-12-29,READY
+Well_Horizon,Chronos-2 Zero-Shot,Zero-Shot TSFM,True,Sweden_2,7.0,24,24,0,100.0,0,2014-02-04,2015-12-22,2015-12-29,READY
+Well_Horizon,Chronos-2 Zero-Shot,Zero-Shot TSFM,True,Sweden_2,30.0,23,23,0,100.0,0,2014-02-27,2015-12-17,2015-12-29,READY
+Well_Horizon,Chronos-2 Zero-Shot,Zero-Shot TSFM,True,Sweden_2,90.0,21,21,0,100.0,0,2014-04-28,2015-12-14,2015-12-29,READY
+Well_Horizon,Chronos-2 Zero-Shot,Zero-Shot TSFM,True,Sweden_2,180.0,18,18,0,100.0,0,2014-07-27,2015-12-13,2015-12-29,READY
+Well_Horizon,Chronos-2 Zero-Shot,Zero-Shot TSFM,True,Sweden_2,365.0,12,12,0,100.0,0,2015-01-28,2015-12-23,2015-12-29,READY
+Well_Horizon,Chronos-2 Zero-Shot,Zero-Shot TSFM,True,USA,7.0,23,23,0,100.0,0,2015-01-02,2016-12-19,2016-12-26,READY
+Well_Horizon,Chronos-2 Zero-Shot,Zero-Shot TSFM,True,USA,30.0,21,21,0,100.0,0,2015-01-25,2016-11-15,2016-12-26,READY
+Well_Horizon,Chronos-2 Zero-Shot,Zero-Shot TSFM,True,USA,90.0,20,20,0,100.0,0,2015-03-26,2016-12-11,2016-12-26,READY
+Well_Horizon,Chronos-2 Zero-Shot,Zero-Shot TSFM,True,USA,180.0,16,16,0,100.0,0,2015-06-24,2016-11-15,2016-12-26,READY
+Well_Horizon,Chronos-2 Zero-Shot,Zero-Shot TSFM,True,USA,365.0,12,12,0,100.0,0,2015-12-26,2016-12-20,2016-12-26,READY
+By_Horizon,Chronos-2 Zero-Shot,Zero-Shot TSFM,True,ALL,7.0,121,121,0,100.0,0,2013-09-17,2016-12-27,PER_WELL,READY
+By_Horizon,Chronos-2 Zero-Shot,Zero-Shot TSFM,True,ALL,30.0,115,115,0,100.0,0,2013-10-10,2016-12-20,PER_WELL,READY
+By_Horizon,Chronos-2 Zero-Shot,Zero-Shot TSFM,True,ALL,90.0,106,106,0,100.0,0,2013-12-09,2016-12-20,PER_WELL,READY
+By_Horizon,Chronos-2 Zero-Shot,Zero-Shot TSFM,True,ALL,180.0,90,90,0,100.0,0,2014-03-09,2016-12-20,PER_WELL,READY
+By_Horizon,Chronos-2 Zero-Shot,Zero-Shot TSFM,True,ALL,365.0,62,62,0,100.0,0,2014-09-10,2016-12-25,PER_WELL,READY
+By_Well,Chronos-2 Zero-Shot,Zero-Shot TSFM,True,Germany,,103,103,0,100.0,0,2015-01-07,2016-12-27,2016-12-31,READY
+By_Well,Chronos-2 Zero-Shot,Zero-Shot TSFM,True,Netherlands,,103,103,0,100.0,0,2013-09-17,2015-09-07,2015-09-10,READY
+By_Well,Chronos-2 Zero-Shot,Zero-Shot TSFM,True,Sweden_1,,98,98,0,100.0,0,2014-02-04,2015-12-23,2015-12-29,READY
+By_Well,Chronos-2 Zero-Shot,Zero-Shot TSFM,True,Sweden_2,,98,98,0,100.0,0,2014-02-04,2015-12-23,2015-12-29,READY
+By_Well,Chronos-2 Zero-Shot,Zero-Shot TSFM,True,USA,,92,92,0,100.0,0,2015-01-02,2016-12-20,2016-12-26,READY
+Well_Horizon,Moirai 1.1-R Base,Zero-Shot TSFM,True,Germany,7.0,25,25,0,100.0,0,2015-01-07,2016-12-27,2016-12-31,READY
+Well_Horizon,Moirai 1.1-R Base,Zero-Shot TSFM,True,Germany,30.0,24,24,0,100.0,0,2015-01-30,2016-12-20,2016-12-31,READY
+Well_Horizon,Moirai 1.1-R Base,Zero-Shot TSFM,True,Germany,90.0,22,22,0,100.0,0,2015-03-31,2016-12-20,2016-12-31,READY
+Well_Horizon,Moirai 1.1-R Base,Zero-Shot TSFM,True,Germany,180.0,19,19,0,100.0,0,2015-06-29,2016-12-20,2016-12-31,READY
+Well_Horizon,Moirai 1.1-R Base,Zero-Shot TSFM,True,Germany,365.0,13,13,0,100.0,0,2015-12-31,2016-12-25,2016-12-31,READY
+Well_Horizon,Moirai 1.1-R Base,Zero-Shot TSFM,True,Netherlands,7.0,25,25,0,100.0,0,2013-09-17,2015-09-07,2015-09-10,READY
+Well_Horizon,Moirai 1.1-R Base,Zero-Shot TSFM,True,Netherlands,30.0,24,24,0,100.0,0,2013-10-10,2015-08-31,2015-09-10,READY
+Well_Horizon,Moirai 1.1-R Base,Zero-Shot TSFM,True,Netherlands,90.0,22,22,0,100.0,0,2013-12-09,2015-08-31,2015-09-10,READY
+Well_Horizon,Moirai 1.1-R Base,Zero-Shot TSFM,True,Netherlands,180.0,19,19,0,100.0,0,2014-03-09,2015-08-31,2015-09-10,READY
+Well_Horizon,Moirai 1.1-R Base,Zero-Shot TSFM,True,Netherlands,365.0,13,13,0,100.0,0,2014-09-10,2015-09-05,2015-09-10,READY
+Well_Horizon,Moirai 1.1-R Base,Zero-Shot TSFM,True,Sweden_1,7.0,24,24,0,100.0,0,2014-02-04,2015-12-22,2015-12-29,READY
+Well_Horizon,Moirai 1.1-R Base,Zero-Shot TSFM,True,Sweden_1,30.0,23,23,0,100.0,0,2014-02-27,2015-12-17,2015-12-29,READY
+Well_Horizon,Moirai 1.1-R Base,Zero-Shot TSFM,True,Sweden_1,90.0,21,21,0,100.0,0,2014-04-28,2015-12-14,2015-12-29,READY
+Well_Horizon,Moirai 1.1-R Base,Zero-Shot TSFM,True,Sweden_1,180.0,18,18,0,100.0,0,2014-07-27,2015-12-13,2015-12-29,READY
+Well_Horizon,Moirai 1.1-R Base,Zero-Shot TSFM,True,Sweden_1,365.0,12,12,0,100.0,0,2015-01-28,2015-12-23,2015-12-29,READY
+Well_Horizon,Moirai 1.1-R Base,Zero-Shot TSFM,True,Sweden_2,7.0,24,24,0,100.0,0,2014-02-04,2015-12-22,2015-12-29,READY
+Well_Horizon,Moirai 1.1-R Base,Zero-Shot TSFM,True,Sweden_2,30.0,23,23,0,100.0,0,2014-02-27,2015-12-17,2015-12-29,READY
+Well_Horizon,Moirai 1.1-R Base,Zero-Shot TSFM,True,Sweden_2,90.0,21,21,0,100.0,0,2014-04-28,2015-12-14,2015-12-29,READY
+Well_Horizon,Moirai 1.1-R Base,Zero-Shot TSFM,True,Sweden_2,180.0,18,18,0,100.0,0,2014-07-27,2015-12-13,2015-12-29,READY
+Well_Horizon,Moirai 1.1-R Base,Zero-Shot TSFM,True,Sweden_2,365.0,12,12,0,100.0,0,2015-01-28,2015-12-23,2015-12-29,READY
+Well_Horizon,Moirai 1.1-R Base,Zero-Shot TSFM,True,USA,7.0,23,23,0,100.0,0,2015-01-02,2016-12-19,2016-12-26,READY
+Well_Horizon,Moirai 1.1-R Base,Zero-Shot TSFM,True,USA,30.0,21,21,0,100.0,0,2015-01-25,2016-11-15,2016-12-26,READY
+Well_Horizon,Moirai 1.1-R Base,Zero-Shot TSFM,True,USA,90.0,20,20,0,100.0,0,2015-03-26,2016-12-11,2016-12-26,READY
+Well_Horizon,Moirai 1.1-R Base,Zero-Shot TSFM,True,USA,180.0,16,16,0,100.0,0,2015-06-24,2016-11-15,2016-12-26,READY
+Well_Horizon,Moirai 1.1-R Base,Zero-Shot TSFM,True,USA,365.0,12,12,0,100.0,0,2015-12-26,2016-12-20,2016-12-26,READY
+By_Horizon,Moirai 1.1-R Base,Zero-Shot TSFM,True,ALL,7.0,121,121,0,100.0,0,2013-09-17,2016-12-27,PER_WELL,READY
+By_Horizon,Moirai 1.1-R Base,Zero-Shot TSFM,True,ALL,30.0,115,115,0,100.0,0,2013-10-10,2016-12-20,PER_WELL,READY
+By_Horizon,Moirai 1.1-R Base,Zero-Shot TSFM,True,ALL,90.0,106,106,0,100.0,0,2013-12-09,2016-12-20,PER_WELL,READY
+By_Horizon,Moirai 1.1-R Base,Zero-Shot TSFM,True,ALL,180.0,90,90,0,100.0,0,2014-03-09,2016-12-20,PER_WELL,READY
+By_Horizon,Moirai 1.1-R Base,Zero-Shot TSFM,True,ALL,365.0,62,62,0,100.0,0,2014-09-10,2016-12-25,PER_WELL,READY
+By_Well,Moirai 1.1-R Base,Zero-Shot TSFM,True,Germany,,103,103,0,100.0,0,2015-01-07,2016-12-27,2016-12-31,READY
+By_Well,Moirai 1.1-R Base,Zero-Shot TSFM,True,Netherlands,,103,103,0,100.0,0,2013-09-17,2015-09-07,2015-09-10,READY
+By_Well,Moirai 1.1-R Base,Zero-Shot TSFM,True,Sweden_1,,98,98,0,100.0,0,2014-02-04,2015-12-23,2015-12-29,READY
+By_Well,Moirai 1.1-R Base,Zero-Shot TSFM,True,Sweden_2,,98,98,0,100.0,0,2014-02-04,2015-12-23,2015-12-29,READY
+By_Well,Moirai 1.1-R Base,Zero-Shot TSFM,True,USA,,92,92,0,100.0,0,2015-01-02,2016-12-20,2016-12-26,READY
+Well_Horizon,Chronos-2 Global LoRA,Fine-Tuned TSFM,True,Germany,7.0,25,25,0,100.0,0,2015-01-07,2016-12-27,2016-12-31,READY
+Well_Horizon,Chronos-2 Global LoRA,Fine-Tuned TSFM,True,Germany,30.0,24,24,0,100.0,0,2015-01-30,2016-12-20,2016-12-31,READY
+Well_Horizon,Chronos-2 Global LoRA,Fine-Tuned TSFM,True,Germany,90.0,22,22,0,100.0,0,2015-03-31,2016-12-20,2016-12-31,READY
+Well_Horizon,Chronos-2 Global LoRA,Fine-Tuned TSFM,True,Germany,180.0,19,19,0,100.0,0,2015-06-29,2016-12-20,2016-12-31,READY
+Well_Horizon,Chronos-2 Global LoRA,Fine-Tuned TSFM,True,Germany,365.0,13,13,0,100.0,0,2015-12-31,2016-12-25,2016-12-31,READY
+Well_Horizon,Chronos-2 Global LoRA,Fine-Tuned TSFM,True,Netherlands,7.0,25,25,0,100.0,0,2013-09-17,2015-09-07,2015-09-10,READY
+Well_Horizon,Chronos-2 Global LoRA,Fine-Tuned TSFM,True,Netherlands,30.0,24,24,0,100.0,0,2013-10-10,2015-08-31,2015-09-10,READY
+Well_Horizon,Chronos-2 Global LoRA,Fine-Tuned TSFM,True,Netherlands,90.0,22,22,0,100.0,0,2013-12-09,2015-08-31,2015-09-10,READY
+Well_Horizon,Chronos-2 Global LoRA,Fine-Tuned TSFM,True,Netherlands,180.0,19,19,0,100.0,0,2014-03-09,2015-08-31,2015-09-10,READY
+Well_Horizon,Chronos-2 Global LoRA,Fine-Tuned TSFM,True,Netherlands,365.0,13,13,0,100.0,0,2014-09-10,2015-09-05,2015-09-10,READY
+Well_Horizon,Chronos-2 Global LoRA,Fine-Tuned TSFM,True,Sweden_1,7.0,24,24,0,100.0,0,2014-02-04,2015-12-22,2015-12-29,READY
+Well_Horizon,Chronos-2 Global LoRA,Fine-Tuned TSFM,True,Sweden_1,30.0,23,23,0,100.0,0,2014-02-27,2015-12-17,2015-12-29,READY
+Well_Horizon,Chronos-2 Global LoRA,Fine-Tuned TSFM,True,Sweden_1,90.0,21,21,0,100.0,0,2014-04-28,2015-12-14,2015-12-29,READY
+Well_Horizon,Chronos-2 Global LoRA,Fine-Tuned TSFM,True,Sweden_1,180.0,18,18,0,100.0,0,2014-07-27,2015-12-13,2015-12-29,READY
+Well_Horizon,Chronos-2 Global LoRA,Fine-Tuned TSFM,True,Sweden_1,365.0,12,12,0,100.0,0,2015-01-28,2015-12-23,2015-12-29,READY
+Well_Horizon,Chronos-2 Global LoRA,Fine-Tuned TSFM,True,Sweden_2,7.0,24,24,0,100.0,0,2014-02-04,2015-12-22,2015-12-29,READY
+Well_Horizon,Chronos-2 Global LoRA,Fine-Tuned TSFM,True,Sweden_2,30.0,23,23,0,100.0,0,2014-02-27,2015-12-17,2015-12-29,READY
+Well_Horizon,Chronos-2 Global LoRA,Fine-Tuned TSFM,True,Sweden_2,90.0,21,21,0,100.0,0,2014-04-28,2015-12-14,2015-12-29,READY
+Well_Horizon,Chronos-2 Global LoRA,Fine-Tuned TSFM,True,Sweden_2,180.0,18,18,0,100.0,0,2014-07-27,2015-12-13,2015-12-29,READY
+Well_Horizon,Chronos-2 Global LoRA,Fine-Tuned TSFM,True,Sweden_2,365.0,12,12,0,100.0,0,2015-01-28,2015-12-23,2015-12-29,READY
+Well_Horizon,Chronos-2 Global LoRA,Fine-Tuned TSFM,True,USA,7.0,23,23,0,100.0,0,2015-01-02,2016-12-19,2016-12-26,READY
+Well_Horizon,Chronos-2 Global LoRA,Fine-Tuned TSFM,True,USA,30.0,21,21,0,100.0,0,2015-01-25,2016-11-15,2016-12-26,READY
+Well_Horizon,Chronos-2 Global LoRA,Fine-Tuned TSFM,True,USA,90.0,20,20,0,100.0,0,2015-03-26,2016-12-11,2016-12-26,READY
+Well_Horizon,Chronos-2 Global LoRA,Fine-Tuned TSFM,True,USA,180.0,16,16,0,100.0,0,2015-06-24,2016-11-15,2016-12-26,READY
+Well_Horizon,Chronos-2 Global LoRA,Fine-Tuned TSFM,True,USA,365.0,12,12,0,100.0,0,2015-12-26,2016-12-20,2016-12-26,READY
+By_Horizon,Chronos-2 Global LoRA,Fine-Tuned TSFM,True,ALL,7.0,121,121,0,100.0,0,2013-09-17,2016-12-27,PER_WELL,READY
+By_Horizon,Chronos-2 Global LoRA,Fine-Tuned TSFM,True,ALL,30.0,115,115,0,100.0,0,2013-10-10,2016-12-20,PER_WELL,READY
+By_Horizon,Chronos-2 Global LoRA,Fine-Tuned TSFM,True,ALL,90.0,106,106,0,100.0,0,2013-12-09,2016-12-20,PER_WELL,READY
+By_Horizon,Chronos-2 Global LoRA,Fine-Tuned TSFM,True,ALL,180.0,90,90,0,100.0,0,2014-03-09,2016-12-20,PER_WELL,READY
+By_Horizon,Chronos-2 Global LoRA,Fine-Tuned TSFM,True,ALL,365.0,62,62,0,100.0,0,2014-09-10,2016-12-25,PER_WELL,READY
+By_Well,Chronos-2 Global LoRA,Fine-Tuned TSFM,True,Germany,,103,103,0,100.0,0,2015-01-07,2016-12-27,2016-12-31,READY
+By_Well,Chronos-2 Global LoRA,Fine-Tuned TSFM,True,Netherlands,,103,103,0,100.0,0,2013-09-17,2015-09-07,2015-09-10,READY
+By_Well,Chronos-2 Global LoRA,Fine-Tuned TSFM,True,Sweden_1,,98,98,0,100.0,0,2014-02-04,2015-12-23,2015-12-29,READY
+By_Well,Chronos-2 Global LoRA,Fine-Tuned TSFM,True,Sweden_2,,98,98,0,100.0,0,2014-02-04,2015-12-23,2015-12-29,READY
+By_Well,Chronos-2 Global LoRA,Fine-Tuned TSFM,True,USA,,92,92,0,100.0,0,2015-01-02,2016-12-20,2016-12-26,READY
+Well_Horizon,QuantileLSTM,Local DL,True,Germany,7.0,25,25,0,100.0,0,2015-01-07,2016-12-27,2016-12-31,READY
+Well_Horizon,QuantileLSTM,Local DL,True,Germany,30.0,24,24,0,100.0,0,2015-01-30,2016-12-20,2016-12-31,READY
+Well_Horizon,QuantileLSTM,Local DL,True,Germany,90.0,22,22,0,100.0,0,2015-03-31,2016-12-20,2016-12-31,READY
+Well_Horizon,QuantileLSTM,Local DL,True,Germany,180.0,19,19,0,100.0,0,2015-06-29,2016-12-20,2016-12-31,READY
+Well_Horizon,QuantileLSTM,Local DL,True,Germany,365.0,13,13,0,100.0,0,2015-12-31,2016-12-25,2016-12-31,READY
+Well_Horizon,QuantileLSTM,Local DL,True,Netherlands,7.0,25,25,0,100.0,0,2013-09-17,2015-09-07,2015-09-10,READY
+Well_Horizon,QuantileLSTM,Local DL,True,Netherlands,30.0,24,24,0,100.0,0,2013-10-10,2015-08-31,2015-09-10,READY
+Well_Horizon,QuantileLSTM,Local DL,True,Netherlands,90.0,22,22,0,100.0,0,2013-12-09,2015-08-31,2015-09-10,READY
+Well_Horizon,QuantileLSTM,Local DL,True,Netherlands,180.0,19,19,0,100.0,0,2014-03-09,2015-08-31,2015-09-10,READY
+Well_Horizon,QuantileLSTM,Local DL,True,Netherlands,365.0,13,13,0,100.0,0,2014-09-10,2015-09-05,2015-09-10,READY
+Well_Horizon,QuantileLSTM,Local DL,True,Sweden_1,7.0,24,24,0,100.0,0,2014-02-04,2015-12-22,2015-12-29,READY
+Well_Horizon,QuantileLSTM,Local DL,True,Sweden_1,30.0,23,23,0,100.0,0,2014-02-27,2015-12-17,2015-12-29,READY
+Well_Horizon,QuantileLSTM,Local DL,True,Sweden_1,90.0,21,21,0,100.0,0,2014-04-28,2015-12-14,2015-12-29,READY
+Well_Horizon,QuantileLSTM,Local DL,True,Sweden_1,180.0,18,18,0,100.0,0,2014-07-27,2015-12-13,2015-12-29,READY
+Well_Horizon,QuantileLSTM,Local DL,True,Sweden_1,365.0,12,12,0,100.0,0,2015-01-28,2015-12-23,2015-12-29,READY
+Well_Horizon,QuantileLSTM,Local DL,True,Sweden_2,7.0,24,24,0,100.0,0,2014-02-04,2015-12-22,2015-12-29,READY
+Well_Horizon,QuantileLSTM,Local DL,True,Sweden_2,30.0,23,23,0,100.0,0,2014-02-27,2015-12-17,2015-12-29,READY
+Well_Horizon,QuantileLSTM,Local DL,True,Sweden_2,90.0,21,21,0,100.0,0,2014-04-28,2015-12-14,2015-12-29,READY
+Well_Horizon,QuantileLSTM,Local DL,True,Sweden_2,180.0,18,18,0,100.0,0,2014-07-27,2015-12-13,2015-12-29,READY
+Well_Horizon,QuantileLSTM,Local DL,True,Sweden_2,365.0,12,12,0,100.0,0,2015-01-28,2015-12-23,2015-12-29,READY
+Well_Horizon,QuantileLSTM,Local DL,True,USA,7.0,23,23,0,100.0,0,2015-01-02,2016-12-19,2016-12-26,READY
+Well_Horizon,QuantileLSTM,Local DL,True,USA,30.0,21,21,0,100.0,0,2015-01-25,2016-11-15,2016-12-26,READY
+Well_Horizon,QuantileLSTM,Local DL,True,USA,90.0,20,20,0,100.0,0,2015-03-26,2016-12-11,2016-12-26,READY
+Well_Horizon,QuantileLSTM,Local DL,True,USA,180.0,16,16,0,100.0,0,2015-06-24,2016-11-15,2016-12-26,READY
+Well_Horizon,QuantileLSTM,Local DL,True,USA,365.0,12,12,0,100.0,0,2015-12-26,2016-12-20,2016-12-26,READY
+By_Horizon,QuantileLSTM,Local DL,True,ALL,7.0,121,121,0,100.0,0,2013-09-17,2016-12-27,PER_WELL,READY
+By_Horizon,QuantileLSTM,Local DL,True,ALL,30.0,115,115,0,100.0,0,2013-10-10,2016-12-20,PER_WELL,READY
+By_Horizon,QuantileLSTM,Local DL,True,ALL,90.0,106,106,0,100.0,0,2013-12-09,2016-12-20,PER_WELL,READY
+By_Horizon,QuantileLSTM,Local DL,True,ALL,180.0,90,90,0,100.0,0,2014-03-09,2016-12-20,PER_WELL,READY
+By_Horizon,QuantileLSTM,Local DL,True,ALL,365.0,62,62,0,100.0,0,2014-09-10,2016-12-25,PER_WELL,READY
+By_Well,QuantileLSTM,Local DL,True,Germany,,103,103,0,100.0,0,2015-01-07,2016-12-27,2016-12-31,READY
+By_Well,QuantileLSTM,Local DL,True,Netherlands,,103,103,0,100.0,0,2013-09-17,2015-09-07,2015-09-10,READY
+By_Well,QuantileLSTM,Local DL,True,Sweden_1,,98,98,0,100.0,0,2014-02-04,2015-12-23,2015-12-29,READY
+By_Well,QuantileLSTM,Local DL,True,Sweden_2,,98,98,0,100.0,0,2014-02-04,2015-12-23,2015-12-29,READY
+By_Well,QuantileLSTM,Local DL,True,USA,,92,92,0,100.0,0,2015-01-02,2016-12-20,2016-12-26,READY
+Well_Horizon,QuantileNHiTS,Local DL,True,Germany,7.0,25,25,0,100.0,0,2015-01-07,2016-12-27,2016-12-31,READY
+Well_Horizon,QuantileNHiTS,Local DL,True,Germany,30.0,24,24,0,100.0,0,2015-01-30,2016-12-20,2016-12-31,READY
+Well_Horizon,QuantileNHiTS,Local DL,True,Germany,90.0,22,22,0,100.0,0,2015-03-31,2016-12-20,2016-12-31,READY
+Well_Horizon,QuantileNHiTS,Local DL,True,Germany,180.0,19,19,0,100.0,0,2015-06-29,2016-12-20,2016-12-31,READY
+Well_Horizon,QuantileNHiTS,Local DL,True,Germany,365.0,13,13,0,100.0,0,2015-12-31,2016-12-25,2016-12-31,READY
+Well_Horizon,QuantileNHiTS,Local DL,True,Netherlands,7.0,25,25,0,100.0,0,2013-09-17,2015-09-07,2015-09-10,READY
+Well_Horizon,QuantileNHiTS,Local DL,True,Netherlands,30.0,24,24,0,100.0,0,2013-10-10,2015-08-31,2015-09-10,READY
+Well_Horizon,QuantileNHiTS,Local DL,True,Netherlands,90.0,22,22,0,100.0,0,2013-12-09,2015-08-31,2015-09-10,READY
+Well_Horizon,QuantileNHiTS,Local DL,True,Netherlands,180.0,19,19,0,100.0,0,2014-03-09,2015-08-31,2015-09-10,READY
+Well_Horizon,QuantileNHiTS,Local DL,True,Netherlands,365.0,13,13,0,100.0,0,2014-09-10,2015-09-05,2015-09-10,READY
+Well_Horizon,QuantileNHiTS,Local DL,True,Sweden_1,7.0,24,24,0,100.0,0,2014-02-04,2015-12-22,2015-12-29,READY
+Well_Horizon,QuantileNHiTS,Local DL,True,Sweden_1,30.0,23,23,0,100.0,0,2014-02-27,2015-12-17,2015-12-29,READY
+Well_Horizon,QuantileNHiTS,Local DL,True,Sweden_1,90.0,21,21,0,100.0,0,2014-04-28,2015-12-14,2015-12-29,READY
+Well_Horizon,QuantileNHiTS,Local DL,True,Sweden_1,180.0,18,18,0,100.0,0,2014-07-27,2015-12-13,2015-12-29,READY
+Well_Horizon,QuantileNHiTS,Local DL,True,Sweden_1,365.0,12,12,0,100.0,0,2015-01-28,2015-12-23,2015-12-29,READY
+Well_Horizon,QuantileNHiTS,Local DL,True,Sweden_2,7.0,24,24,0,100.0,0,2014-02-04,2015-12-22,2015-12-29,READY
+Well_Horizon,QuantileNHiTS,Local DL,True,Sweden_2,30.0,23,23,0,100.0,0,2014-02-27,2015-12-17,2015-12-29,READY
+Well_Horizon,QuantileNHiTS,Local DL,True,Sweden_2,90.0,21,21,0,100.0,0,2014-04-28,2015-12-14,2015-12-29,READY
+Well_Horizon,QuantileNHiTS,Local DL,True,Sweden_2,180.0,18,18,0,100.0,0,2014-07-27,2015-12-13,2015-12-29,READY
+Well_Horizon,QuantileNHiTS,Local DL,True,Sweden_2,365.0,12,12,0,100.0,0,2015-01-28,2015-12-23,2015-12-29,READY
+Well_Horizon,QuantileNHiTS,Local DL,True,USA,7.0,23,23,0,100.0,0,2015-01-02,2016-12-19,2016-12-26,READY
+Well_Horizon,QuantileNHiTS,Local DL,True,USA,30.0,21,21,0,100.0,0,2015-01-25,2016-11-15,2016-12-26,READY
+Well_Horizon,QuantileNHiTS,Local DL,True,USA,90.0,20,20,0,100.0,0,2015-03-26,2016-12-11,2016-12-26,READY
+Well_Horizon,QuantileNHiTS,Local DL,True,USA,180.0,16,16,0,100.0,0,2015-06-24,2016-11-15,2016-12-26,READY
+Well_Horizon,QuantileNHiTS,Local DL,True,USA,365.0,12,12,0,100.0,0,2015-12-26,2016-12-20,2016-12-26,READY
+By_Horizon,QuantileNHiTS,Local DL,True,ALL,7.0,121,121,0,100.0,0,2013-09-17,2016-12-27,PER_WELL,READY
+By_Horizon,QuantileNHiTS,Local DL,True,ALL,30.0,115,115,0,100.0,0,2013-10-10,2016-12-20,PER_WELL,READY
+By_Horizon,QuantileNHiTS,Local DL,True,ALL,90.0,106,106,0,100.0,0,2013-12-09,2016-12-20,PER_WELL,READY
+By_Horizon,QuantileNHiTS,Local DL,True,ALL,180.0,90,90,0,100.0,0,2014-03-09,2016-12-20,PER_WELL,READY
+By_Horizon,QuantileNHiTS,Local DL,True,ALL,365.0,62,62,0,100.0,0,2014-09-10,2016-12-25,PER_WELL,READY
+By_Well,QuantileNHiTS,Local DL,True,Germany,,103,103,0,100.0,0,2015-01-07,2016-12-27,2016-12-31,READY
+By_Well,QuantileNHiTS,Local DL,True,Netherlands,,103,103,0,100.0,0,2013-09-17,2015-09-07,2015-09-10,READY
+By_Well,QuantileNHiTS,Local DL,True,Sweden_1,,98,98,0,100.0,0,2014-02-04,2015-12-23,2015-12-29,READY
+By_Well,QuantileNHiTS,Local DL,True,Sweden_2,,98,98,0,100.0,0,2014-02-04,2015-12-23,2015-12-29,READY
+By_Well,QuantileNHiTS,Local DL,True,USA,,92,92,0,100.0,0,2015-01-02,2016-12-20,2016-12-26,READY
+Well_Horizon,QuantileTFT,Local DL,True,Germany,7.0,25,25,0,100.0,0,2015-01-07,2016-12-27,2016-12-31,READY
+Well_Horizon,QuantileTFT,Local DL,True,Germany,30.0,24,24,0,100.0,0,2015-01-30,2016-12-20,2016-12-31,READY
+Well_Horizon,QuantileTFT,Local DL,True,Germany,90.0,22,22,0,100.0,0,2015-03-31,2016-12-20,2016-12-31,READY
+Well_Horizon,QuantileTFT,Local DL,True,Germany,180.0,19,19,0,100.0,0,2015-06-29,2016-12-20,2016-12-31,READY
+Well_Horizon,QuantileTFT,Local DL,True,Germany,365.0,13,13,0,100.0,0,2015-12-31,2016-12-25,2016-12-31,READY
+Well_Horizon,QuantileTFT,Local DL,True,Netherlands,7.0,25,25,0,100.0,0,2013-09-17,2015-09-07,2015-09-10,READY
+Well_Horizon,QuantileTFT,Local DL,True,Netherlands,30.0,24,24,0,100.0,0,2013-10-10,2015-08-31,2015-09-10,READY
+Well_Horizon,QuantileTFT,Local DL,True,Netherlands,90.0,22,22,0,100.0,0,2013-12-09,2015-08-31,2015-09-10,READY
+Well_Horizon,QuantileTFT,Local DL,True,Netherlands,180.0,19,19,0,100.0,0,2014-03-09,2015-08-31,2015-09-10,READY
+Well_Horizon,QuantileTFT,Local DL,True,Netherlands,365.0,13,13,0,100.0,0,2014-09-10,2015-09-05,2015-09-10,READY
+Well_Horizon,QuantileTFT,Local DL,True,Sweden_1,7.0,24,24,0,100.0,0,2014-02-04,2015-12-22,2015-12-29,READY
+Well_Horizon,QuantileTFT,Local DL,True,Sweden_1,30.0,23,23,0,100.0,0,2014-02-27,2015-12-17,2015-12-29,READY
+Well_Horizon,QuantileTFT,Local DL,True,Sweden_1,90.0,21,21,0,100.0,0,2014-04-28,2015-12-14,2015-12-29,READY
+Well_Horizon,QuantileTFT,Local DL,True,Sweden_1,180.0,18,18,0,100.0,0,2014-07-27,2015-12-13,2015-12-29,READY
+Well_Horizon,QuantileTFT,Local DL,True,Sweden_1,365.0,12,12,0,100.0,0,2015-01-28,2015-12-23,2015-12-29,READY
+Well_Horizon,QuantileTFT,Local DL,True,Sweden_2,7.0,24,24,0,100.0,0,2014-02-04,2015-12-22,2015-12-29,READY
+Well_Horizon,QuantileTFT,Local DL,True,Sweden_2,30.0,23,23,0,100.0,0,2014-02-27,2015-12-17,2015-12-29,READY
+Well_Horizon,QuantileTFT,Local DL,True,Sweden_2,90.0,21,21,0,100.0,0,2014-04-28,2015-12-14,2015-12-29,READY
+Well_Horizon,QuantileTFT,Local DL,True,Sweden_2,180.0,18,18,0,100.0,0,2014-07-27,2015-12-13,2015-12-29,READY
+Well_Horizon,QuantileTFT,Local DL,True,Sweden_2,365.0,12,12,0,100.0,0,2015-01-28,2015-12-23,2015-12-29,READY
+Well_Horizon,QuantileTFT,Local DL,True,USA,7.0,23,23,0,100.0,0,2015-01-02,2016-12-19,2016-12-26,READY
+Well_Horizon,QuantileTFT,Local DL,True,USA,30.0,21,21,0,100.0,0,2015-01-25,2016-11-15,2016-12-26,READY
+Well_Horizon,QuantileTFT,Local DL,True,USA,90.0,20,20,0,100.0,0,2015-03-26,2016-12-11,2016-12-26,READY
+Well_Horizon,QuantileTFT,Local DL,True,USA,180.0,16,16,0,100.0,0,2015-06-24,2016-11-15,2016-12-26,READY
+Well_Horizon,QuantileTFT,Local DL,True,USA,365.0,12,12,0,100.0,0,2015-12-26,2016-12-20,2016-12-26,READY
+By_Horizon,QuantileTFT,Local DL,True,ALL,7.0,121,121,0,100.0,0,2013-09-17,2016-12-27,PER_WELL,READY
+By_Horizon,QuantileTFT,Local DL,True,ALL,30.0,115,115,0,100.0,0,2013-10-10,2016-12-20,PER_WELL,READY
+By_Horizon,QuantileTFT,Local DL,True,ALL,90.0,106,106,0,100.0,0,2013-12-09,2016-12-20,PER_WELL,READY
+By_Horizon,QuantileTFT,Local DL,True,ALL,180.0,90,90,0,100.0,0,2014-03-09,2016-12-20,PER_WELL,READY
+By_Horizon,QuantileTFT,Local DL,True,ALL,365.0,62,62,0,100.0,0,2014-09-10,2016-12-25,PER_WELL,READY
+By_Well,QuantileTFT,Local DL,True,Germany,,103,103,0,100.0,0,2015-01-07,2016-12-27,2016-12-31,READY
+By_Well,QuantileTFT,Local DL,True,Netherlands,,103,103,0,100.0,0,2013-09-17,2015-09-07,2015-09-10,READY
+By_Well,QuantileTFT,Local DL,True,Sweden_1,,98,98,0,100.0,0,2014-02-04,2015-12-23,2015-12-29,READY
+By_Well,QuantileTFT,Local DL,True,Sweden_2,,98,98,0,100.0,0,2014-02-04,2015-12-23,2015-12-29,READY
+By_Well,QuantileTFT,Local DL,True,USA,,92,92,0,100.0,0,2015-01-02,2016-12-20,2016-12-26,READY

@@ -1,0 +1,6 @@
+Well,Amp_Step3_DOY_m,Amp_Step3_Smoothed_m,Amp_Slide14_m,Trend_Step3_m_yr,Trend_Slide14_m_yr,InterAnnual_Std_Step3_m,InterAnnual_Std_Slide14_m,ACF365_Step3,ACF365_Slide14,E_Fold_Step3_d,E_Fold_Slide14_d
+Netherlands,0.188,0.162,0.153,-0.001,-0.001,0.042,0.042,0.118,0.121,46,51
+USA,2.272,2.205,2.157,-0.051,-0.054,0.431,0.429,0.461,0.468,70,71
+Sweden_1,0.744,0.733,0.707,0.013,0.013,0.15,0.15,0.362,0.362,51,51
+Sweden_2,1.729,1.716,1.679,0.024,0.024,0.447,0.447,0.58,0.58,79,81
+Germany,0.59,0.537,0.504,-0.006,-0.006,0.081,0.081,0.289,0.289,55,56

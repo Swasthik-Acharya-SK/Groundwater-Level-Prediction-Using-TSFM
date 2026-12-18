@@ -1,0 +1,6 @@
+Well,Dataset,Date_Column,Total_Rows,Unique_Dates,Duplicate_Date_Extra_Rows,Null_Dates,Null_Heads,Start_Date,End_Date,Calendar_Span_Days,Missing_Calendar_Days,Median_Interval_Days,Max_Interval_Days
+Netherlands,calibration,Unnamed: 0,5696,5696,0,0,0,2000-01-01,2015-09-10,5732,36,1.0,24.0
+USA,calibration,Date,5268,5268,0,0,0,2002-03-01,2016-12-26,5415,147,1.0,20.0
+Sweden_1,calibration,Date,783,783,0,0,0,2001-01-02,2015-12-29,5475,4692,7.0,7.0
+Sweden_2,calibration,Date,783,783,0,0,0,2001-01-02,2015-12-29,5475,4692,7.0,7.0
+Germany,calibration,Date,5359,5359,0,0,0,2002-05-01,2016-12-31,5359,0,1.0,1.0

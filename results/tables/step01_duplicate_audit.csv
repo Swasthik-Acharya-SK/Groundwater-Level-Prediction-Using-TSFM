@@ -1,0 +1,3 @@
+Well,Dataset,Duplicate_Date,Occurrences,Values,Value_Spread_m,Conflict_Flag
+Sweden_1,full,2016-11-01,2,"[241.51, 241.51]",0.0,False
+Sweden_1,full,2017-06-13,2,"[241.58, 241.32]",0.2600000000000193,True

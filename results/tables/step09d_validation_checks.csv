@@ -1,0 +1,9 @@
+Check_ID,Check_Name,Passed,Status,Detail
+STEP09D_01,All_11_Upstream_Artifacts_Verified,True,PASS,Loaded and SHA-256 verified all 11 Steps 8–9C artifacts
+STEP09D_02,Zero_Modification_To_Steps_4_9C_Files,True,PASS,Pre-analysis == Post-analysis SHA-256 across all 11 upstream CSVs
+STEP09D_03,All_10_Models_Represented_And_Baselines_NA,True,PASS,All 10 model configurations present; 3 baselines cleanly marked N/A_BASELINE
+STEP09D_04,No_Retroactive_Calibration_Or_Test_Refitting,True,PASS,Strictly analytical synthesis; 0 recalibration steps or Test-driven parameter adjustments run
+STEP09D_05,Block_Bootstrap_Uncertainty_Quantified,True,PASS,"Moving-block bootstrap B=2000, L=3 origins; Design_Effect=1.29–2.22"
+STEP09D_06,Miscalibration_And_Negative_Findings_Preserved,False,WARN,"Explicitly documented QuantileNHiTS overall undercoverage (70.59%), Sweden_1 DL undercoverage (49%–53%), and small n=12 Well x Horizon cells"
+STEP09D_07,Horizon_And_Well_Breakdowns_Complete,True,PASS,35 Horizon-Wise and 35 Well-Wise rows with block-bootstrap 95% CIs computed
+STEP09D_08,All_8_Research_Figures_Spec_Generated,True,PASS,Generated all 8 publication-quality 300-DPI PNG figures under results/graphs/ and presentation/figures/

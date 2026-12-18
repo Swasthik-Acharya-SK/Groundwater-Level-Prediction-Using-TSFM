@@ -1,0 +1,11 @@
+Model,Family,Prediction_Source,Execution_Mode,Device,Active_Origins_Evaluated,Failed_Origins,Test_Rows,Conformal_Rows,Init_Seconds,Inference_Seconds,Peak_VRAM_MB,Final_Batch_Size,Timestamp_UTC
+Persistence,Baseline,results/tables/step05_baseline_predictions.csv,LOADED_STEP05_CSV,cpu (Step 5 historical),222,0,1105,0,0.0,0.0,,,2026-12-15T08:32:41.282419+00:00
+Seasonal Naive,Baseline,results/tables/step05_baseline_predictions.csv,LOADED_STEP05_CSV,cpu (Step 5 historical),222,0,1105,0,0.0,0.0,,,2026-12-15T08:32:41.293413+00:00
+Day-of-Year Climatology,Baseline,results/tables/step05_baseline_predictions.csv,LOADED_STEP05_CSV,cpu (Step 5 historical),222,0,1105,0,0.0,0.0,,,2026-12-15T08:32:41.305415+00:00
+TimesFM 2.5 (200M),Zero-Shot TSFM,results/tables/step06_timesfm_predictions.csv,LOADED_STEP06B_CSV,cuda:0,222,0,1105,494,,353.12,,,2026-12-15T08:32:41.368445+00:00
+Chronos-2 Zero-Shot,Zero-Shot TSFM,results/tables/step06_chronos_predictions.csv,LOADED_STEP06C_CSV,cuda:0,222,0,1105,494,,13.98,,,2026-12-15T08:32:41.403819+00:00
+Moirai 1.1-R Base,Zero-Shot TSFM,results/tables/step06_moirai_predictions.csv,LOADED_STEP06D_CSV,cuda:0,222,0,1105,494,,138.68,,,2026-12-15T08:32:41.472436+00:00
+Chronos-2 Global LoRA,Fine-Tuned TSFM,results/tables/step07c_chronos2_lora_predictions.csv,LOADED_STEP07C_CSV,cuda:0,222,0,1105,494,,,,,2026-12-15T08:32:41.507990+00:00
+QuantileLSTM,Local DL,models/step07/quantile_lstm/best_checkpoint.pt,STEP08_CHECKPOINT_INFERENCE,cuda:0,344,0,1105,494,0.26,0.523,139.7,32.0,2026-12-15T08:32:44.332269+00:00
+QuantileNHiTS,Local DL,models/step07/quantile_nhits/best_checkpoint.pt,STEP08_CHECKPOINT_INFERENCE,cuda:0,344,0,1105,494,0.042,0.154,15.3,32.0,2026-12-15T08:32:46.819569+00:00
+QuantileTFT,Local DL,models/step07/quantile_tft/best_checkpoint.pt,STEP08_CHECKPOINT_INFERENCE,cuda:0,344,0,1105,494,0.103,0.499,304.9,32.0,2026-12-15T08:32:49.364614+00:00

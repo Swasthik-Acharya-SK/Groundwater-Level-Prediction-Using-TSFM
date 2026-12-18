@@ -1,0 +1,11 @@
+Model,Family,Is_Probabilistic,Checkpoint_ID,Checkpoint_Exists,Checkpoint_Size_MB,Best_Epoch_Or_Step,Best_TrainVal_Loss,Params_Logged,Saved_Test_CSV_Exists,Saved_Test_Rows,Saved_Conformal_CSV_Exists,Saved_Conformal_Rows,Audit_Status,Detail
+Persistence,Baseline,False,Naive-Last-Observed,True,,,,,True,1105,False,0,READY_FROM_SAVED_CSV,"Test CSV rows=1105, Conformal CSV rows=N/A (point-only baseline)"
+Seasonal Naive,Baseline,False,Lag-365d-Seasonal,True,,,,,True,1105,False,0,READY_FROM_SAVED_CSV,"Test CSV rows=1105, Conformal CSV rows=N/A (point-only baseline)"
+Day-of-Year Climatology,Baseline,False,Train-Cal-DOY-Mean,True,,,,,True,1105,False,0,READY_FROM_SAVED_CSV,"Test CSV rows=1105, Conformal CSV rows=N/A (point-only baseline)"
+TimesFM 2.5 (200M),Zero-Shot TSFM,True,google/timesfm-2.5-200m-pytorch,True,,,,,True,1105,True,494,READY_FROM_SAVED_CSV,"Test CSV rows=1105, Conformal CSV rows=494"
+Chronos-2 Zero-Shot,Zero-Shot TSFM,True,amazon/chronos-2,True,,,,,True,1105,True,494,READY_FROM_SAVED_CSV,"Test CSV rows=1105, Conformal CSV rows=494"
+Moirai 1.1-R Base,Zero-Shot TSFM,True,Salesforce/moirai-1.1-R-base,True,,,,,True,1105,True,494,READY_FROM_SAVED_CSV,"Test CSV rows=1105, Conformal CSV rows=494"
+Chronos-2 Global LoRA,Fine-Tuned TSFM,True,amazon/chronos-2+global_lora,True,4.636,400.0,5.254487037658691,,True,1105,True,494,READY_FROM_SAVED_CSV,"Test CSV rows=1105, Conformal CSV rows=494"
+QuantileLSTM,Local DL,True,models/step07/quantile_lstm/best_checkpoint.pt,True,0.982,8.0,0.165043,255874.0,False,0,False,0,CHECKPOINT_READY_FOR_INFERENCE,Trained Step 7D checkpoint verified (0.982 MB); Step 8 runs deterministic inference without retraining
+QuantileNHiTS,Local DL,True,models/step07/quantile_nhits/best_checkpoint.pt,True,3.604,3.0,0.190442,942190.0,False,0,False,0,CHECKPOINT_READY_FOR_INFERENCE,Trained Step 7D checkpoint verified (3.604 MB); Step 8 runs deterministic inference without retraining
+QuantileTFT,Local DL,True,models/step07/quantile_tft/best_checkpoint.pt,True,0.63,1.0,0.177685,160137.0,False,0,False,0,CHECKPOINT_READY_FOR_INFERENCE,Trained Step 7D checkpoint verified (0.63 MB); Step 8 runs deterministic inference without retraining

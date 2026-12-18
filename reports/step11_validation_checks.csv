@@ -1,0 +1,10 @@
+Check_Name,Status,Actual,Expected,Notes
+All_10_Models_Represented,PASS,"overall=10, hw=10, ww=10",10 / 10 / 10,3 deterministic baselines + 4 TSFMs + 3 local PyTorch DL models
+All_5_Wells_And_5_Horizons,PASS,"wells=5, horizons=5","5 wells, 5 horizons",All 50 Well-Wise and 50 Horizon-Wise strata complete
+Deterministic_Baselines_NA_Separated,PASS,"prob_rows=7, det_overall=3","7 probabilistic, 3 deterministic","Persistence, Seasonal Naive, DOY Climatology explicitly excluded from interval plots"
+Zero_Duplicate_Result_Records,PASS,"dup_ov=0, dup_hw=0, dup_ww=0",0 duplicates,"Checked Model, Model x Horizon, Model x Well keys"
+Finite_Authoritative_Metrics,PASS,"point_finite=True, prob_finite=True",True / True,Verified finite values across all exported Step 11 tables
+Test_Split_Isolation_And_Point_Invariance,PASS,"splits={'Test'}, max_q50_diff=0.00e+00","splits={'Test'}, diff<=1e-12",Step 11 interval examples use strictly independent Test rows with zero Q50 drift
+Step11_Figures_Created,PASS,9/9,9/9,Missing: none
+Negative_Calibration_Findings_Preserved,WARN,QuantileNHiTS=UNDERCOVERING (70.59%),Explicitly flagged UNDERCOVERING,Honest preservation of marginal QuantileNHiTS undercoverage and Sweden_1 local DL collapse
+Upstream_Steps0_to_10_Unmodified,PASS,7/7 unchanged,7/7 unchanged,Changed: none

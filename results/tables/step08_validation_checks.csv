@@ -1,0 +1,23 @@
+Check_ID,Check_Name,Passed,Status,Detail
+STEP08_01,All_10_Models_Inventoried,True,PASS,Inventoried 10/10 models
+STEP08_02,All_Required_Checkpoints_Identified,True,PASS,Checkpoints present=10/10
+STEP08_03,Correct_Test_Split_Loaded,True,PASS,"Unique Test origins=222 (expected 222), canonical targets=1105 (expected 1105)"
+STEP08_04,Correct_Conformal_Split_Loaded,True,PASS,"Active Conformal origins=122 (of 123 scheduled; 1 gap origin yields 0 targets), canonical targets=494 (expected 494)"
+STEP08_05,Correct_Forecast_Horizons,True,PASS,"Horizons=[7, 30, 90, 180, 365]"
+STEP08_06,No_Future_Context_Leakage,True,PASS,"Exact Target_Date-Origin_Date==Horizon=True, Origin_Is_Observed=True; causal context <= Origin_Date enforced"
+STEP08_07,Only_Genuine_Observed_Targets_Scored,True,PASS,Target_Is_Observed=True for all 14508 rows (non-observed=0)
+STEP08_08,Exact_Target_Matching,True,PASS,"Target/matched date mismatches=0, extra keys=0"
+STEP08_09,Actual_Value_Parity,True,PASS,Max |Actual_model - Actual_canonical| across all models & splits = 0.000e+00 m
+STEP08_10,Duplicate_Predictions_Checked,True,PASS,"Total duplicate (Model, Well, Origin_Date, Horizon) keys = 0"
+STEP08_11,Missing_Predictions_Audited,True,PASS,Test missing=0/11050; Probabilistic Conformal missing=0/3458 (Baselines Conformal N/A audited)
+STEP08_12,Non_Finite_Values_Checked,True,PASS,Non-finite point/quantile predictions across all splits = 0
+STEP08_13,All_Model_Coverage_Counts_Reported,True,PASS,All 10 models verified at 1105/1105 (100.0%) Test targets
+STEP08_14,Common_Target_Comparison_Constructed,True,PASS,Common intersection rows=11050 (1105 per model x 10 models)
+STEP08_15,Full_Coverage_Comparison_Constructed,True,PASS,Full Test=11050 rows (10x1105); Full Probabilistic Conformal=3458 rows (7x494)
+STEP08_16,Metrics_Use_Consistent_Definitions,True,PASS,"All 10 models scored identically on MAE, RMSE, MASE (train-only denom), Mean_Bias, Pooled_KGE, Mean_Well_KGE"
+STEP08_17,KGE_Aggregation_Clearly_Distinguished,True,PASS,Pooled_KGE (0.999+ cross-elevation artifact) vs Mean_Well_KGE reported separately; min |diff|=0.4049
+STEP08_18,Raw_Quantile_Crossing_Preserved_And_Reported,False,WARN,"Preserved Chronos-2 Zero-Shot raw crossing (Test rate=0.0905%, 1/1105 Test row unmodified; 0 crossings in all other 6 probabilistic models)"
+STEP08_19,No_Step9_Calibration_Applied,True,PASS,All probabilistic intervals scored strictly as Uncalibrated_Raw (Pre-Step-9)
+STEP08_20,No_Existing_Checkpoints_Overwritten,True,PASS,Step 5/6/7 prediction CSVs and all Step 7 checkpoints remain untouched read-only inputs
+STEP08_21,No_Models_Retrained,True,PASS,QuantileLSTM/NHiTS/TFT executed via torch.no_grad() checkpoint inference only (3/3 DL models)
+STEP08_22,Execution_Reproducibility_Documented,True,PASS,"Python=3.11.9, canonical seed=42, deterministic Step 4 schedule"

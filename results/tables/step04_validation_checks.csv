@@ -1,0 +1,6 @@
+Well,Valid_Test_Origins,Excluded_Test_Origins,Min_Context_365d_OK,Max_Gap_30d_Not_Crossed,Zero_Future_Context_Leak,All_Origins_Observed_Dates,Full_365d_Horizon_In_Test,Unique_Target_Match_OK,Conformal_Cal_Strictly_PreTest,Boundary_Gap_Isolated
+Netherlands,26,13,True,True,True,True,True,True,True,True
+USA,49,0,True,True,True,True,True,True,True,True
+Sweden_1,49,0,True,True,True,True,True,True,True,True
+Sweden_2,49,0,True,True,True,True,True,True,True,True
+Germany,49,0,True,True,True,True,True,True,True,True

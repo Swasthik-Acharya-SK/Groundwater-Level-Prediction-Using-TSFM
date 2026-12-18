@@ -1,0 +1,25 @@
+Model,Check_Name,Passed,Detail,Status
+QuantileLSTM,All_Five_Wells_Included,True,"wells=['Germany', 'Netherlands', 'Sweden_1', 'Sweden_2', 'USA']",PASS
+QuantileLSTM,Zero_Data_Leakage_Four_Way_Splits,True,"split_checks=5/5, train_wins=2619, val_wins=258",PASS
+QuantileLSTM,No_Interpolated_Targets_In_Loss,True,MaskedPinballLoss masks observed == False to zero,PASS
+QuantileLSTM,Best_Checkpoint_Selected_On_Train_Val,True,"best_ep=8, best_val=0.16504",PASS
+QuantileLSTM,Training_And_Validation_Histories_NonEmpty,True,epochs_completed=16,PASS
+QuantileLSTM,Quantile_Q10_Q90_Finite_And_Ordered,True,"shape=(16, 365, 9), min_step_diff=3.033e-02",PASS
+QuantileLSTM,Checkpoint_Reload_Equivalent,True,"reloaded_val_loss=0.16504, diff=0.00e+00",PASS
+QuantileLSTM,Zero_Test_Predictions_Generated,True,Step 7D performs training & checkpoint validation only; no Test inference run,PASS
+QuantileNHiTS,All_Five_Wells_Included,True,"wells=['Germany', 'Netherlands', 'Sweden_1', 'Sweden_2', 'USA']",PASS
+QuantileNHiTS,Zero_Data_Leakage_Four_Way_Splits,True,"split_checks=5/5, train_wins=2619, val_wins=258",PASS
+QuantileNHiTS,No_Interpolated_Targets_In_Loss,True,MaskedPinballLoss masks observed == False to zero,PASS
+QuantileNHiTS,Best_Checkpoint_Selected_On_Train_Val,True,"best_ep=3, best_val=0.19044",PASS
+QuantileNHiTS,Training_And_Validation_Histories_NonEmpty,True,epochs_completed=11,PASS
+QuantileNHiTS,Quantile_Q10_Q90_Finite_And_Ordered,True,"shape=(16, 365, 9), min_step_diff=3.201e-02",PASS
+QuantileNHiTS,Checkpoint_Reload_Equivalent,True,"reloaded_val_loss=0.19044, diff=0.00e+00",PASS
+QuantileNHiTS,Zero_Test_Predictions_Generated,True,Step 7D performs training & checkpoint validation only; no Test inference run,PASS
+QuantileTFT,All_Five_Wells_Included,True,"wells=['Germany', 'Netherlands', 'Sweden_1', 'Sweden_2', 'USA']",PASS
+QuantileTFT,Zero_Data_Leakage_Four_Way_Splits,True,"split_checks=5/5, train_wins=2619, val_wins=258",PASS
+QuantileTFT,No_Interpolated_Targets_In_Loss,True,MaskedPinballLoss masks observed == False to zero,PASS
+QuantileTFT,Best_Checkpoint_Selected_On_Train_Val,True,"best_ep=1, best_val=0.17769",PASS
+QuantileTFT,Training_And_Validation_Histories_NonEmpty,True,epochs_completed=9,PASS
+QuantileTFT,Quantile_Q10_Q90_Finite_And_Ordered,True,"shape=(16, 365, 9), min_step_diff=6.875e-02",PASS
+QuantileTFT,Checkpoint_Reload_Equivalent,True,"reloaded_val_loss=0.17769, diff=0.00e+00",PASS
+QuantileTFT,Zero_Test_Predictions_Generated,True,Step 7D performs training & checkpoint validation only; no Test inference run,PASS

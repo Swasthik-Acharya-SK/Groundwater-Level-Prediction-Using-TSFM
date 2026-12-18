@@ -1,0 +1,35 @@
+Stage,Model,Artifact_Kind,Relative_Path,Status,Exists,Row_Count,Size_KB
+Step 5,"Baselines (Persistence, Seasonal Naive, DOY Clim.)",Test Predictions,results\tables\step05_baseline_predictions.csv,PRESENT,True,3315.0,525.88
+Step 5,"Baselines (Persistence, Seasonal Naive, DOY Clim.)",Metrics,results\tables\step05_baseline_metrics.csv,PRESENT,True,75.0,13.75
+Step 5,"Baselines (Persistence, Seasonal Naive, DOY Clim.)",Summary,results\tables\step05_baseline_summary.csv,PRESENT,True,58.0,10.37
+Step 5,"Baselines (Persistence, Seasonal Naive, DOY Clim.)",Validation Checks,results\tables\step05_baseline_validation_checks.csv,PRESENT,True,5.0,0.52
+Step 6B,TimesFM 2.5 (200M),Test Predictions,results\tables\step06_timesfm_predictions.csv,PRESENT,True,1105.0,560.73
+Step 6B,TimesFM 2.5 (200M),Conformal Predictions,results\predictions\step06_timesfm_conformal_predictions.csv,PRESENT,True,494.0,259.67
+Step 6B,TimesFM 2.5 (200M),Metrics,results\tables\step06_timesfm_metrics.csv,PRESENT,True,25.0,7.59
+Step 6B,TimesFM 2.5 (200M),Summary,results\tables\step06_timesfm_summary.csv,PRESENT,True,36.0,9.62
+Step 6B,TimesFM 2.5 (200M),Validation Checks,results\tables\step06_timesfm_validation_checks.csv,PRESENT,True,10.0,1.09
+Step 6B,TimesFM 2.5 (200M),Execution Log,results\tables\step06_timesfm_execution_log.csv,PRESENT,True,1.0,0.69
+Step 6B,TimesFM 2.5 (200M),300-DPI Figure,results\graphs\step06_timesfm_vs_baselines.png,PRESENT,True,,451.66
+Step 6B,TimesFM 2.5 (200M),300-DPI Figure,results\graphs\step06_timesfm_wellwise_comparison.png,PRESENT,True,,522.1
+Step 6B,TimesFM 2.5 (200M),300-DPI Figure,results\graphs\step06_timesfm_quantile_forecasts.png,PRESENT,True,,1746.88
+Step 6B,TimesFM 2.5 (200M),300-DPI Figure,results\graphs\step06_timesfm_interval_diagnostics.png,PRESENT,True,,320.32
+Step 6C,Chronos-2,Test Predictions,results\tables\step06_chronos_predictions.csv,PRESENT,True,1105.0,535.41
+Step 6C,Chronos-2,Conformal Predictions,results\predictions\step06_chronos_conformal_predictions.csv,PRESENT,True,494.0,248.27
+Step 6C,Chronos-2,Metrics,results\tables\step06_chronos_metrics.csv,PRESENT,True,25.0,7.4
+Step 6C,Chronos-2,Summary,results\tables\step06_chronos_summary.csv,PRESENT,True,36.0,9.48
+Step 6C,Chronos-2,Validation Checks,results\tables\step06_chronos_validation_checks.csv,PRESENT,True,10.0,1.07
+Step 6C,Chronos-2,Execution Log,results\tables\step06_chronos_execution_log.csv,PRESENT,True,1.0,0.63
+Step 6C,Chronos-2,300-DPI Figure,results\graphs\step06_chronos_vs_baselines.png,PRESENT,True,,445.58
+Step 6C,Chronos-2,300-DPI Figure,results\graphs\step06_chronos_wellwise_comparison.png,PRESENT,True,,508.95
+Step 6C,Chronos-2,300-DPI Figure,results\graphs\step06_chronos_quantile_forecasts.png,PRESENT,True,,1792.33
+Step 6C,Chronos-2,300-DPI Figure,results\graphs\step06_chronos_interval_diagnostics.png,PRESENT,True,,302.7
+Step 6D,Moirai 1.1-R Base,Test Predictions,results\tables\step06_moirai_predictions.csv,PRESENT,True,1105.0,562.77
+Step 6D,Moirai 1.1-R Base,Conformal Predictions,results\predictions\step06_moirai_conformal_predictions.csv,PRESENT,True,494.0,260.42
+Step 6D,Moirai 1.1-R Base,Metrics,results\tables\step06_moirai_metrics.csv,PRESENT,True,25.0,7.57
+Step 6D,Moirai 1.1-R Base,Summary,results\tables\step06_moirai_summary.csv,PRESENT,True,36.0,9.52
+Step 6D,Moirai 1.1-R Base,Validation Checks,results\tables\step06_moirai_validation_checks.csv,PRESENT,True,10.0,1.08
+Step 6D,Moirai 1.1-R Base,Execution Log,results\tables\step06_moirai_execution_log.csv,PRESENT,True,1.0,0.7
+Step 6D,Moirai 1.1-R Base,300-DPI Figure,results\graphs\step06_moirai_vs_baselines.png,PRESENT,True,,468.99
+Step 6D,Moirai 1.1-R Base,300-DPI Figure,results\graphs\step06_moirai_wellwise_comparison.png,PRESENT,True,,521.13
+Step 6D,Moirai 1.1-R Base,300-DPI Figure,results\graphs\step06_moirai_quantile_forecasts.png,PRESENT,True,,1944.09
+Step 6D,Moirai 1.1-R Base,300-DPI Figure,results\graphs\step06_moirai_interval_diagnostics.png,PRESENT,True,,304.81

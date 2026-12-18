@@ -1,0 +1,40 @@
+Check_Name,Passed,Status,Detail,Stage,Model,Device
+Chronological_Four_Way_Ordering,True,PASS,Verified across 5 wells,Split_Leakage,,
+Zero_Partition_Date_Overlaps,True,PASS,"Disjoint Date sets across Train_Fit, Train_Val, Val_Conformal, Test",Split_Leakage,,
+No_Gaps_Gt_30d_In_Train_Or_Val,True,PASS,Max consecutive missing run <= 30d inside Train_Fit & Train_Val,Split_Leakage,,
+No_Interpolated_Targets_In_Loss_Array,True,PASS,All interpolated & missing rows masked to NaN in target_observed_only,Split_Leakage,,
+Scaler_Fit_Strictly_On_Train_Fit,True,PASS,Per-well mean/std match Train_Fit observed values within 1e-9,Split_Leakage,,
+Train_Fit_Targets_LE_Train_Fit_End,True,PASS,checked 613 windows,Window_Leakage,All,cuda:0
+Train_Val_Targets_LE_Train_Val_End,True,PASS,checked 60 windows,Window_Leakage,All,cuda:0
+Mask_Excludes_NonFinite_Targets,True,PASS,all masked targets finite,Window_Leakage,All,cuda:0
+Zero_Cross_Well_Concatenation,True,PASS,windows extracted per well independently,Window_Leakage,All,cuda:0
+Forward_Shape_365x9,True,PASS,"shape=(8, 365, 9)",Model_Smoke,QuantileLSTM,cuda:0
+Finite_Masked_Pinball_Loss,True,PASS,"train_loss=0.3438, val_loss=0.3284",Model_Smoke,QuantileLSTM,cuda:0
+Backprop_Parameter_Update,True,PASS,max_param_delta=1.000e-03,Model_Smoke,QuantileLSTM,cuda:0
+NonCrossing_Q10_Q90_Ordering,True,PASS,min_step_diff=6.259e-01,Model_Smoke,QuantileLSTM,cuda:0
+Checkpoint_Save_Load_Match,True,PASS,max_reload_diff=0.000e+00,Model_Smoke,QuantileLSTM,cuda:0
+Forward_Shape_365x9,True,PASS,"shape=(8, 365, 9)",Model_Smoke,QuantileNHiTS,cuda:0
+Finite_Masked_Pinball_Loss,True,PASS,"train_loss=0.3435, val_loss=0.3064",Model_Smoke,QuantileNHiTS,cuda:0
+Backprop_Parameter_Update,True,PASS,max_param_delta=1.000e-03,Model_Smoke,QuantileNHiTS,cuda:0
+NonCrossing_Q10_Q90_Ordering,True,PASS,min_step_diff=3.653e-01,Model_Smoke,QuantileNHiTS,cuda:0
+Checkpoint_Save_Load_Match,True,PASS,max_reload_diff=0.000e+00,Model_Smoke,QuantileNHiTS,cuda:0
+Forward_Shape_365x9,True,PASS,"shape=(8, 365, 9)",Model_Smoke,QuantileTFT,cuda:0
+Finite_Masked_Pinball_Loss,True,PASS,"train_loss=0.3761, val_loss=0.3117",Model_Smoke,QuantileTFT,cuda:0
+Backprop_Parameter_Update,True,PASS,max_param_delta=1.000e-03,Model_Smoke,QuantileTFT,cuda:0
+NonCrossing_Q10_Q90_Ordering,True,PASS,min_step_diff=2.697e-01,Model_Smoke,QuantileTFT,cuda:0
+Checkpoint_Save_Load_Match,True,PASS,max_reload_diff=0.000e+00,Model_Smoke,QuantileTFT,cuda:0
+Forward_Shape_365x9,True,PASS,"shape=(8, 365, 9)",CPU_Parity_Smoke,QuantileLSTM,cpu
+Finite_Masked_Pinball_Loss,True,PASS,"train_loss=0.3439, val_loss=0.3284",CPU_Parity_Smoke,QuantileLSTM,cpu
+Backprop_Parameter_Update,True,PASS,max_param_delta=1.000e-03,CPU_Parity_Smoke,QuantileLSTM,cpu
+NonCrossing_Q10_Q90_Ordering,True,PASS,min_step_diff=6.260e-01,CPU_Parity_Smoke,QuantileLSTM,cpu
+Checkpoint_Save_Load_Match,True,PASS,max_reload_diff=0.000e+00,CPU_Parity_Smoke,QuantileLSTM,cpu
+Forward_Shape_365x9,True,PASS,"shape=(8, 365, 9)",CPU_Parity_Smoke,QuantileNHiTS,cpu
+Finite_Masked_Pinball_Loss,True,PASS,"train_loss=0.3432, val_loss=0.3072",CPU_Parity_Smoke,QuantileNHiTS,cpu
+Backprop_Parameter_Update,True,PASS,max_param_delta=1.000e-03,CPU_Parity_Smoke,QuantileNHiTS,cpu
+NonCrossing_Q10_Q90_Ordering,True,PASS,min_step_diff=3.744e-01,CPU_Parity_Smoke,QuantileNHiTS,cpu
+Checkpoint_Save_Load_Match,True,PASS,max_reload_diff=0.000e+00,CPU_Parity_Smoke,QuantileNHiTS,cpu
+Forward_Shape_365x9,True,PASS,"shape=(8, 365, 9)",CPU_Parity_Smoke,QuantileTFT,cpu
+Finite_Masked_Pinball_Loss,True,PASS,"train_loss=0.3755, val_loss=0.3116",CPU_Parity_Smoke,QuantileTFT,cpu
+Backprop_Parameter_Update,True,PASS,max_param_delta=1.000e-03,CPU_Parity_Smoke,QuantileTFT,cpu
+NonCrossing_Q10_Q90_Ordering,True,PASS,min_step_diff=2.697e-01,CPU_Parity_Smoke,QuantileTFT,cpu
+Checkpoint_Save_Load_Match,True,PASS,max_reload_diff=0.000e+00,CPU_Parity_Smoke,QuantileTFT,cpu

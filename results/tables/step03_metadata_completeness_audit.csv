@@ -1,0 +1,6 @@
+Well,Total_Metadata_Fields_Checked,Available_Fields,Missing_or_Unreported_Fields,Unreported_Field_Names
+Netherlands,21,15,6,"Hydraulic_Conductivity, Transmissivity, Storativity_Specific_Yield, Borehole_Depth_m, Depth_to_Groundwater_Avg_m, Distance_to_Surface_Water_km"
+USA,21,15,6,"Overburden_or_Cover, Hydraulic_Conductivity, Transmissivity, Storativity_Specific_Yield, Borehole_Depth_m, Depth_to_Groundwater_Avg_m"
+Sweden_1,21,12,9,"Climate_Koppen, Hydraulic_Conductivity, Transmissivity, Storativity_Specific_Yield, Surface_Elevation_masl, Distance_to_Surface_Water_km, Avg_Yearly_Temp_C, Avg_Yearly_Precip_mm, Avg_Yearly_ETp_mm"
+Sweden_2,21,16,5,"Hydraulic_Conductivity, Transmissivity, Storativity_Specific_Yield, Surface_Elevation_masl, Distance_to_Surface_Water_km"
+Germany,21,14,7,"Screen_Depth_Desc, Head_Data_Provider, Hydraulic_Conductivity, Transmissivity, Storativity_Specific_Yield, Borehole_Depth_m, Distance_to_Surface_Water_km"

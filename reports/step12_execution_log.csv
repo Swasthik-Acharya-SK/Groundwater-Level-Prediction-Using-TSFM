@@ -1,0 +1,2 @@
+Timestamp_UTC,Checks_Pass,Checks_Warn,Checks_Fail,References_Total,References_Verified_In_Repo,References_Manual_Bib_Required,Report_Sections,Final_Results_Summary_SHA256,Readiness_Verdict
+2026-12-15T04:19:45.564922+00:00,11,2,0,7,2,5,30,cd5cd2af1249f8f9fb5b1dcadce7017621634948ee21180bfa871af3e3312903,CONDITIONALLY_READY_MANUAL_BIB_AND_ADVISOR_SIGN_OFF

@@ -1,0 +1,6 @@
+Well,Latitude,Longitude,Surface_Elevation_masl,Borehole_Depth_m,Depth_to_Groundwater_Avg_m,Distance_to_Surface_Water_km,Avg_Yearly_Temp_C,Avg_Yearly_Precip_mm,Avg_Yearly_ETp_mm
+Netherlands,52.995632,6.415311,11.35,,,,9.9,876.0,559.0
+USA,41.8085333,-72.2921056,156.9,,,6.83,8.9,1344.0,956.0
+Sweden_1,66.387666,21.575601,,57.0,1.6,,,,
+Sweden_2,68.3553839,18.818748,,7.4,5.8,,0.0,353.0,332.0
+Germany,48.923542,11.354495,375.0,,0.9,,8.7,692.0,641.0

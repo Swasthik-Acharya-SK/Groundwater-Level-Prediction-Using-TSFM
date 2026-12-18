@@ -1,0 +1,18 @@
+Check_Name,Passed,Status,Detail
+1_Correct_Chronos2_Base_Checkpoint,True,PASS,base=amazon/chronos-2
+2_Genuine_LoRA_Adapter_Created,True,PASS,adapter_dir=C:\Users\Swasthik Acharya\.gemini\antigravity\scratch\Groundwater_TSFM_Project\models\chronos2_global_lora\best_lora_checkpoint
+3_Correct_Trainable_Parameter_Count,True,PASS,"trainable=1206912, total=120684576, pct=1.0001%"
+4_Only_Training_Period_Data_Used,True,PASS,Train_Fit segments strictly <= Train_Fit_End across all 5 wells
+5_No_Calibration_Or_Test_Leakage,True,PASS,Zero overlap with Val_Conformal or Test; calibration strictly before Test
+6_Chronological_Validation_Split,True,PASS,Sequential Train_Fit -> Train_Val (last 1 yr before Val_Conformal) -> Val_Conformal -> Test
+7_Successful_Gradient_Updates,True,PASS,"max_weight_delta=1.772e-03, changed_tensors=97"
+8_Checkpoint_Saved_And_Reloaded,True,PASS,reload_max_diff=0.000e+00
+9_Adapter_Attached_To_Base_And_Diverges,True,PASS,"changed_merged_layers=97, max_param_diff=6.565e-04, smoke_diff_vs_base=0.7955m"
+10_Genuine_FineTuned_Inference_Completed,True,PASS,"Test=1105, Conformal=494, inference_s=22.74, peak_vram_mb=1439.7"
+11_Correct_Forecast_Horizons,True,PASS,"Horizons present=[7, 30, 90, 180, 365], exact_lead_delta=True"
+12_Exact_Target_Matching,True,PASS,"daily_exact_0d=True, weekly_within_±3d=True | TSFM test rows=1105 vs Step 5 reference=1105; exact key+actual match=True"
+13_No_NaN_Or_Inf_Predictions,True,PASS,"Prediction_finite=True, Q10..Q90_finite=True"
+14_All_Eligible_Origins_Accounted,True,PASS,"Test origins=222, Conformal scheduled=123 (122 active / 494 rows), failed=0"
+15_No_Mock_Or_Fallback_Predictions,True,PASS,Genuine Chronos2Pipeline CUDA inference on cuda:0
+16_Probabilistic_Quantile_Ordering,True,PASS,Monotonicity rate=100.00% across 1599 rows
+17_Reproducible_Execution_Configuration,True,PASS,"seed=42, saved config & execution logs verified"

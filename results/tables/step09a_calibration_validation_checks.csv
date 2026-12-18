@@ -1,0 +1,17 @@
+Check_ID,Check_Name,Passed,Status,Detail
+STEP09A_01,All_10_Models_Audited_And_7_Prob_Identified,True,PASS,Audited 10 models: 7 probabilistic for calibration + 3 deterministic baselines marked N/A
+STEP09A_02,Three_Baselines_Explicitly_Marked_NA,True,PASS,"Baseline statuses=['N/A_POINT_ONLY_BASELINE', 'N/A_POINT_ONLY_BASELINE', 'N/A_POINT_ONLY_BASELINE']"
+STEP09A_03,Scheduled_123_And_Active_122_Calibration_Origins,True,PASS,"Scheduled=123, Active=122 (USA 2016-11-15 yields 0 targets before Calibration_End)"
+STEP09A_04,Expected_494_Targets_Per_Probabilistic_Model,True,PASS,"All 7 probabilistic models have 494/494 matched targets (3,458 total)"
+STEP09A_05,All_Five_Wells_And_Five_Horizons_Present,True,PASS,"Wells=['Germany', 'Netherlands', 'Sweden_1', 'Sweden_2', 'USA'], Horizons=[7, 30, 90, 180, 365]"
+STEP09A_06,Zero_Missing_And_Zero_Extra_Keys,True,PASS,"Missing=0, Extra=0"
+STEP09A_07,Zero_Duplicate_Keys,True,PASS,"Total duplicate (Well, Origin_Date, Horizon) keys across 7 models = 0"
+STEP09A_08,Actual_Value_Parity_Exact,True,PASS,Max |Actual_model - Actual_canonical| across 7 models = 0.00e+00 m
+STEP09A_09,Exact_Date_Alignment_And_Weekly_Tolerance,True,PASS,"0 Target_Date mismatches and 0 Matched_Actual_Date mismatches; daily=0d, Sweden +/-3d respected"
+STEP09A_10,Only_Genuine_Observed_Calibration_Targets,True,PASS,"Target_Is_Observed=True across all 3,458 calibration rows (non-observed=0)"
+STEP09A_11,Zero_NaN_Or_Inf_In_Calibration_Predictions,True,PASS,"Non-finite entries across Actual, Prediction, Q10..Q90 = 0"
+STEP09A_12,All_9_Quantile_Columns_Present_And_Ordered,True,PASS,9/9 Q10..Q90 columns present for all 7 models; raw Conformal crossings=0/3458 (100.00% monotonic)
+STEP09A_13,Standalone_Step6_And_Step7C_CSV_Parity,True,PASS,Unified Step 8 conformal predictions match Step 6B/6C/6D/7C standalone conformal CSVs (0.00e+00 diff)
+STEP09A_14,Strict_Chronological_Calibration_Vs_Test_Separation,True,PASS,"For every well, max Cal Target_Date <= Calibration_End and max Cal Matched_Actual_Date < min Test Matched_Actual_Date"
+STEP09A_15,Small_Cell_Sample_Size_Warning_For_Step9B,False,WARN,"Per-(Well, Horizon) cell counts range from n=12 (Sweden/USA H=365d) to n=25 (H=7d); Step 9B must consider finite-sample variance vs horizon pooling"
+STEP09A_16,Zero_Conformal_Scores_Computed_And_Step8_Preserved,True,PASS,"Step 9A strictly read-only: allow_test_data_in_calibration=False, 0 calibration adjustments computed, Step 8 CSVs untouched"

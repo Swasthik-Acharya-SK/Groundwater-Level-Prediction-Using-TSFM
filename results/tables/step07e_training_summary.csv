@@ -1,0 +1,5 @@
+Model,Audit_Status,Hardware,Parameters,Random_Seed,Wells_Covered,Epochs_Completed,Best_Epoch,Best_Train_Val_Loss,Audit_Recomputed_Val_Loss,Final_Train_Fit_Loss,Best_vs_Last_Max_Diff,Reload_Weight_Diff,Full_TrainVal_Shape,Full_TrainVal_Min_Q_Diff,Peak_VRAM_MB,Duration_Seconds
+QuantileLSTM,VERIFIED_READY,cuda:0 (NVIDIA GeForce RTX 2050),255874.0,42,5.0,16.0,8.0,0.165043,0.165043,0.137797,0.353783,0.0,"(258, 365, 9)",0.024802,126.79,44.0
+QuantileNHiTS,VERIFIED_READY,cuda:0 (NVIDIA GeForce RTX 2050),942190.0,42,5.0,11.0,3.0,0.190442,0.190442,0.145532,0.239946,0.0,"(258, 365, 9)",0.007344,33.3,28.5
+QuantileTFT,VERIFIED_READY,cuda:0 (NVIDIA GeForce RTX 2050),160137.0,42,5.0,9.0,1.0,0.177685,0.177685,0.11245,0.421524,0.0,"(258, 365, 9)",0.056094,351.71,54.93
+Chronos2_Global_LoRA,PENDING_COLAB_GPU,Pending Colab T4 GPU,,42,,,,,,,,,PENDING,,,

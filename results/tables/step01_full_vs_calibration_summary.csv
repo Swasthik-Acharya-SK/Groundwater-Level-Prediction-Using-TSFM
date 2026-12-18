@@ -1,0 +1,6 @@
+Well,Sampling_Type,Cal_Rows,Cal_Start,Cal_End,Full_Rows,Full_Unique_Dates,Test_Rows_Raw,Test_Unique_Dates,First_Test_Date,Last_Test_Date,Cal_End_to_First_Test_Days,Test_Max_Gap_Days,Test_Irregular_Intervals
+Netherlands,Daily,5696,2000-01-01,2015-09-10,7223,7223,1527,1527,2016-09-23,2020-11-27,379,1.0,0
+USA,Daily,5268,2002-03-01,2016-12-26,7042,7042,1774,1774,2017-01-18,2021-12-31,23,9.0,11
+Sweden_1,Weekly,783,2001-01-02,2015-12-29,1046,1044,263,261,2016-01-05,2020-12-29,7,7.0,2
+Sweden_2,Weekly,783,2001-01-02,2015-12-29,1044,1044,261,261,2016-01-05,2020-12-29,7,7.0,0
+Germany,Daily,5359,2002-05-01,2016-12-31,7185,7185,1826,1826,2017-01-01,2021-12-31,1,1.0,0

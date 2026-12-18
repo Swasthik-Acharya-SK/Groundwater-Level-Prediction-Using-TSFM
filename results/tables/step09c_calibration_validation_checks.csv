@@ -1,0 +1,11 @@
+Check_ID,Check_Name,Passed,Status,Detail
+STEP09C_01,Untouched_1105_Test_Targets_Per_Prob_Model,True,PASS,Loaded 7735 Test rows across 7 probabilistic models (222 origins)
+STEP09C_02,Frozen_Step09B_Parameters_Applied_Unmodified,True,PASS,"SHA256 unchanged (params=d6f750be53b186b2, test=95e8bb194f3ad166); applied 105 frozen Horizon_Wise rows"
+STEP09C_03,Three_Baselines_Explicitly_Marked_NA,True,PASS,"3 deterministic baselines kept N/A: ['Persistence', 'Seasonal Naive', 'Day-of-Year Climatology']"
+STEP09C_04,Zero_Duplicates_And_Exact_Actual_Parity,True,PASS,"Duplicate keys=0, max |Actual_cal - Actual_raw|=0.00e+00 m"
+STEP09C_05,Zero_NonFinite_Calibrated_Values,True,PASS,Non-finite values across Prediction & Q10_Cal..Q90_Cal = 0
+STEP09C_06,Point_Metric_Invariance_Verified,True,PASS,"Max diffs: Q50=0.00e+00, MAE=0.00e+00, RMSE=0.00e+00, MASE=0.00e+00, Mean_Well_KGE=0.00e+00"
+STEP09C_07,Quantile_Ordering_Preserved_And_Monotonic,True,PASS,Raw crossings preserved (1 row); Pre-mono CQR crossings=83 -> Post-mono crossings=0
+STEP09C_08,Model_Well_Horizon_Tables_Complete,True,PASS,"Overall=10, Horizon_Wise=35, Well_Wise=35"
+STEP09C_09,Residual_Under_Or_Overcoverage_Audited,False,WARN,"Overall 80% flags: under=['QuantileNHiTS'], over=[]; Well-wise flags (of 35): under=10, over=6"
+STEP09C_10,WIS_And_Width_Diagnostics_Audited,True,PASS,WIS improved in 6/7 models; mean PICP_80 moved from 68.84% to 78.27%

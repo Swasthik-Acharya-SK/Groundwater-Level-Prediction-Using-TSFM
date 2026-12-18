@@ -1,0 +1,6 @@
+Well,Valid_Origins_Evaluated,Target_Slots_Expected,Matched_Target_Slots,Unmatched_Target_Slots,Identical_Targets_Across_Models,No_Future_Obs_Used,No_Interpolated_Targets_Used,Training_MASE_Denominator_m,Any_NaN_Predictions
+Netherlands,26,130,130,0,True,True,True,0.09146739130434789,False
+USA,49,245,240,5,True,True,True,0.8651141206731913,False
+Sweden_1,49,245,245,0,True,True,True,0.2466932907348251,False
+Sweden_2,49,245,245,0,True,True,True,0.6092811501597475,False
+Germany,49,245,245,0,True,True,True,0.2644603472548104,False

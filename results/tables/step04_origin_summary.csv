@@ -1,0 +1,6 @@
+Well,Test_Candidate_Origins,Test_Excluded_Origins,Test_Valid_Origins,Test_First_Valid_Origin,Test_Last_Valid_Origin,Test_Hits_7d,Test_Hits_30d,Test_Hits_90d,Test_Hits_180d,Test_Hits_365d,Cal_Conformal_Hits_7d,Cal_Conformal_Hits_30d,Cal_Conformal_Hits_90d,Cal_Conformal_Hits_180d,Cal_Conformal_Hits_365d
+Netherlands,39,13,26,2017-10-18,2019-11-07,26,26,26,26,26,25,24,22,19,13
+USA,49,0,49,2017-01-18,2020-12-28,47,47,48,49,49,23,21,20,16,12
+Sweden_1,49,0,49,2016-01-05,2019-12-10,49,49,49,49,49,24,23,21,18,12
+Sweden_2,49,0,49,2016-01-05,2019-12-10,49,49,49,49,49,24,23,21,18,12
+Germany,49,0,49,2017-01-01,2020-12-11,49,49,49,49,49,25,24,22,19,13

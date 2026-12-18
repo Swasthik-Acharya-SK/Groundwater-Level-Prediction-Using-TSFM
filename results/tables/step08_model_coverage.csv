@@ -1,0 +1,501 @@
+Evaluation_Split,Model,Family,Well,Horizon,Scheduled_Targets,Valid_Predictions,Missing_Predictions,Coverage_Pct
+Test,Persistence,Baseline,Germany,7,49,49,0,100.0
+Test,Persistence,Baseline,Germany,30,49,49,0,100.0
+Test,Persistence,Baseline,Germany,90,49,49,0,100.0
+Test,Persistence,Baseline,Germany,180,49,49,0,100.0
+Test,Persistence,Baseline,Germany,365,49,49,0,100.0
+Test,Persistence,Baseline,Netherlands,7,26,26,0,100.0
+Test,Persistence,Baseline,Netherlands,30,26,26,0,100.0
+Test,Persistence,Baseline,Netherlands,90,26,26,0,100.0
+Test,Persistence,Baseline,Netherlands,180,26,26,0,100.0
+Test,Persistence,Baseline,Netherlands,365,26,26,0,100.0
+Test,Persistence,Baseline,Sweden_1,7,49,49,0,100.0
+Test,Persistence,Baseline,Sweden_1,30,49,49,0,100.0
+Test,Persistence,Baseline,Sweden_1,90,49,49,0,100.0
+Test,Persistence,Baseline,Sweden_1,180,49,49,0,100.0
+Test,Persistence,Baseline,Sweden_1,365,49,49,0,100.0
+Test,Persistence,Baseline,Sweden_2,7,49,49,0,100.0
+Test,Persistence,Baseline,Sweden_2,30,49,49,0,100.0
+Test,Persistence,Baseline,Sweden_2,90,49,49,0,100.0
+Test,Persistence,Baseline,Sweden_2,180,49,49,0,100.0
+Test,Persistence,Baseline,Sweden_2,365,49,49,0,100.0
+Test,Persistence,Baseline,USA,7,47,47,0,100.0
+Test,Persistence,Baseline,USA,30,47,47,0,100.0
+Test,Persistence,Baseline,USA,90,48,48,0,100.0
+Test,Persistence,Baseline,USA,180,49,49,0,100.0
+Test,Persistence,Baseline,USA,365,49,49,0,100.0
+Test,Seasonal Naive,Baseline,Germany,7,49,49,0,100.0
+Test,Seasonal Naive,Baseline,Germany,30,49,49,0,100.0
+Test,Seasonal Naive,Baseline,Germany,90,49,49,0,100.0
+Test,Seasonal Naive,Baseline,Germany,180,49,49,0,100.0
+Test,Seasonal Naive,Baseline,Germany,365,49,49,0,100.0
+Test,Seasonal Naive,Baseline,Netherlands,7,26,26,0,100.0
+Test,Seasonal Naive,Baseline,Netherlands,30,26,26,0,100.0
+Test,Seasonal Naive,Baseline,Netherlands,90,26,26,0,100.0
+Test,Seasonal Naive,Baseline,Netherlands,180,26,26,0,100.0
+Test,Seasonal Naive,Baseline,Netherlands,365,26,26,0,100.0
+Test,Seasonal Naive,Baseline,Sweden_1,7,49,49,0,100.0
+Test,Seasonal Naive,Baseline,Sweden_1,30,49,49,0,100.0
+Test,Seasonal Naive,Baseline,Sweden_1,90,49,49,0,100.0
+Test,Seasonal Naive,Baseline,Sweden_1,180,49,49,0,100.0
+Test,Seasonal Naive,Baseline,Sweden_1,365,49,49,0,100.0
+Test,Seasonal Naive,Baseline,Sweden_2,7,49,49,0,100.0
+Test,Seasonal Naive,Baseline,Sweden_2,30,49,49,0,100.0
+Test,Seasonal Naive,Baseline,Sweden_2,90,49,49,0,100.0
+Test,Seasonal Naive,Baseline,Sweden_2,180,49,49,0,100.0
+Test,Seasonal Naive,Baseline,Sweden_2,365,49,49,0,100.0
+Test,Seasonal Naive,Baseline,USA,7,47,47,0,100.0
+Test,Seasonal Naive,Baseline,USA,30,47,47,0,100.0
+Test,Seasonal Naive,Baseline,USA,90,48,48,0,100.0
+Test,Seasonal Naive,Baseline,USA,180,49,49,0,100.0
+Test,Seasonal Naive,Baseline,USA,365,49,49,0,100.0
+Test,Day-of-Year Climatology,Baseline,Germany,7,49,49,0,100.0
+Test,Day-of-Year Climatology,Baseline,Germany,30,49,49,0,100.0
+Test,Day-of-Year Climatology,Baseline,Germany,90,49,49,0,100.0
+Test,Day-of-Year Climatology,Baseline,Germany,180,49,49,0,100.0
+Test,Day-of-Year Climatology,Baseline,Germany,365,49,49,0,100.0
+Test,Day-of-Year Climatology,Baseline,Netherlands,7,26,26,0,100.0
+Test,Day-of-Year Climatology,Baseline,Netherlands,30,26,26,0,100.0
+Test,Day-of-Year Climatology,Baseline,Netherlands,90,26,26,0,100.0
+Test,Day-of-Year Climatology,Baseline,Netherlands,180,26,26,0,100.0
+Test,Day-of-Year Climatology,Baseline,Netherlands,365,26,26,0,100.0
+Test,Day-of-Year Climatology,Baseline,Sweden_1,7,49,49,0,100.0
+Test,Day-of-Year Climatology,Baseline,Sweden_1,30,49,49,0,100.0
+Test,Day-of-Year Climatology,Baseline,Sweden_1,90,49,49,0,100.0
+Test,Day-of-Year Climatology,Baseline,Sweden_1,180,49,49,0,100.0
+Test,Day-of-Year Climatology,Baseline,Sweden_1,365,49,49,0,100.0
+Test,Day-of-Year Climatology,Baseline,Sweden_2,7,49,49,0,100.0
+Test,Day-of-Year Climatology,Baseline,Sweden_2,30,49,49,0,100.0
+Test,Day-of-Year Climatology,Baseline,Sweden_2,90,49,49,0,100.0
+Test,Day-of-Year Climatology,Baseline,Sweden_2,180,49,49,0,100.0
+Test,Day-of-Year Climatology,Baseline,Sweden_2,365,49,49,0,100.0
+Test,Day-of-Year Climatology,Baseline,USA,7,47,47,0,100.0
+Test,Day-of-Year Climatology,Baseline,USA,30,47,47,0,100.0
+Test,Day-of-Year Climatology,Baseline,USA,90,48,48,0,100.0
+Test,Day-of-Year Climatology,Baseline,USA,180,49,49,0,100.0
+Test,Day-of-Year Climatology,Baseline,USA,365,49,49,0,100.0
+Test,TimesFM 2.5 (200M),Zero-Shot TSFM,Germany,7,49,49,0,100.0
+Test,TimesFM 2.5 (200M),Zero-Shot TSFM,Germany,30,49,49,0,100.0
+Test,TimesFM 2.5 (200M),Zero-Shot TSFM,Germany,90,49,49,0,100.0
+Test,TimesFM 2.5 (200M),Zero-Shot TSFM,Germany,180,49,49,0,100.0
+Test,TimesFM 2.5 (200M),Zero-Shot TSFM,Germany,365,49,49,0,100.0
+Test,TimesFM 2.5 (200M),Zero-Shot TSFM,Netherlands,7,26,26,0,100.0
+Test,TimesFM 2.5 (200M),Zero-Shot TSFM,Netherlands,30,26,26,0,100.0
+Test,TimesFM 2.5 (200M),Zero-Shot TSFM,Netherlands,90,26,26,0,100.0
+Test,TimesFM 2.5 (200M),Zero-Shot TSFM,Netherlands,180,26,26,0,100.0
+Test,TimesFM 2.5 (200M),Zero-Shot TSFM,Netherlands,365,26,26,0,100.0
+Test,TimesFM 2.5 (200M),Zero-Shot TSFM,Sweden_1,7,49,49,0,100.0
+Test,TimesFM 2.5 (200M),Zero-Shot TSFM,Sweden_1,30,49,49,0,100.0
+Test,TimesFM 2.5 (200M),Zero-Shot TSFM,Sweden_1,90,49,49,0,100.0
+Test,TimesFM 2.5 (200M),Zero-Shot TSFM,Sweden_1,180,49,49,0,100.0
+Test,TimesFM 2.5 (200M),Zero-Shot TSFM,Sweden_1,365,49,49,0,100.0
+Test,TimesFM 2.5 (200M),Zero-Shot TSFM,Sweden_2,7,49,49,0,100.0
+Test,TimesFM 2.5 (200M),Zero-Shot TSFM,Sweden_2,30,49,49,0,100.0
+Test,TimesFM 2.5 (200M),Zero-Shot TSFM,Sweden_2,90,49,49,0,100.0
+Test,TimesFM 2.5 (200M),Zero-Shot TSFM,Sweden_2,180,49,49,0,100.0
+Test,TimesFM 2.5 (200M),Zero-Shot TSFM,Sweden_2,365,49,49,0,100.0
+Test,TimesFM 2.5 (200M),Zero-Shot TSFM,USA,7,47,47,0,100.0
+Test,TimesFM 2.5 (200M),Zero-Shot TSFM,USA,30,47,47,0,100.0
+Test,TimesFM 2.5 (200M),Zero-Shot TSFM,USA,90,48,48,0,100.0
+Test,TimesFM 2.5 (200M),Zero-Shot TSFM,USA,180,49,49,0,100.0
+Test,TimesFM 2.5 (200M),Zero-Shot TSFM,USA,365,49,49,0,100.0
+Test,Chronos-2 Zero-Shot,Zero-Shot TSFM,Germany,7,49,49,0,100.0
+Test,Chronos-2 Zero-Shot,Zero-Shot TSFM,Germany,30,49,49,0,100.0
+Test,Chronos-2 Zero-Shot,Zero-Shot TSFM,Germany,90,49,49,0,100.0
+Test,Chronos-2 Zero-Shot,Zero-Shot TSFM,Germany,180,49,49,0,100.0
+Test,Chronos-2 Zero-Shot,Zero-Shot TSFM,Germany,365,49,49,0,100.0
+Test,Chronos-2 Zero-Shot,Zero-Shot TSFM,Netherlands,7,26,26,0,100.0
+Test,Chronos-2 Zero-Shot,Zero-Shot TSFM,Netherlands,30,26,26,0,100.0
+Test,Chronos-2 Zero-Shot,Zero-Shot TSFM,Netherlands,90,26,26,0,100.0
+Test,Chronos-2 Zero-Shot,Zero-Shot TSFM,Netherlands,180,26,26,0,100.0
+Test,Chronos-2 Zero-Shot,Zero-Shot TSFM,Netherlands,365,26,26,0,100.0
+Test,Chronos-2 Zero-Shot,Zero-Shot TSFM,Sweden_1,7,49,49,0,100.0
+Test,Chronos-2 Zero-Shot,Zero-Shot TSFM,Sweden_1,30,49,49,0,100.0
+Test,Chronos-2 Zero-Shot,Zero-Shot TSFM,Sweden_1,90,49,49,0,100.0
+Test,Chronos-2 Zero-Shot,Zero-Shot TSFM,Sweden_1,180,49,49,0,100.0
+Test,Chronos-2 Zero-Shot,Zero-Shot TSFM,Sweden_1,365,49,49,0,100.0
+Test,Chronos-2 Zero-Shot,Zero-Shot TSFM,Sweden_2,7,49,49,0,100.0
+Test,Chronos-2 Zero-Shot,Zero-Shot TSFM,Sweden_2,30,49,49,0,100.0
+Test,Chronos-2 Zero-Shot,Zero-Shot TSFM,Sweden_2,90,49,49,0,100.0
+Test,Chronos-2 Zero-Shot,Zero-Shot TSFM,Sweden_2,180,49,49,0,100.0
+Test,Chronos-2 Zero-Shot,Zero-Shot TSFM,Sweden_2,365,49,49,0,100.0
+Test,Chronos-2 Zero-Shot,Zero-Shot TSFM,USA,7,47,47,0,100.0
+Test,Chronos-2 Zero-Shot,Zero-Shot TSFM,USA,30,47,47,0,100.0
+Test,Chronos-2 Zero-Shot,Zero-Shot TSFM,USA,90,48,48,0,100.0
+Test,Chronos-2 Zero-Shot,Zero-Shot TSFM,USA,180,49,49,0,100.0
+Test,Chronos-2 Zero-Shot,Zero-Shot TSFM,USA,365,49,49,0,100.0
+Test,Moirai 1.1-R Base,Zero-Shot TSFM,Germany,7,49,49,0,100.0
+Test,Moirai 1.1-R Base,Zero-Shot TSFM,Germany,30,49,49,0,100.0
+Test,Moirai 1.1-R Base,Zero-Shot TSFM,Germany,90,49,49,0,100.0
+Test,Moirai 1.1-R Base,Zero-Shot TSFM,Germany,180,49,49,0,100.0
+Test,Moirai 1.1-R Base,Zero-Shot TSFM,Germany,365,49,49,0,100.0
+Test,Moirai 1.1-R Base,Zero-Shot TSFM,Netherlands,7,26,26,0,100.0
+Test,Moirai 1.1-R Base,Zero-Shot TSFM,Netherlands,30,26,26,0,100.0
+Test,Moirai 1.1-R Base,Zero-Shot TSFM,Netherlands,90,26,26,0,100.0
+Test,Moirai 1.1-R Base,Zero-Shot TSFM,Netherlands,180,26,26,0,100.0
+Test,Moirai 1.1-R Base,Zero-Shot TSFM,Netherlands,365,26,26,0,100.0
+Test,Moirai 1.1-R Base,Zero-Shot TSFM,Sweden_1,7,49,49,0,100.0
+Test,Moirai 1.1-R Base,Zero-Shot TSFM,Sweden_1,30,49,49,0,100.0
+Test,Moirai 1.1-R Base,Zero-Shot TSFM,Sweden_1,90,49,49,0,100.0
+Test,Moirai 1.1-R Base,Zero-Shot TSFM,Sweden_1,180,49,49,0,100.0
+Test,Moirai 1.1-R Base,Zero-Shot TSFM,Sweden_1,365,49,49,0,100.0
+Test,Moirai 1.1-R Base,Zero-Shot TSFM,Sweden_2,7,49,49,0,100.0
+Test,Moirai 1.1-R Base,Zero-Shot TSFM,Sweden_2,30,49,49,0,100.0
+Test,Moirai 1.1-R Base,Zero-Shot TSFM,Sweden_2,90,49,49,0,100.0
+Test,Moirai 1.1-R Base,Zero-Shot TSFM,Sweden_2,180,49,49,0,100.0
+Test,Moirai 1.1-R Base,Zero-Shot TSFM,Sweden_2,365,49,49,0,100.0
+Test,Moirai 1.1-R Base,Zero-Shot TSFM,USA,7,47,47,0,100.0
+Test,Moirai 1.1-R Base,Zero-Shot TSFM,USA,30,47,47,0,100.0
+Test,Moirai 1.1-R Base,Zero-Shot TSFM,USA,90,48,48,0,100.0
+Test,Moirai 1.1-R Base,Zero-Shot TSFM,USA,180,49,49,0,100.0
+Test,Moirai 1.1-R Base,Zero-Shot TSFM,USA,365,49,49,0,100.0
+Test,Chronos-2 Global LoRA,Fine-Tuned TSFM,Germany,7,49,49,0,100.0
+Test,Chronos-2 Global LoRA,Fine-Tuned TSFM,Germany,30,49,49,0,100.0
+Test,Chronos-2 Global LoRA,Fine-Tuned TSFM,Germany,90,49,49,0,100.0
+Test,Chronos-2 Global LoRA,Fine-Tuned TSFM,Germany,180,49,49,0,100.0
+Test,Chronos-2 Global LoRA,Fine-Tuned TSFM,Germany,365,49,49,0,100.0
+Test,Chronos-2 Global LoRA,Fine-Tuned TSFM,Netherlands,7,26,26,0,100.0
+Test,Chronos-2 Global LoRA,Fine-Tuned TSFM,Netherlands,30,26,26,0,100.0
+Test,Chronos-2 Global LoRA,Fine-Tuned TSFM,Netherlands,90,26,26,0,100.0
+Test,Chronos-2 Global LoRA,Fine-Tuned TSFM,Netherlands,180,26,26,0,100.0
+Test,Chronos-2 Global LoRA,Fine-Tuned TSFM,Netherlands,365,26,26,0,100.0
+Test,Chronos-2 Global LoRA,Fine-Tuned TSFM,Sweden_1,7,49,49,0,100.0
+Test,Chronos-2 Global LoRA,Fine-Tuned TSFM,Sweden_1,30,49,49,0,100.0
+Test,Chronos-2 Global LoRA,Fine-Tuned TSFM,Sweden_1,90,49,49,0,100.0
+Test,Chronos-2 Global LoRA,Fine-Tuned TSFM,Sweden_1,180,49,49,0,100.0
+Test,Chronos-2 Global LoRA,Fine-Tuned TSFM,Sweden_1,365,49,49,0,100.0
+Test,Chronos-2 Global LoRA,Fine-Tuned TSFM,Sweden_2,7,49,49,0,100.0
+Test,Chronos-2 Global LoRA,Fine-Tuned TSFM,Sweden_2,30,49,49,0,100.0
+Test,Chronos-2 Global LoRA,Fine-Tuned TSFM,Sweden_2,90,49,49,0,100.0
+Test,Chronos-2 Global LoRA,Fine-Tuned TSFM,Sweden_2,180,49,49,0,100.0
+Test,Chronos-2 Global LoRA,Fine-Tuned TSFM,Sweden_2,365,49,49,0,100.0
+Test,Chronos-2 Global LoRA,Fine-Tuned TSFM,USA,7,47,47,0,100.0
+Test,Chronos-2 Global LoRA,Fine-Tuned TSFM,USA,30,47,47,0,100.0
+Test,Chronos-2 Global LoRA,Fine-Tuned TSFM,USA,90,48,48,0,100.0
+Test,Chronos-2 Global LoRA,Fine-Tuned TSFM,USA,180,49,49,0,100.0
+Test,Chronos-2 Global LoRA,Fine-Tuned TSFM,USA,365,49,49,0,100.0
+Test,QuantileLSTM,Local DL,Germany,7,49,49,0,100.0
+Test,QuantileLSTM,Local DL,Germany,30,49,49,0,100.0
+Test,QuantileLSTM,Local DL,Germany,90,49,49,0,100.0
+Test,QuantileLSTM,Local DL,Germany,180,49,49,0,100.0
+Test,QuantileLSTM,Local DL,Germany,365,49,49,0,100.0
+Test,QuantileLSTM,Local DL,Netherlands,7,26,26,0,100.0
+Test,QuantileLSTM,Local DL,Netherlands,30,26,26,0,100.0
+Test,QuantileLSTM,Local DL,Netherlands,90,26,26,0,100.0
+Test,QuantileLSTM,Local DL,Netherlands,180,26,26,0,100.0
+Test,QuantileLSTM,Local DL,Netherlands,365,26,26,0,100.0
+Test,QuantileLSTM,Local DL,Sweden_1,7,49,49,0,100.0
+Test,QuantileLSTM,Local DL,Sweden_1,30,49,49,0,100.0
+Test,QuantileLSTM,Local DL,Sweden_1,90,49,49,0,100.0
+Test,QuantileLSTM,Local DL,Sweden_1,180,49,49,0,100.0
+Test,QuantileLSTM,Local DL,Sweden_1,365,49,49,0,100.0
+Test,QuantileLSTM,Local DL,Sweden_2,7,49,49,0,100.0
+Test,QuantileLSTM,Local DL,Sweden_2,30,49,49,0,100.0
+Test,QuantileLSTM,Local DL,Sweden_2,90,49,49,0,100.0
+Test,QuantileLSTM,Local DL,Sweden_2,180,49,49,0,100.0
+Test,QuantileLSTM,Local DL,Sweden_2,365,49,49,0,100.0
+Test,QuantileLSTM,Local DL,USA,7,47,47,0,100.0
+Test,QuantileLSTM,Local DL,USA,30,47,47,0,100.0
+Test,QuantileLSTM,Local DL,USA,90,48,48,0,100.0
+Test,QuantileLSTM,Local DL,USA,180,49,49,0,100.0
+Test,QuantileLSTM,Local DL,USA,365,49,49,0,100.0
+Test,QuantileNHiTS,Local DL,Germany,7,49,49,0,100.0
+Test,QuantileNHiTS,Local DL,Germany,30,49,49,0,100.0
+Test,QuantileNHiTS,Local DL,Germany,90,49,49,0,100.0
+Test,QuantileNHiTS,Local DL,Germany,180,49,49,0,100.0
+Test,QuantileNHiTS,Local DL,Germany,365,49,49,0,100.0
+Test,QuantileNHiTS,Local DL,Netherlands,7,26,26,0,100.0
+Test,QuantileNHiTS,Local DL,Netherlands,30,26,26,0,100.0
+Test,QuantileNHiTS,Local DL,Netherlands,90,26,26,0,100.0
+Test,QuantileNHiTS,Local DL,Netherlands,180,26,26,0,100.0
+Test,QuantileNHiTS,Local DL,Netherlands,365,26,26,0,100.0
+Test,QuantileNHiTS,Local DL,Sweden_1,7,49,49,0,100.0
+Test,QuantileNHiTS,Local DL,Sweden_1,30,49,49,0,100.0
+Test,QuantileNHiTS,Local DL,Sweden_1,90,49,49,0,100.0
+Test,QuantileNHiTS,Local DL,Sweden_1,180,49,49,0,100.0
+Test,QuantileNHiTS,Local DL,Sweden_1,365,49,49,0,100.0
+Test,QuantileNHiTS,Local DL,Sweden_2,7,49,49,0,100.0
+Test,QuantileNHiTS,Local DL,Sweden_2,30,49,49,0,100.0
+Test,QuantileNHiTS,Local DL,Sweden_2,90,49,49,0,100.0
+Test,QuantileNHiTS,Local DL,Sweden_2,180,49,49,0,100.0
+Test,QuantileNHiTS,Local DL,Sweden_2,365,49,49,0,100.0
+Test,QuantileNHiTS,Local DL,USA,7,47,47,0,100.0
+Test,QuantileNHiTS,Local DL,USA,30,47,47,0,100.0
+Test,QuantileNHiTS,Local DL,USA,90,48,48,0,100.0
+Test,QuantileNHiTS,Local DL,USA,180,49,49,0,100.0
+Test,QuantileNHiTS,Local DL,USA,365,49,49,0,100.0
+Test,QuantileTFT,Local DL,Germany,7,49,49,0,100.0
+Test,QuantileTFT,Local DL,Germany,30,49,49,0,100.0
+Test,QuantileTFT,Local DL,Germany,90,49,49,0,100.0
+Test,QuantileTFT,Local DL,Germany,180,49,49,0,100.0
+Test,QuantileTFT,Local DL,Germany,365,49,49,0,100.0
+Test,QuantileTFT,Local DL,Netherlands,7,26,26,0,100.0
+Test,QuantileTFT,Local DL,Netherlands,30,26,26,0,100.0
+Test,QuantileTFT,Local DL,Netherlands,90,26,26,0,100.0
+Test,QuantileTFT,Local DL,Netherlands,180,26,26,0,100.0
+Test,QuantileTFT,Local DL,Netherlands,365,26,26,0,100.0
+Test,QuantileTFT,Local DL,Sweden_1,7,49,49,0,100.0
+Test,QuantileTFT,Local DL,Sweden_1,30,49,49,0,100.0
+Test,QuantileTFT,Local DL,Sweden_1,90,49,49,0,100.0
+Test,QuantileTFT,Local DL,Sweden_1,180,49,49,0,100.0
+Test,QuantileTFT,Local DL,Sweden_1,365,49,49,0,100.0
+Test,QuantileTFT,Local DL,Sweden_2,7,49,49,0,100.0
+Test,QuantileTFT,Local DL,Sweden_2,30,49,49,0,100.0
+Test,QuantileTFT,Local DL,Sweden_2,90,49,49,0,100.0
+Test,QuantileTFT,Local DL,Sweden_2,180,49,49,0,100.0
+Test,QuantileTFT,Local DL,Sweden_2,365,49,49,0,100.0
+Test,QuantileTFT,Local DL,USA,7,47,47,0,100.0
+Test,QuantileTFT,Local DL,USA,30,47,47,0,100.0
+Test,QuantileTFT,Local DL,USA,90,48,48,0,100.0
+Test,QuantileTFT,Local DL,USA,180,49,49,0,100.0
+Test,QuantileTFT,Local DL,USA,365,49,49,0,100.0
+Conformal_Calibration,Persistence,Baseline,Germany,7,25,0,25,0.0
+Conformal_Calibration,Persistence,Baseline,Germany,30,24,0,24,0.0
+Conformal_Calibration,Persistence,Baseline,Germany,90,22,0,22,0.0
+Conformal_Calibration,Persistence,Baseline,Germany,180,19,0,19,0.0
+Conformal_Calibration,Persistence,Baseline,Germany,365,13,0,13,0.0
+Conformal_Calibration,Persistence,Baseline,Netherlands,7,25,0,25,0.0
+Conformal_Calibration,Persistence,Baseline,Netherlands,30,24,0,24,0.0
+Conformal_Calibration,Persistence,Baseline,Netherlands,90,22,0,22,0.0
+Conformal_Calibration,Persistence,Baseline,Netherlands,180,19,0,19,0.0
+Conformal_Calibration,Persistence,Baseline,Netherlands,365,13,0,13,0.0
+Conformal_Calibration,Persistence,Baseline,Sweden_1,7,24,0,24,0.0
+Conformal_Calibration,Persistence,Baseline,Sweden_1,30,23,0,23,0.0
+Conformal_Calibration,Persistence,Baseline,Sweden_1,90,21,0,21,0.0
+Conformal_Calibration,Persistence,Baseline,Sweden_1,180,18,0,18,0.0
+Conformal_Calibration,Persistence,Baseline,Sweden_1,365,12,0,12,0.0
+Conformal_Calibration,Persistence,Baseline,Sweden_2,7,24,0,24,0.0
+Conformal_Calibration,Persistence,Baseline,Sweden_2,30,23,0,23,0.0
+Conformal_Calibration,Persistence,Baseline,Sweden_2,90,21,0,21,0.0
+Conformal_Calibration,Persistence,Baseline,Sweden_2,180,18,0,18,0.0
+Conformal_Calibration,Persistence,Baseline,Sweden_2,365,12,0,12,0.0
+Conformal_Calibration,Persistence,Baseline,USA,7,23,0,23,0.0
+Conformal_Calibration,Persistence,Baseline,USA,30,21,0,21,0.0
+Conformal_Calibration,Persistence,Baseline,USA,90,20,0,20,0.0
+Conformal_Calibration,Persistence,Baseline,USA,180,16,0,16,0.0
+Conformal_Calibration,Persistence,Baseline,USA,365,12,0,12,0.0
+Conformal_Calibration,Seasonal Naive,Baseline,Germany,7,25,0,25,0.0
+Conformal_Calibration,Seasonal Naive,Baseline,Germany,30,24,0,24,0.0
+Conformal_Calibration,Seasonal Naive,Baseline,Germany,90,22,0,22,0.0
+Conformal_Calibration,Seasonal Naive,Baseline,Germany,180,19,0,19,0.0
+Conformal_Calibration,Seasonal Naive,Baseline,Germany,365,13,0,13,0.0
+Conformal_Calibration,Seasonal Naive,Baseline,Netherlands,7,25,0,25,0.0
+Conformal_Calibration,Seasonal Naive,Baseline,Netherlands,30,24,0,24,0.0
+Conformal_Calibration,Seasonal Naive,Baseline,Netherlands,90,22,0,22,0.0
+Conformal_Calibration,Seasonal Naive,Baseline,Netherlands,180,19,0,19,0.0
+Conformal_Calibration,Seasonal Naive,Baseline,Netherlands,365,13,0,13,0.0
+Conformal_Calibration,Seasonal Naive,Baseline,Sweden_1,7,24,0,24,0.0
+Conformal_Calibration,Seasonal Naive,Baseline,Sweden_1,30,23,0,23,0.0
+Conformal_Calibration,Seasonal Naive,Baseline,Sweden_1,90,21,0,21,0.0
+Conformal_Calibration,Seasonal Naive,Baseline,Sweden_1,180,18,0,18,0.0
+Conformal_Calibration,Seasonal Naive,Baseline,Sweden_1,365,12,0,12,0.0
+Conformal_Calibration,Seasonal Naive,Baseline,Sweden_2,7,24,0,24,0.0
+Conformal_Calibration,Seasonal Naive,Baseline,Sweden_2,30,23,0,23,0.0
+Conformal_Calibration,Seasonal Naive,Baseline,Sweden_2,90,21,0,21,0.0
+Conformal_Calibration,Seasonal Naive,Baseline,Sweden_2,180,18,0,18,0.0
+Conformal_Calibration,Seasonal Naive,Baseline,Sweden_2,365,12,0,12,0.0
+Conformal_Calibration,Seasonal Naive,Baseline,USA,7,23,0,23,0.0
+Conformal_Calibration,Seasonal Naive,Baseline,USA,30,21,0,21,0.0
+Conformal_Calibration,Seasonal Naive,Baseline,USA,90,20,0,20,0.0
+Conformal_Calibration,Seasonal Naive,Baseline,USA,180,16,0,16,0.0
+Conformal_Calibration,Seasonal Naive,Baseline,USA,365,12,0,12,0.0
+Conformal_Calibration,Day-of-Year Climatology,Baseline,Germany,7,25,0,25,0.0
+Conformal_Calibration,Day-of-Year Climatology,Baseline,Germany,30,24,0,24,0.0
+Conformal_Calibration,Day-of-Year Climatology,Baseline,Germany,90,22,0,22,0.0
+Conformal_Calibration,Day-of-Year Climatology,Baseline,Germany,180,19,0,19,0.0
+Conformal_Calibration,Day-of-Year Climatology,Baseline,Germany,365,13,0,13,0.0
+Conformal_Calibration,Day-of-Year Climatology,Baseline,Netherlands,7,25,0,25,0.0
+Conformal_Calibration,Day-of-Year Climatology,Baseline,Netherlands,30,24,0,24,0.0
+Conformal_Calibration,Day-of-Year Climatology,Baseline,Netherlands,90,22,0,22,0.0
+Conformal_Calibration,Day-of-Year Climatology,Baseline,Netherlands,180,19,0,19,0.0
+Conformal_Calibration,Day-of-Year Climatology,Baseline,Netherlands,365,13,0,13,0.0
+Conformal_Calibration,Day-of-Year Climatology,Baseline,Sweden_1,7,24,0,24,0.0
+Conformal_Calibration,Day-of-Year Climatology,Baseline,Sweden_1,30,23,0,23,0.0
+Conformal_Calibration,Day-of-Year Climatology,Baseline,Sweden_1,90,21,0,21,0.0
+Conformal_Calibration,Day-of-Year Climatology,Baseline,Sweden_1,180,18,0,18,0.0
+Conformal_Calibration,Day-of-Year Climatology,Baseline,Sweden_1,365,12,0,12,0.0
+Conformal_Calibration,Day-of-Year Climatology,Baseline,Sweden_2,7,24,0,24,0.0
+Conformal_Calibration,Day-of-Year Climatology,Baseline,Sweden_2,30,23,0,23,0.0
+Conformal_Calibration,Day-of-Year Climatology,Baseline,Sweden_2,90,21,0,21,0.0
+Conformal_Calibration,Day-of-Year Climatology,Baseline,Sweden_2,180,18,0,18,0.0
+Conformal_Calibration,Day-of-Year Climatology,Baseline,Sweden_2,365,12,0,12,0.0
+Conformal_Calibration,Day-of-Year Climatology,Baseline,USA,7,23,0,23,0.0
+Conformal_Calibration,Day-of-Year Climatology,Baseline,USA,30,21,0,21,0.0
+Conformal_Calibration,Day-of-Year Climatology,Baseline,USA,90,20,0,20,0.0
+Conformal_Calibration,Day-of-Year Climatology,Baseline,USA,180,16,0,16,0.0
+Conformal_Calibration,Day-of-Year Climatology,Baseline,USA,365,12,0,12,0.0
+Conformal_Calibration,TimesFM 2.5 (200M),Zero-Shot TSFM,Germany,7,25,25,0,100.0
+Conformal_Calibration,TimesFM 2.5 (200M),Zero-Shot TSFM,Germany,30,24,24,0,100.0
+Conformal_Calibration,TimesFM 2.5 (200M),Zero-Shot TSFM,Germany,90,22,22,0,100.0
+Conformal_Calibration,TimesFM 2.5 (200M),Zero-Shot TSFM,Germany,180,19,19,0,100.0
+Conformal_Calibration,TimesFM 2.5 (200M),Zero-Shot TSFM,Germany,365,13,13,0,100.0
+Conformal_Calibration,TimesFM 2.5 (200M),Zero-Shot TSFM,Netherlands,7,25,25,0,100.0
+Conformal_Calibration,TimesFM 2.5 (200M),Zero-Shot TSFM,Netherlands,30,24,24,0,100.0
+Conformal_Calibration,TimesFM 2.5 (200M),Zero-Shot TSFM,Netherlands,90,22,22,0,100.0
+Conformal_Calibration,TimesFM 2.5 (200M),Zero-Shot TSFM,Netherlands,180,19,19,0,100.0
+Conformal_Calibration,TimesFM 2.5 (200M),Zero-Shot TSFM,Netherlands,365,13,13,0,100.0
+Conformal_Calibration,TimesFM 2.5 (200M),Zero-Shot TSFM,Sweden_1,7,24,24,0,100.0
+Conformal_Calibration,TimesFM 2.5 (200M),Zero-Shot TSFM,Sweden_1,30,23,23,0,100.0
+Conformal_Calibration,TimesFM 2.5 (200M),Zero-Shot TSFM,Sweden_1,90,21,21,0,100.0
+Conformal_Calibration,TimesFM 2.5 (200M),Zero-Shot TSFM,Sweden_1,180,18,18,0,100.0
+Conformal_Calibration,TimesFM 2.5 (200M),Zero-Shot TSFM,Sweden_1,365,12,12,0,100.0
+Conformal_Calibration,TimesFM 2.5 (200M),Zero-Shot TSFM,Sweden_2,7,24,24,0,100.0
+Conformal_Calibration,TimesFM 2.5 (200M),Zero-Shot TSFM,Sweden_2,30,23,23,0,100.0
+Conformal_Calibration,TimesFM 2.5 (200M),Zero-Shot TSFM,Sweden_2,90,21,21,0,100.0
+Conformal_Calibration,TimesFM 2.5 (200M),Zero-Shot TSFM,Sweden_2,180,18,18,0,100.0
+Conformal_Calibration,TimesFM 2.5 (200M),Zero-Shot TSFM,Sweden_2,365,12,12,0,100.0
+Conformal_Calibration,TimesFM 2.5 (200M),Zero-Shot TSFM,USA,7,23,23,0,100.0
+Conformal_Calibration,TimesFM 2.5 (200M),Zero-Shot TSFM,USA,30,21,21,0,100.0
+Conformal_Calibration,TimesFM 2.5 (200M),Zero-Shot TSFM,USA,90,20,20,0,100.0
+Conformal_Calibration,TimesFM 2.5 (200M),Zero-Shot TSFM,USA,180,16,16,0,100.0
+Conformal_Calibration,TimesFM 2.5 (200M),Zero-Shot TSFM,USA,365,12,12,0,100.0
+Conformal_Calibration,Chronos-2 Zero-Shot,Zero-Shot TSFM,Germany,7,25,25,0,100.0
+Conformal_Calibration,Chronos-2 Zero-Shot,Zero-Shot TSFM,Germany,30,24,24,0,100.0
+Conformal_Calibration,Chronos-2 Zero-Shot,Zero-Shot TSFM,Germany,90,22,22,0,100.0
+Conformal_Calibration,Chronos-2 Zero-Shot,Zero-Shot TSFM,Germany,180,19,19,0,100.0
+Conformal_Calibration,Chronos-2 Zero-Shot,Zero-Shot TSFM,Germany,365,13,13,0,100.0
+Conformal_Calibration,Chronos-2 Zero-Shot,Zero-Shot TSFM,Netherlands,7,25,25,0,100.0
+Conformal_Calibration,Chronos-2 Zero-Shot,Zero-Shot TSFM,Netherlands,30,24,24,0,100.0
+Conformal_Calibration,Chronos-2 Zero-Shot,Zero-Shot TSFM,Netherlands,90,22,22,0,100.0
+Conformal_Calibration,Chronos-2 Zero-Shot,Zero-Shot TSFM,Netherlands,180,19,19,0,100.0
+Conformal_Calibration,Chronos-2 Zero-Shot,Zero-Shot TSFM,Netherlands,365,13,13,0,100.0
+Conformal_Calibration,Chronos-2 Zero-Shot,Zero-Shot TSFM,Sweden_1,7,24,24,0,100.0
+Conformal_Calibration,Chronos-2 Zero-Shot,Zero-Shot TSFM,Sweden_1,30,23,23,0,100.0
+Conformal_Calibration,Chronos-2 Zero-Shot,Zero-Shot TSFM,Sweden_1,90,21,21,0,100.0
+Conformal_Calibration,Chronos-2 Zero-Shot,Zero-Shot TSFM,Sweden_1,180,18,18,0,100.0
+Conformal_Calibration,Chronos-2 Zero-Shot,Zero-Shot TSFM,Sweden_1,365,12,12,0,100.0
+Conformal_Calibration,Chronos-2 Zero-Shot,Zero-Shot TSFM,Sweden_2,7,24,24,0,100.0
+Conformal_Calibration,Chronos-2 Zero-Shot,Zero-Shot TSFM,Sweden_2,30,23,23,0,100.0
+Conformal_Calibration,Chronos-2 Zero-Shot,Zero-Shot TSFM,Sweden_2,90,21,21,0,100.0
+Conformal_Calibration,Chronos-2 Zero-Shot,Zero-Shot TSFM,Sweden_2,180,18,18,0,100.0
+Conformal_Calibration,Chronos-2 Zero-Shot,Zero-Shot TSFM,Sweden_2,365,12,12,0,100.0
+Conformal_Calibration,Chronos-2 Zero-Shot,Zero-Shot TSFM,USA,7,23,23,0,100.0
+Conformal_Calibration,Chronos-2 Zero-Shot,Zero-Shot TSFM,USA,30,21,21,0,100.0
+Conformal_Calibration,Chronos-2 Zero-Shot,Zero-Shot TSFM,USA,90,20,20,0,100.0
+Conformal_Calibration,Chronos-2 Zero-Shot,Zero-Shot TSFM,USA,180,16,16,0,100.0
+Conformal_Calibration,Chronos-2 Zero-Shot,Zero-Shot TSFM,USA,365,12,12,0,100.0
+Conformal_Calibration,Moirai 1.1-R Base,Zero-Shot TSFM,Germany,7,25,25,0,100.0
+Conformal_Calibration,Moirai 1.1-R Base,Zero-Shot TSFM,Germany,30,24,24,0,100.0
+Conformal_Calibration,Moirai 1.1-R Base,Zero-Shot TSFM,Germany,90,22,22,0,100.0
+Conformal_Calibration,Moirai 1.1-R Base,Zero-Shot TSFM,Germany,180,19,19,0,100.0
+Conformal_Calibration,Moirai 1.1-R Base,Zero-Shot TSFM,Germany,365,13,13,0,100.0
+Conformal_Calibration,Moirai 1.1-R Base,Zero-Shot TSFM,Netherlands,7,25,25,0,100.0
+Conformal_Calibration,Moirai 1.1-R Base,Zero-Shot TSFM,Netherlands,30,24,24,0,100.0
+Conformal_Calibration,Moirai 1.1-R Base,Zero-Shot TSFM,Netherlands,90,22,22,0,100.0
+Conformal_Calibration,Moirai 1.1-R Base,Zero-Shot TSFM,Netherlands,180,19,19,0,100.0
+Conformal_Calibration,Moirai 1.1-R Base,Zero-Shot TSFM,Netherlands,365,13,13,0,100.0
+Conformal_Calibration,Moirai 1.1-R Base,Zero-Shot TSFM,Sweden_1,7,24,24,0,100.0
+Conformal_Calibration,Moirai 1.1-R Base,Zero-Shot TSFM,Sweden_1,30,23,23,0,100.0
+Conformal_Calibration,Moirai 1.1-R Base,Zero-Shot TSFM,Sweden_1,90,21,21,0,100.0
+Conformal_Calibration,Moirai 1.1-R Base,Zero-Shot TSFM,Sweden_1,180,18,18,0,100.0
+Conformal_Calibration,Moirai 1.1-R Base,Zero-Shot TSFM,Sweden_1,365,12,12,0,100.0
+Conformal_Calibration,Moirai 1.1-R Base,Zero-Shot TSFM,Sweden_2,7,24,24,0,100.0
+Conformal_Calibration,Moirai 1.1-R Base,Zero-Shot TSFM,Sweden_2,30,23,23,0,100.0
+Conformal_Calibration,Moirai 1.1-R Base,Zero-Shot TSFM,Sweden_2,90,21,21,0,100.0
+Conformal_Calibration,Moirai 1.1-R Base,Zero-Shot TSFM,Sweden_2,180,18,18,0,100.0
+Conformal_Calibration,Moirai 1.1-R Base,Zero-Shot TSFM,Sweden_2,365,12,12,0,100.0
+Conformal_Calibration,Moirai 1.1-R Base,Zero-Shot TSFM,USA,7,23,23,0,100.0
+Conformal_Calibration,Moirai 1.1-R Base,Zero-Shot TSFM,USA,30,21,21,0,100.0
+Conformal_Calibration,Moirai 1.1-R Base,Zero-Shot TSFM,USA,90,20,20,0,100.0
+Conformal_Calibration,Moirai 1.1-R Base,Zero-Shot TSFM,USA,180,16,16,0,100.0
+Conformal_Calibration,Moirai 1.1-R Base,Zero-Shot TSFM,USA,365,12,12,0,100.0
+Conformal_Calibration,Chronos-2 Global LoRA,Fine-Tuned TSFM,Germany,7,25,25,0,100.0
+Conformal_Calibration,Chronos-2 Global LoRA,Fine-Tuned TSFM,Germany,30,24,24,0,100.0
+Conformal_Calibration,Chronos-2 Global LoRA,Fine-Tuned TSFM,Germany,90,22,22,0,100.0
+Conformal_Calibration,Chronos-2 Global LoRA,Fine-Tuned TSFM,Germany,180,19,19,0,100.0
+Conformal_Calibration,Chronos-2 Global LoRA,Fine-Tuned TSFM,Germany,365,13,13,0,100.0
+Conformal_Calibration,Chronos-2 Global LoRA,Fine-Tuned TSFM,Netherlands,7,25,25,0,100.0
+Conformal_Calibration,Chronos-2 Global LoRA,Fine-Tuned TSFM,Netherlands,30,24,24,0,100.0
+Conformal_Calibration,Chronos-2 Global LoRA,Fine-Tuned TSFM,Netherlands,90,22,22,0,100.0
+Conformal_Calibration,Chronos-2 Global LoRA,Fine-Tuned TSFM,Netherlands,180,19,19,0,100.0
+Conformal_Calibration,Chronos-2 Global LoRA,Fine-Tuned TSFM,Netherlands,365,13,13,0,100.0
+Conformal_Calibration,Chronos-2 Global LoRA,Fine-Tuned TSFM,Sweden_1,7,24,24,0,100.0
+Conformal_Calibration,Chronos-2 Global LoRA,Fine-Tuned TSFM,Sweden_1,30,23,23,0,100.0
+Conformal_Calibration,Chronos-2 Global LoRA,Fine-Tuned TSFM,Sweden_1,90,21,21,0,100.0
+Conformal_Calibration,Chronos-2 Global LoRA,Fine-Tuned TSFM,Sweden_1,180,18,18,0,100.0
+Conformal_Calibration,Chronos-2 Global LoRA,Fine-Tuned TSFM,Sweden_1,365,12,12,0,100.0
+Conformal_Calibration,Chronos-2 Global LoRA,Fine-Tuned TSFM,Sweden_2,7,24,24,0,100.0
+Conformal_Calibration,Chronos-2 Global LoRA,Fine-Tuned TSFM,Sweden_2,30,23,23,0,100.0
+Conformal_Calibration,Chronos-2 Global LoRA,Fine-Tuned TSFM,Sweden_2,90,21,21,0,100.0
+Conformal_Calibration,Chronos-2 Global LoRA,Fine-Tuned TSFM,Sweden_2,180,18,18,0,100.0
+Conformal_Calibration,Chronos-2 Global LoRA,Fine-Tuned TSFM,Sweden_2,365,12,12,0,100.0
+Conformal_Calibration,Chronos-2 Global LoRA,Fine-Tuned TSFM,USA,7,23,23,0,100.0
+Conformal_Calibration,Chronos-2 Global LoRA,Fine-Tuned TSFM,USA,30,21,21,0,100.0
+Conformal_Calibration,Chronos-2 Global LoRA,Fine-Tuned TSFM,USA,90,20,20,0,100.0
+Conformal_Calibration,Chronos-2 Global LoRA,Fine-Tuned TSFM,USA,180,16,16,0,100.0
+Conformal_Calibration,Chronos-2 Global LoRA,Fine-Tuned TSFM,USA,365,12,12,0,100.0
+Conformal_Calibration,QuantileLSTM,Local DL,Germany,7,25,25,0,100.0
+Conformal_Calibration,QuantileLSTM,Local DL,Germany,30,24,24,0,100.0
+Conformal_Calibration,QuantileLSTM,Local DL,Germany,90,22,22,0,100.0
+Conformal_Calibration,QuantileLSTM,Local DL,Germany,180,19,19,0,100.0
+Conformal_Calibration,QuantileLSTM,Local DL,Germany,365,13,13,0,100.0
+Conformal_Calibration,QuantileLSTM,Local DL,Netherlands,7,25,25,0,100.0
+Conformal_Calibration,QuantileLSTM,Local DL,Netherlands,30,24,24,0,100.0
+Conformal_Calibration,QuantileLSTM,Local DL,Netherlands,90,22,22,0,100.0
+Conformal_Calibration,QuantileLSTM,Local DL,Netherlands,180,19,19,0,100.0
+Conformal_Calibration,QuantileLSTM,Local DL,Netherlands,365,13,13,0,100.0
+Conformal_Calibration,QuantileLSTM,Local DL,Sweden_1,7,24,24,0,100.0
+Conformal_Calibration,QuantileLSTM,Local DL,Sweden_1,30,23,23,0,100.0
+Conformal_Calibration,QuantileLSTM,Local DL,Sweden_1,90,21,21,0,100.0
+Conformal_Calibration,QuantileLSTM,Local DL,Sweden_1,180,18,18,0,100.0
+Conformal_Calibration,QuantileLSTM,Local DL,Sweden_1,365,12,12,0,100.0
+Conformal_Calibration,QuantileLSTM,Local DL,Sweden_2,7,24,24,0,100.0
+Conformal_Calibration,QuantileLSTM,Local DL,Sweden_2,30,23,23,0,100.0
+Conformal_Calibration,QuantileLSTM,Local DL,Sweden_2,90,21,21,0,100.0
+Conformal_Calibration,QuantileLSTM,Local DL,Sweden_2,180,18,18,0,100.0
+Conformal_Calibration,QuantileLSTM,Local DL,Sweden_2,365,12,12,0,100.0
+Conformal_Calibration,QuantileLSTM,Local DL,USA,7,23,23,0,100.0
+Conformal_Calibration,QuantileLSTM,Local DL,USA,30,21,21,0,100.0
+Conformal_Calibration,QuantileLSTM,Local DL,USA,90,20,20,0,100.0
+Conformal_Calibration,QuantileLSTM,Local DL,USA,180,16,16,0,100.0
+Conformal_Calibration,QuantileLSTM,Local DL,USA,365,12,12,0,100.0
+Conformal_Calibration,QuantileNHiTS,Local DL,Germany,7,25,25,0,100.0
+Conformal_Calibration,QuantileNHiTS,Local DL,Germany,30,24,24,0,100.0
+Conformal_Calibration,QuantileNHiTS,Local DL,Germany,90,22,22,0,100.0
+Conformal_Calibration,QuantileNHiTS,Local DL,Germany,180,19,19,0,100.0
+Conformal_Calibration,QuantileNHiTS,Local DL,Germany,365,13,13,0,100.0
+Conformal_Calibration,QuantileNHiTS,Local DL,Netherlands,7,25,25,0,100.0
+Conformal_Calibration,QuantileNHiTS,Local DL,Netherlands,30,24,24,0,100.0
+Conformal_Calibration,QuantileNHiTS,Local DL,Netherlands,90,22,22,0,100.0
+Conformal_Calibration,QuantileNHiTS,Local DL,Netherlands,180,19,19,0,100.0
+Conformal_Calibration,QuantileNHiTS,Local DL,Netherlands,365,13,13,0,100.0
+Conformal_Calibration,QuantileNHiTS,Local DL,Sweden_1,7,24,24,0,100.0
+Conformal_Calibration,QuantileNHiTS,Local DL,Sweden_1,30,23,23,0,100.0
+Conformal_Calibration,QuantileNHiTS,Local DL,Sweden_1,90,21,21,0,100.0
+Conformal_Calibration,QuantileNHiTS,Local DL,Sweden_1,180,18,18,0,100.0
+Conformal_Calibration,QuantileNHiTS,Local DL,Sweden_1,365,12,12,0,100.0
+Conformal_Calibration,QuantileNHiTS,Local DL,Sweden_2,7,24,24,0,100.0
+Conformal_Calibration,QuantileNHiTS,Local DL,Sweden_2,30,23,23,0,100.0
+Conformal_Calibration,QuantileNHiTS,Local DL,Sweden_2,90,21,21,0,100.0
+Conformal_Calibration,QuantileNHiTS,Local DL,Sweden_2,180,18,18,0,100.0
+Conformal_Calibration,QuantileNHiTS,Local DL,Sweden_2,365,12,12,0,100.0
+Conformal_Calibration,QuantileNHiTS,Local DL,USA,7,23,23,0,100.0
+Conformal_Calibration,QuantileNHiTS,Local DL,USA,30,21,21,0,100.0
+Conformal_Calibration,QuantileNHiTS,Local DL,USA,90,20,20,0,100.0
+Conformal_Calibration,QuantileNHiTS,Local DL,USA,180,16,16,0,100.0
+Conformal_Calibration,QuantileNHiTS,Local DL,USA,365,12,12,0,100.0
+Conformal_Calibration,QuantileTFT,Local DL,Germany,7,25,25,0,100.0
+Conformal_Calibration,QuantileTFT,Local DL,Germany,30,24,24,0,100.0
+Conformal_Calibration,QuantileTFT,Local DL,Germany,90,22,22,0,100.0
+Conformal_Calibration,QuantileTFT,Local DL,Germany,180,19,19,0,100.0
+Conformal_Calibration,QuantileTFT,Local DL,Germany,365,13,13,0,100.0
+Conformal_Calibration,QuantileTFT,Local DL,Netherlands,7,25,25,0,100.0
+Conformal_Calibration,QuantileTFT,Local DL,Netherlands,30,24,24,0,100.0
+Conformal_Calibration,QuantileTFT,Local DL,Netherlands,90,22,22,0,100.0
+Conformal_Calibration,QuantileTFT,Local DL,Netherlands,180,19,19,0,100.0
+Conformal_Calibration,QuantileTFT,Local DL,Netherlands,365,13,13,0,100.0
+Conformal_Calibration,QuantileTFT,Local DL,Sweden_1,7,24,24,0,100.0
+Conformal_Calibration,QuantileTFT,Local DL,Sweden_1,30,23,23,0,100.0
+Conformal_Calibration,QuantileTFT,Local DL,Sweden_1,90,21,21,0,100.0
+Conformal_Calibration,QuantileTFT,Local DL,Sweden_1,180,18,18,0,100.0
+Conformal_Calibration,QuantileTFT,Local DL,Sweden_1,365,12,12,0,100.0
+Conformal_Calibration,QuantileTFT,Local DL,Sweden_2,7,24,24,0,100.0
+Conformal_Calibration,QuantileTFT,Local DL,Sweden_2,30,23,23,0,100.0
+Conformal_Calibration,QuantileTFT,Local DL,Sweden_2,90,21,21,0,100.0
+Conformal_Calibration,QuantileTFT,Local DL,Sweden_2,180,18,18,0,100.0
+Conformal_Calibration,QuantileTFT,Local DL,Sweden_2,365,12,12,0,100.0
+Conformal_Calibration,QuantileTFT,Local DL,USA,7,23,23,0,100.0
+Conformal_Calibration,QuantileTFT,Local DL,USA,30,21,21,0,100.0
+Conformal_Calibration,QuantileTFT,Local DL,USA,90,20,20,0,100.0
+Conformal_Calibration,QuantileTFT,Local DL,USA,180,16,16,0,100.0
+Conformal_Calibration,QuantileTFT,Local DL,USA,365,12,12,0,100.0

@@ -1,0 +1,59 @@
+{
+  "step": "Step 7C \u2014 Chronos-2 Global LoRA Fine-Tuning",
+  "checkpoint": "amazon/chronos-2",
+  "finetune_mode": "lora",
+  "lora_r": 8,
+  "lora_alpha": 16,
+  "lora_dropout": 0.05,
+  "target_modules": [
+    "self_attention.q",
+    "self_attention.v",
+    "self_attention.k",
+    "self_attention.o",
+    "output_patch_embedding.output_layer"
+  ],
+  "prediction_length": 365,
+  "context_length": 1024,
+  "requested_batch_size": 4,
+  "used_batch_size": 4,
+  "gradient_accumulation_steps": 1,
+  "oom_retries": 0,
+  "optimizer": "adamw_torch_fused",
+  "lr_scheduler_type": "linear",
+  "weight_decay": 0.0,
+  "learning_rate": 1e-05,
+  "num_steps": 400,
+  "eval_steps": 25,
+  "early_stopping_patience": 5,
+  "use_fp16": false,
+  "bf16_enabled": true,
+  "precision_mode": "bf16",
+  "seed": 42,
+  "wells_included": [
+    "Germany",
+    "Netherlands",
+    "Sweden_1",
+    "Sweden_2",
+    "USA"
+  ],
+  "package_versions": {
+    "chronos_forecasting": "3.0.0",
+    "transformers": "5.27.1",
+    "peft": "0.22.0",
+    "torch": "2.11.0+cu128"
+  },
+  "gpu_report": {
+    "device": "cuda:0",
+    "gpu_name": "NVIDIA GeForce RTX 2050",
+    "vram_total_mb": 4095.5,
+    "peak_allocated_vram_mb": 1886.59,
+    "peak_reserved_vram_mb": 2048.0,
+    "fp16_enabled": false,
+    "bf16_enabled": true,
+    "precision_mode": "bf16",
+    "requested_batch_size": 4,
+    "used_batch_size": 4,
+    "oom_retries": 0
+  },
+  "best_checkpoint_dir": "C:\\Users\\Swasthik Acharya\\.gemini\\antigravity\\scratch\\Groundwater_TSFM_Project\\models\\chronos2_global_lora\\best_lora_checkpoint"
+}
