@@ -1,0 +1,35 @@
+# ==============================================================================
+# Groundwater Level Prediction Using TSFMs — Dependencies
+# ==============================================================================
+# Environment Separation Policy:
+# - Active packages below are lightweight CPU dependencies safe for local
+#   VS Code / Antigravity IDE execution (preprocessing, baselines, evaluation,
+#   conformal calibration, notebooks, and plotting).
+# - Heavy GPU / TSFM / Deep Learning packages are listed in the Google Colab
+#   section below and should be installed inside Colab GPU runtimes rather than
+#   assumed to work on a local CPU environment.
+# ==============================================================================
+
+# --- SECTION 1: LOCAL CPU & CORE SCIENTIFIC STACK (VS Code / Antigravity / Colab) ---
+numpy>=1.26.0
+pandas>=2.1.0
+scipy>=1.11.0
+scikit-learn>=1.3.0
+matplotlib>=3.8.0
+statsmodels>=0.14.0
+joblib>=1.3.0
+jupyter>=1.0.0
+nbformat>=5.9.0
+ipykernel>=6.29.0
+
+# --- SECTION 2: GOOGLE COLAB GPU / TSFM & DEEP LEARNING STACK ---
+# Install inside Google Colab cells as needed for Steps 6–7 (do not uncomment
+# for local CPU-only environments unless a compatible PyTorch/CUDA setup exists):
+#
+# torch>=2.2.0
+# huggingface_hub>=0.24.0
+# timesfm[torch]==2.0.2
+# chronos-forecasting>=1.3.0
+# uni2ts>=1.2.0
+# pytorch-forecasting>=1.0.0
+# lightning>=2.2.0

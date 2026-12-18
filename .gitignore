@@ -1,0 +1,45 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+.envs/
+venv/
+env/
+ENV/
+
+# Jupyter / Colab checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Cloned raw challenge repository & large caches (keep metadata/processed tracked if small)
+data/raw/challenge/
+*.tmp
+*.bak
+
+# Model binaries and large downloaded weights
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.pkl
+!data/processed/*_scaler.pkl
+
+# Large archive outputs
+*.zip
+*.tar.gz
+
+# IDE / OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
