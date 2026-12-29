@@ -15,7 +15,7 @@ def build_wells_map(
     selected_well: Optional[str] = None,
 ) -> folium.Map:
     """
-    Create an interactive Folium map plotting only the verified benchmark wells.
+    Create an interactive dark-themed Folium map plotting only the verified benchmark wells.
     Never invents extra coordinates or national grids.
     """
     focus_df = well_df
@@ -39,6 +39,14 @@ def build_wells_map(
         width="100%",
         height="100%",
     )
+    m.get_root().header.add_child(
+        folium.Element(
+            "<style>"
+            ".leaflet-container { background: #07101f !important; }"
+            ".leaflet-tile-pane { filter: invert(92%) hue-rotate(180deg) brightness(92%) contrast(92%) saturate(75%); }"
+            "</style>"
+        )
+    )
 
     for _, row in well_df.iterrows():
         well_id = str(row["Well"])
@@ -48,27 +56,28 @@ def build_wells_map(
         lon = float(row["Longitude"])
         is_selected = well_id == selected_well
 
-        color = "#0f766e" if freq == "Daily" else "#1d4ed8"
+        color = "#22d3ee" if freq == "Daily" else "#60a5fa"
         if is_selected:
             radius = 12
-            fill_opacity = 0.95
-            border_color = "#dc2626"
+            fill_opacity = 0.96
+            border_color = "#f87171"
             weight = 3
         else:
             radius = 8
-            fill_opacity = 0.80
+            fill_opacity = 0.85
             border_color = color
             weight = 2
 
         popup_html = (
-            f"<div style='font-family:sans-serif;font-size:12px;min-width:220px;'>"
-            f"<strong>{html.escape(well_id)}</strong> ({html.escape(country)})<br/>"
+            "<div style='font-family:Inter,sans-serif;font-size:12px;min-width:225px;"
+            "background:#0b1628;color:#e2e8f0;padding:8px 10px;border-radius:8px;'>"
+            f"<strong style='color:#ffffff;font-size:13px;'>{html.escape(well_id)}</strong> ({html.escape(country)})<br/>"
             f"<b>Frequency:</b> {html.escape(freq)}<br/>"
             f"<b>Coords:</b> {lat:.5f}, {lon:.5f}<br/>"
             f"<b>Aquifer:</b> {html.escape(str(row['Aquifer_Confinement']))} — "
             f"{html.escape(str(row['Geological_Formation']))}<br/>"
             f"<b>Genuine Obs:</b> {int(row['Genuine_Observed_Count']):,} points"
-            f"</div>"
+            "</div>"
         )
 
         folium.CircleMarker(
@@ -80,7 +89,7 @@ def build_wells_map(
             fill_color=color,
             fill_opacity=fill_opacity,
             tooltip=well_id,
-            popup=folium.Popup(popup_html, max_width=300),
+            popup=folium.Popup(popup_html, max_width=320),
         ).add_to(m)
 
     if len(focus_df) > 1:

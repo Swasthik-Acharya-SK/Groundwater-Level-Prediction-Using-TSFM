@@ -11,9 +11,10 @@ _WEBSITE_ROOT = Path(__file__).resolve().parent
 if str(_WEBSITE_ROOT) not in sys.path:
     sys.path.insert(0, str(_WEBSITE_ROOT))
 
-from components.styles import inject_dashboard_css  # noqa: E402
+from components.styles import inject_dashboard_css, inject_portfolio_effects  # noqa: E402
 from config import ACADEMIC_CONTEXT  # noqa: E402
 from pages.country_dashboard import render_country_dashboard  # noqa: E402
+from pages.custom_prediction import render_custom_prediction  # noqa: E402
 from pages.evaluation_dashboard import render_evaluation_dashboard  # noqa: E402
 from pages.forecast_dashboard import render_forecast_dashboard  # noqa: E402
 from pages.home import render_home_page  # noqa: E402
@@ -31,14 +32,18 @@ st.set_page_config(
 
 def main() -> None:
     inject_dashboard_css()
+    inject_portfolio_effects()
 
     home_page = st.Page(render_home_page, title="Home Overview", icon="🏠", default=True)
     country_page = st.Page(render_country_dashboard, title="Country & Well Map", icon="🗺️")
     forecast_page = st.Page(render_forecast_dashboard, title="Forecast Dashboard", icon="📈")
     comparison_page = st.Page(render_model_comparison, title="10-Model Comparison", icon="⚖️")
     evaluation_page = st.Page(render_evaluation_dashboard, title="Evaluation Dashboard", icon="📊")
+    custom_page = st.Page(render_custom_prediction, title="Custom Groundwater Prediction", icon="📤")
 
-    nav = st.navigation([home_page, country_page, forecast_page, comparison_page, evaluation_page])
+    nav = st.navigation(
+        [home_page, country_page, forecast_page, comparison_page, evaluation_page, custom_page]
+    )
 
     with st.sidebar:
         st.markdown(
@@ -52,11 +57,21 @@ def main() -> None:
         )
         validation = validate_all_datasets()
         if validation["passed"]:
-            pill_bg, pill_fg, pill_txt = "#dcfce7", "#166534", "DATA INTEGRITY: 6/6 PASS"
+            pill_bg, pill_fg, pill_bd, pill_txt = (
+                "rgba(16, 185, 129, 0.14)",
+                "#6ee7b7",
+                "rgba(52, 211, 153, 0.35)",
+                "DATA INTEGRITY: 6/6 PASS",
+            )
         else:
-            pill_bg, pill_fg, pill_txt = "#fee2e2", "#991b1b", "DATA INTEGRITY: CHECK FAILED"
+            pill_bg, pill_fg, pill_bd, pill_txt = (
+                "rgba(239, 68, 68, 0.16)",
+                "#fca5a5",
+                "rgba(248, 113, 113, 0.38)",
+                "DATA INTEGRITY: CHECK FAILED",
+            )
         st.markdown(
-            f'<span class="sidebar-status-pill" style="background:{pill_bg};color:{pill_fg};">{pill_txt}</span>',
+            f'<span class="sidebar-status-pill" style="background:{pill_bg};color:{pill_fg};border:1px solid {pill_bd};">{pill_txt}</span>',
             unsafe_allow_html=True,
         )
         st.markdown(

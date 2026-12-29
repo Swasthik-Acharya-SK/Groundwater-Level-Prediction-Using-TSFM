@@ -1,4 +1,4 @@
-"""Formatting helpers, model metadata, metric glossary, and reusable card renderers."""
+"""Formatting helpers, model metadata, metric glossary, and dark-navy glass card renderers."""
 
 from __future__ import annotations
 
@@ -24,17 +24,17 @@ MODEL_DISPLAY_ORDER: List[str] = [
 ]
 
 FAMILY_COLORS: Dict[str, str] = {
-    "Fine-Tuned TSFM": "#0f766e",
-    "Zero-Shot TSFM": "#1d4ed8",
-    "Local DL": "#7c3aed",
-    "Baseline": "#64748b",
+    "Fine-Tuned TSFM": "#22d3ee",
+    "Zero-Shot TSFM": "#60a5fa",
+    "Local DL": "#a78bfa",
+    "Baseline": "#94a3b8",
 }
 
 CALIBRATION_STATUS_STYLES: Dict[str, tuple[str, str, str]] = {
-    "NEAR_NOMINAL": ("#166534", "#dcfce7", "#86efac"),
-    "OVERCOVERING": ("#92400e", "#fef3c7", "#fcd34d"),
-    "UNDERCOVERING": ("#991b1b", "#fee2e2", "#fca5a5"),
-    "N/A": ("#475569", "#f1f5f9", "#cbd5e1"),
+    "NEAR_NOMINAL": ("#6ee7b7", "rgba(16, 185, 129, 0.14)", "rgba(52, 211, 153, 0.35)"),
+    "OVERCOVERING": ("#fcd34d", "rgba(245, 158, 11, 0.14)", "rgba(251, 191, 36, 0.35)"),
+    "UNDERCOVERING": ("#fca5a5", "rgba(239, 68, 68, 0.14)", "rgba(248, 113, 113, 0.35)"),
+    "N/A": ("#cbd5e1", "rgba(148, 163, 184, 0.12)", "rgba(148, 163, 184, 0.28)"),
 }
 
 METRIC_GLOSSARY: Dict[str, str] = {
@@ -78,7 +78,7 @@ def status_badge_html(status: object) -> str:
 
 def metric_card_html(label: str, value: str, sub: str = "") -> str:
     return (
-        '<div class="kpi-card">'
+        '<div class="kpi-card reveal">'
         f'<div class="kpi-label">{html.escape(label)}</div>'
         f'<div class="kpi-value">{html.escape(value)}</div>'
         f'<div class="kpi-sub">{html.escape(sub)}</div>'
@@ -87,11 +87,11 @@ def metric_card_html(label: str, value: str, sub: str = "") -> str:
 
 
 def render_page_header(badge: str, title: str, subtitle: str) -> None:
-    """Render a consistent top banner across research dashboard pages."""
+    """Render a consistent portfolio-inspired dark glass banner across all six dashboard pages."""
     st.markdown(
         f"""
-        <div class="page-header-card">
-            <div class="hero-badge">{html.escape(badge)}</div>
+        <div class="page-header-card reveal">
+            <div class="hero-badge"><span class="status-dot"></span>{html.escape(badge)}</div>
             <h1 class="page-header-title">{html.escape(title)}</h1>
             <p class="page-header-desc">{html.escape(subtitle)}</p>
         </div>
@@ -101,7 +101,7 @@ def render_page_header(badge: str, title: str, subtitle: str) -> None:
 
 
 def render_chart_caption(text: str) -> None:
-    """Render a clear explanatory note directly below an interactive chart."""
+    """Render a high-contrast explanatory caption below an interactive chart."""
     st.markdown(
         f'<div class="chart-caption-box">{html.escape(text)}</div>',
         unsafe_allow_html=True,
