@@ -113,19 +113,31 @@ def load_chronos_pipeline(
     cuda_ok = bool(prefer_gpu and torch.cuda.is_available())
     device_map = "cuda" if cuda_ok else "cpu"
 
+    load_kwargs: Dict[str, Any] = {"device_map": device_map}
+    # On CPU-only Linux containers (e.g., Streamlit Community Cloud), load weights in bfloat16
+    # to halve model RAM footprint while keeping numerical parity cleanly within memory limits.
+    if device_map == "cpu" and os.name != "nt":
+        load_kwargs["dtype"] = torch.bfloat16
+
     t_load0 = time.perf_counter()
     if has_snapshot:
         try:
             pipeline = Chronos2Pipeline.from_pretrained(
                 checkpoint_id,
-                device_map=device_map,
                 local_files_only=True,
+                **load_kwargs,
             )
         except Exception:
             os.environ.pop("HF_HUB_OFFLINE", None)
-            pipeline = Chronos2Pipeline.from_pretrained(checkpoint_id, device_map=device_map)
+            try:
+                pipeline = Chronos2Pipeline.from_pretrained(checkpoint_id, **load_kwargs)
+            except Exception:
+                pipeline = Chronos2Pipeline.from_pretrained(checkpoint_id, device_map=device_map)
     else:
-        pipeline = Chronos2Pipeline.from_pretrained(checkpoint_id, device_map=device_map)
+        try:
+            pipeline = Chronos2Pipeline.from_pretrained(checkpoint_id, **load_kwargs)
+        except Exception:
+            pipeline = Chronos2Pipeline.from_pretrained(checkpoint_id, device_map=device_map)
 
     load_seconds = round(time.perf_counter() - t_load0, 3)
 

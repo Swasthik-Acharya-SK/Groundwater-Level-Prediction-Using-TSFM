@@ -184,15 +184,18 @@ def test_stage_f6_all_edge_cases() -> None:
     assert val_tail.report.backtest_suitability in {"UNAVAILABLE", "LIMITED"}
 
 
-def test_requirements_and_startup_untouched() -> None:
+def test_requirements_and_startup_cpu_cloud() -> None:
     req_txt = (_WEBSITE_ROOT / "requirements.txt").read_text(encoding="utf-8")
-    assert "torch" not in req_txt.lower()
-    assert "chronos" not in req_txt.lower()
-    assert "transformers" not in req_txt.lower()
+    assert "https://download.pytorch.org/whl/cpu" in req_txt
+    assert "+cpu" in req_txt and "+cu" not in req_txt
+    assert "chronos-forecasting==" in req_txt
+    assert "streamlit==1.69.0" in req_txt
+    root_req = (_WEBSITE_ROOT.parent / "requirements.txt").read_text(encoding="utf-8")
+    assert "# torch>=2.2.0" in root_req
 
 
 if __name__ == "__main__":
     test_full_workflows_daily_weekly_monthly()
     test_stage_f6_all_edge_cases()
-    test_requirements_and_startup_untouched()
+    test_requirements_and_startup_cpu_cloud()
     print("[PASS] All Stage F6 E2E workflow, edge-case, and preservation tests passed (3/3 suites).")
