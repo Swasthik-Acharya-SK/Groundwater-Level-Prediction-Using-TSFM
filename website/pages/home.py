@@ -127,8 +127,10 @@ def render_home_page() -> None:
                     <div style="font-family:'JetBrains Mono',monospace;font-size:0.72rem;letter-spacing:0.08em;text-transform:uppercase;color:#67e8f9;font-weight:600;">
                         Benchmark Leader Telemetry
                     </div>
-                    <div class="hero-orb" style="width:146px;height:146px;margin:0.85rem auto;">
-                        <div class="orb-core" style="width:40px;height:40px;"></div>
+                    <div class="hero-orb" style="width:154px;height:154px;margin:0.85rem auto;">
+                        <div class="orb-ring"></div>
+                        <div class="orb-ring two"></div>
+                        <div class="orb-core" style="width:42px;height:42px;"></div>
                     </div>
                     <div style="width:100%;">
                         <div style="font-size:1.05rem;font-weight:700;color:#ffffff;margin-bottom:0.2rem;">

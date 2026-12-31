@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import streamlit as st
+import streamlit.components.v1 as components
 
 
 def inject_dashboard_css() -> None:
@@ -67,11 +68,22 @@ def inject_dashboard_css() -> None:
         }
 
         section[data-testid="stMain"] {
+            position: relative;
+            z-index: 1;
             flex: 1 1 0% !important;
             min-width: 0 !important;
             max-width: 100% !important;
             overflow-x: hidden !important;
             background: transparent !important;
+        }
+
+        [data-testid="stElementContainer"]:has(iframe[height="0"]),
+        iframe[height="0"] {
+            display: none !important;
+            height: 0 !important;
+            min-height: 0 !important;
+            margin: 0 !important;
+            padding: 0 !important;
         }
 
         [data-testid="stMainBlockContainer"], .block-container {
@@ -110,25 +122,60 @@ def inject_dashboard_css() -> None:
 
         .gw-glow {
             position: fixed;
-            width: 420px;
-            height: 420px;
+            width: 440px;
+            height: 440px;
             border-radius: 50%;
-            filter: blur(100px);
-            opacity: 0.11;
+            filter: blur(105px);
+            opacity: 0.13;
             pointer-events: none;
             z-index: 0;
+            will-change: transform;
         }
 
         .gw-glow-one {
             background: #2563eb;
             top: -150px;
             left: -100px;
+            animation: gwGlowDriftOne 18s ease-in-out infinite alternate;
         }
 
         .gw-glow-two {
             background: #06b6d4;
             right: -150px;
             top: 35%;
+            animation: gwGlowDriftTwo 22s ease-in-out infinite alternate;
+        }
+
+        #gw-particles {
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        #gw-scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 2.5px;
+            width: 0%;
+            z-index: 9999;
+            pointer-events: none;
+            background: linear-gradient(90deg, #3b82f6, #22d3ee, #60a5fa);
+            box-shadow: 0 0 12px rgba(34, 211, 238, 0.55);
+            transition: width 0.08s linear;
+        }
+
+        @keyframes gwGlowDriftOne {
+            0% { transform: translate(0px, 0px) scale(1); }
+            100% { transform: translate(75px, 55px) scale(1.12); }
+        }
+
+        @keyframes gwGlowDriftTwo {
+            0% { transform: translate(0px, 0px) scale(1); }
+            100% { transform: translate(-70px, -60px) scale(1.14); }
         }
 
         /* Compact desktop sidebar & responsive collapse */
@@ -353,6 +400,12 @@ def inject_dashboard_css() -> None:
             border-radius: 999px;
             background: var(--emerald);
             box-shadow: 0 0 10px var(--emerald);
+            animation: gwPulseDot 2.4s ease-in-out infinite;
+        }
+
+        @keyframes gwPulseDot {
+            0%, 100% { transform: scale(1); box-shadow: 0 0 10px rgba(52, 211, 153, 0.85); }
+            50% { transform: scale(1.22); box-shadow: 0 0 18px rgba(52, 211, 153, 1); }
         }
 
         .hero-title {
@@ -395,13 +448,13 @@ def inject_dashboard_css() -> None:
             margin: 0.5rem auto;
             border-radius: 50%;
             background:
-                radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.22), transparent 8%),
+                radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.24), transparent 8%),
                 radial-gradient(circle at center, #2563eb 0%, #102a68 42%, #050b18 76%);
             box-shadow:
-                0 0 36px rgba(37, 99, 235, 0.34),
-                0 0 80px rgba(34, 211, 238, 0.14),
+                0 0 36px rgba(37, 99, 235, 0.38),
+                0 0 85px rgba(34, 211, 238, 0.16),
                 inset -20px -24px 44px rgba(0, 0, 0, 0.68),
-                inset 8px 8px 28px rgba(255, 255, 255, 0.07);
+                inset 8px 8px 28px rgba(255, 255, 255, 0.08);
             animation: gwOrbFloat 6s ease-in-out infinite;
         }
 
@@ -409,16 +462,32 @@ def inject_dashboard_css() -> None:
         .hero-orb::after {
             content: "";
             position: absolute;
-            inset: -18px;
-            border: 1px solid rgba(96, 165, 250, 0.24);
+            inset: -16px;
+            border: 1px solid rgba(96, 165, 250, 0.28);
             border-radius: 50%;
             transform: rotateX(65deg) rotateZ(15deg);
         }
 
         .hero-orb::after {
-            inset: -34px;
-            border-color: rgba(34, 211, 238, 0.16);
+            inset: -30px;
+            border-color: rgba(34, 211, 238, 0.18);
             transform: rotateY(65deg) rotateZ(-15deg);
+        }
+
+        .orb-ring {
+            position: absolute;
+            inset: 18%;
+            border: 1px solid rgba(125, 211, 252, 0.34);
+            border-radius: 50%;
+            animation: gwOrbSpin 10s linear infinite;
+            pointer-events: none;
+        }
+
+        .orb-ring.two {
+            inset: 9%;
+            border-color: rgba(34, 211, 238, 0.24);
+            animation-duration: 14s;
+            animation-direction: reverse;
         }
 
         .orb-core {
@@ -430,12 +499,23 @@ def inject_dashboard_css() -> None:
             transform: translate(-50%, -50%);
             border-radius: 50%;
             background: radial-gradient(circle at 35% 30%, #e0f2fe, #22d3ee 28%, #1d4ed8 65%, #07101f);
-            box-shadow: 0 0 34px rgba(34, 211, 238, 0.55);
+            box-shadow: 0 0 36px rgba(34, 211, 238, 0.65);
         }
 
         @keyframes gwOrbFloat {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-10px); }
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-12px) rotate(2deg); }
+        }
+
+        @keyframes gwOrbSpin {
+            from { transform: rotateX(65deg) rotateZ(0deg); }
+            to { transform: rotateX(65deg) rotateZ(360deg); }
+        }
+
+        .tilt-card {
+            transform-style: preserve-3d;
+            will-change: transform;
+            transition: transform 0.18s ease, border-color 0.28s ease, box-shadow 0.28s ease;
         }
 
         /* KPI, Objective, Highlight & Country Cards */
@@ -720,17 +800,22 @@ def inject_dashboard_css() -> None:
             border-radius: 10px;
         }
 
-        /* Safe progressive scroll-reveal (defaults visible unless gw-reveal-ready active) */
+        /* Portfolio progressive scroll-reveal (defaults visible unless gw-reveal-ready active) */
         html.gw-reveal-ready .reveal {
             opacity: 0;
-            transform: translateY(20px);
-            transition: opacity 0.65s ease, transform 0.65s ease;
+            transform: translateY(28px);
+            transition: opacity 0.78s cubic-bezier(0.22, 1, 0.36, 1), transform 0.78s cubic-bezier(0.22, 1, 0.36, 1);
+            will-change: opacity, transform;
         }
 
         html.gw-reveal-ready .reveal.visible {
             opacity: 1;
             transform: translateY(0);
         }
+
+        html.gw-reveal-ready .reveal[data-reveal-delay="1"] { transition-delay: 70ms; }
+        html.gw-reveal-ready .reveal[data-reveal-delay="2"] { transition-delay: 140ms; }
+        html.gw-reveal-ready .reveal[data-reveal-delay="3"] { transition-delay: 210ms; }
 
         /* Accessibility focus & reduced motion */
         a:focus-visible,
@@ -765,17 +850,25 @@ def inject_dashboard_css() -> None:
 
 def inject_portfolio_effects() -> None:
     """
-    Mount subtle background grid/glow nodes and safe scroll-reveal observer onto document.
-    Respects `prefers-reduced-motion` and guarantees `.reveal` elements never stay invisible on Streamlit reruns.
+    Mount portfolio-matched moving particle field, glowing orb/backdrop, 3D card tilt,
+    top scroll progress bar, and genuine scroll-triggered upward fade-in reveals.
+    Executes via zero-height component iframe targeting same-origin parent document cleanly.
     """
-    st.html(
+    components.html(
         """
-        <div id="gw-effects-mount" style="display:none;"></div>
         <script>
         (() => {
-            const pDoc = document;
-            const win = window;
-            if (!pDoc) return;
+            let win = window;
+            let pDoc = document;
+            try {
+                if (window.parent && window.parent !== window && window.parent.document) {
+                    win = window.parent;
+                    pDoc = window.parent.document;
+                }
+            } catch (err) {
+                return;
+            }
+            if (!pDoc || !pDoc.documentElement) return;
 
             const reduced = win.matchMedia && win.matchMedia("(prefers-reduced-motion: reduce)").matches;
             const rootEl = pDoc.documentElement;
@@ -785,17 +878,130 @@ def inject_portfolio_effects() -> None:
                 rootEl.classList.remove("gw-reveal-ready");
             }
 
-            // Inject ambient grid & glow backdrop once inside main app view
-            const appView = pDoc.querySelector('[data-testid="stAppViewContainer"]');
+            // 1. Mount ambient grid, breathing glows, moving particle canvas, and scroll bar
+            const appView = pDoc.querySelector('[data-testid="stAppViewContainer"]') || pDoc.body;
             if (appView && !pDoc.getElementById("gw-ambient-backdrop")) {
                 const wrap = pDoc.createElement("div");
                 wrap.id = "gw-ambient-backdrop";
                 wrap.innerHTML =
                     '<div class="gw-bg-grid"></div>' +
                     '<div class="gw-glow gw-glow-one"></div>' +
-                    '<div class="gw-glow gw-glow-two"></div>';
+                    '<div class="gw-glow gw-glow-two"></div>' +
+                    '<canvas id="gw-particles"></canvas>' +
+                    '<div id="gw-scroll-progress"></div>';
                 appView.prepend(wrap);
             }
+
+            // 2. Portfolio moving particle field animation (matches Swasthik-Acharya-portfolio)
+            if (!reduced && !win.__gwParticlesStarted) {
+                const canvas = pDoc.getElementById("gw-particles");
+                if (canvas && canvas.getContext) {
+                    win.__gwParticlesStarted = true;
+                    const ctx = canvas.getContext("2d");
+                    let particles = [];
+
+                    const resizeParticles = () => {
+                        canvas.width = win.innerWidth || 1366;
+                        canvas.height = win.innerHeight || 900;
+                    };
+
+                    const initParticles = () => {
+                        particles = [];
+                        const count = Math.min(72, Math.max(24, Math.floor((canvas.width || 1200) / 18)));
+                        for (let i = 0; i < count; i++) {
+                            particles.push({
+                                x: Math.random() * canvas.width,
+                                y: Math.random() * canvas.height,
+                                size: Math.random() * 1.9 + 0.5,
+                                speedX: (Math.random() - 0.5) * 0.35,
+                                speedY: (Math.random() - 0.5) * 0.35,
+                                opacity: Math.random() * 0.5 + 0.14,
+                            });
+                        }
+                    };
+
+                    const drawParticles = () => {
+                        if (!pDoc.body.contains(canvas)) {
+                            win.__gwParticlesStarted = false;
+                            return;
+                        }
+                        ctx.clearRect(0, 0, canvas.width, canvas.height);
+                        for (let i = 0; i < particles.length; i++) {
+                            const p = particles[i];
+                            p.x += p.speedX;
+                            p.y += p.speedY;
+                            if (p.x < 0) p.x = canvas.width;
+                            if (p.x > canvas.width) p.x = 0;
+                            if (p.y < 0) p.y = canvas.height;
+                            if (p.y > canvas.height) p.y = 0;
+
+                            ctx.beginPath();
+                            ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+                            ctx.fillStyle = `rgba(96, 165, 250, ${p.opacity})`;
+                            ctx.fill();
+                        }
+                        win.requestAnimationFrame(drawParticles);
+                    };
+
+                    resizeParticles();
+                    initParticles();
+                    win.requestAnimationFrame(drawParticles);
+
+                    if (!win.__gwParticlesResizeBound) {
+                        win.__gwParticlesResizeBound = true;
+                        win.addEventListener("resize", () => {
+                            resizeParticles();
+                            initParticles();
+                        });
+                    }
+                }
+            }
+
+            // 3. Portfolio 3D card tilt on desktop hover
+            const bindTiltCards = () => {
+                if (reduced) return;
+                const cards = pDoc.querySelectorAll(
+                    ".hero-card, .kpi-card, .highlight-card, .objective-card, .country-card, .glass-panel, [data-testid='stVerticalBlockBorderWrapper']"
+                );
+                cards.forEach((card) => {
+                    if (card.dataset.gwTiltBound === "1") return;
+                    // Never tilt containers holding interactive Plotly/Folium maps
+                    if (card.matches("[data-testid='stVerticalBlockBorderWrapper']") && card.querySelector(".js-plotly-plot, iframe")) {
+                        return;
+                    }
+                    card.dataset.gwTiltBound = "1";
+                    card.classList.add("tilt-card");
+                    card.addEventListener("mousemove", (event) => {
+                        if ((win.innerWidth || 1024) < 768) return;
+                        const rect = card.getBoundingClientRect();
+                        if (!rect.width || !rect.height) return;
+                        const x = event.clientX - rect.left;
+                        const y = event.clientY - rect.top;
+                        const cx = rect.width / 2;
+                        const cy = rect.height / 2;
+                        const rx = ((y - cy) / cy) * -3;
+                        const ry = ((x - cx) / cx) * 3;
+                        card.style.transform = `perspective(1000px) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg) translateY(-3px)`;
+                    });
+                    card.addEventListener("mouseleave", () => {
+                        card.style.transform = "perspective(1000px) rotateX(0deg) rotateY(0deg) translateY(0)";
+                    });
+                });
+            };
+
+            // 4. Genuine scroll-reveal animations (triggers as user scrolls stMain or window)
+            const tagRevealTargets = () => {
+                pDoc.querySelectorAll(
+                    ".section-heading, .kpi-card, .hero-card, .highlight-card, .objective-card, .country-card, .glass-panel, [data-testid='stPlotlyChart']"
+                ).forEach((el, idx) => {
+                    if (!el.classList.contains("reveal")) {
+                        el.classList.add("reveal");
+                    }
+                    if (!el.hasAttribute("data-reveal-delay")) {
+                        el.setAttribute("data-reveal-delay", String(idx % 4));
+                    }
+                });
+            };
 
             const markVisibleSafe = (el) => {
                 if (el && !el.classList.contains("visible")) {
@@ -807,8 +1013,29 @@ def inject_portfolio_effects() -> None:
                 pDoc.querySelectorAll(".reveal").forEach(markVisibleSafe);
             };
 
+            const findScrollContainer = () => {
+                let cur = pDoc.querySelector('[data-testid="stMainBlockContainer"]') || pDoc.querySelector('section[data-testid="stMain"]');
+                while (cur && cur !== pDoc.body && cur !== pDoc.documentElement) {
+                    if (cur.scrollHeight > cur.clientHeight + 20) return cur;
+                    cur = cur.parentElement;
+                }
+                return pDoc.scrollingElement || pDoc.documentElement;
+            };
+
+            const updateScrollProgress = () => {
+                const bar = pDoc.getElementById("gw-scroll-progress");
+                if (!bar) return;
+                const scroller = findScrollContainer();
+                const top = scroller === pDoc.documentElement ? (win.scrollY || scroller.scrollTop || 0) : (scroller.scrollTop || 0);
+                const max = Math.max(0, (scroller.scrollHeight || 0) - (scroller.clientHeight || win.innerHeight || 900));
+                const pct = max > 0 ? Math.min(100, Math.max(0, (top / max) * 100)) : 0;
+                bar.style.width = `${pct.toFixed(1)}%`;
+            };
+
             if (reduced || typeof IntersectionObserver === "undefined") {
+                tagRevealTargets();
                 revealAllNow();
+                bindTiltCards();
                 return;
             }
 
@@ -822,38 +1049,76 @@ def inject_portfolio_effects() -> None:
                             }
                         }
                     },
-                    { threshold: 0.04, rootMargin: "40px 0px" }
+                    { threshold: 0.06, rootMargin: "0px 0px -24px 0px" }
                 );
             }
 
             const scanRevealTargets = () => {
+                tagRevealTargets();
                 const vh = win.innerHeight || 900;
                 pDoc.querySelectorAll(".reveal").forEach((el) => {
                     if (el.classList.contains("visible")) return;
                     const rect = el.getBoundingClientRect();
-                    if (rect.top < vh + 60) {
+                    if (rect.top < vh - 16) {
                         markVisibleSafe(el);
-                    } else {
+                        win.__gwRevealObserver.unobserve(el);
+                    } else if (el.dataset.gwObserved !== "1") {
+                        el.dataset.gwObserved = "1";
                         win.__gwRevealObserver.observe(el);
                     }
                 });
             };
 
-            scanRevealTargets();
+            const attachScrollListeners = () => {
+                [
+                    pDoc.querySelector('[data-testid="stAppViewContainer"]'),
+                    pDoc.querySelector('section[data-testid="stMain"]'),
+                ].forEach((el) => {
+                    if (el && el.dataset.gwScrollBound !== "1") {
+                        el.dataset.gwScrollBound = "1";
+                        el.addEventListener("scroll", () => {
+                            scanRevealTargets();
+                            updateScrollProgress();
+                        }, { passive: true });
+                    }
+                });
+                if (!win.__gwDocScrollBound) {
+                    win.__gwDocScrollBound = true;
+                    pDoc.addEventListener("scroll", () => {
+                        scanRevealTargets();
+                        updateScrollProgress();
+                    }, { passive: true, capture: true });
+                    win.addEventListener("scroll", () => {
+                        scanRevealTargets();
+                        updateScrollProgress();
+                    }, { passive: true });
+                }
+            };
 
-            // Observe React DOM updates on Streamlit interactions and tab switches
+            // Run immediately on paint & next animation frame so visible fold animates smoothly
+            win.requestAnimationFrame(() => {
+                scanRevealTargets();
+                bindTiltCards();
+                attachScrollListeners();
+                updateScrollProgress();
+            });
+
+            // Re-scan dynamically on Streamlit page switches and widget updates
             if (!win.__gwMutationObserver) {
                 const target = pDoc.querySelector('[data-testid="stMain"]') || pDoc.body;
                 win.__gwMutationObserver = new MutationObserver(() => {
-                    scanRevealTargets();
+                    win.requestAnimationFrame(() => {
+                        scanRevealTargets();
+                        bindTiltCards();
+                        attachScrollListeners();
+                        updateScrollProgress();
+                    });
                 });
                 win.__gwMutationObserver.observe(target, { childList: true, subtree: true });
             }
-
-            // Hard safeguard so delayed panels or tab switches never stay hidden
-            setTimeout(revealAllNow, 650);
         })();
         </script>
         """,
-        unsafe_allow_javascript=True,
+        height=0,
+        width=0,
     )
