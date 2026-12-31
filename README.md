@@ -3,6 +3,7 @@
 **Full Title:** *Groundwater Level Prediction Using Time Series Foundation Models: Accuracy and Prediction-Interval Calibration for Daily Forecasts at Lead Times from One Week to One Year*  
 **Academic Context:** BCS586 Mini Project — Department of Computer Science and Engineering, Shri Madhwa Vadiraja Institute of Technology and Management (SMVITM), Bantakal  
 **Project Group:** Group No. 41 (Shravan Shetty, Shreyas Bhat, Swasthik Acharya, Vishnu Prasad) | **Guide:** Dr. Surajit Deb Barma  
+**Live Website:** [Groundwater TSFM Research Dashboard (Streamlit Community Cloud)](https://groundwater-level-prediction-using-tsfm-fmxtl8bercmlriumrdban4.streamlit.app/)  
 
 ---
 
@@ -55,6 +56,7 @@ All groundwater records come from the public [Groundwater Time Series Modelling 
 - `reports/Final_Artifact_Inventory.csv` — Complete workspace artifact inventory (`1,108+` project files).
 - `presentation/Groundwater_TSFM_Final_Presentation.pptx` — 19-slide 16:9 final project defense presentation embedding 17 genuine 300-DPI research figures.
 - `notebooks/10_Final_Research_Consolidation.ipynb` — Final executed academic consolidation & sign-off notebook.
+- `website/app.py` — 6-page interactive Streamlit research demonstration website ([Live Deployment](https://groundwater-level-prediction-using-tsfm-fmxtl8bercmlriumrdban4.streamlit.app/)) covering Home Overview, Country & Well Map, Forecast Dashboard, 10-Model Comparison, Evaluation Dashboard, and Custom Groundwater Prediction (`Chronos-2` CSV upload).
 
 ---
 
