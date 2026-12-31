@@ -73,8 +73,14 @@ def inject_dashboard_css() -> None:
             flex: 1 1 0% !important;
             min-width: 0 !important;
             max-width: 100% !important;
+            animation: gwDashboardFadeIn 0.45s ease-out both;
             overflow-x: hidden !important;
             background: transparent !important;
+        }
+
+        @keyframes gwDashboardFadeIn {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
         }
 
         [data-testid="stElementContainer"]:has(iframe[height="0"]),
@@ -869,6 +875,9 @@ def inject_portfolio_effects() -> None:
                 return;
             }
             if (!pDoc || !pDoc.documentElement) return;
+            if (pDoc.body) {
+                pDoc.body.classList.remove("gw-intro-exiting");
+            }
 
             const reduced = win.matchMedia && win.matchMedia("(prefers-reduced-motion: reduce)").matches;
             const rootEl = pDoc.documentElement;

@@ -20,6 +20,7 @@ class DataPaths:
     unified_test_predictions: Path = REPO_ROOT / "results" / "tables" / "step08_unified_test_predictions.csv"
     calibrated_test_predictions: Path = REPO_ROOT / "results" / "tables" / "step09c_calibrated_test_predictions.csv"
     final_results_summary: Path = REPO_ROOT / "reports" / "Final_Results_Summary.csv"
+    intro_video: Path = REPO_ROOT / "assets" / "groundwater_intro.mp4"
 
     def processed_well_file(self, well: str) -> Path:
         return self.processed_dir / f"{well}_full_processed.csv"
@@ -28,6 +29,8 @@ class DataPaths:
 PATHS = DataPaths()
 
 
+PROJECT_BRAND_TITLE: str = "GROUNDWATER INTELLIGENCE"
+PROJECT_BRAND_SUBTITLE: str = "Time-Series Foundation Models for Groundwater Level Prediction"
 PROJECT_TITLE: str = (
     "Groundwater Level Prediction Using Time Series Foundation Models: "
     "Accuracy and Prediction-Interval Calibration for Daily Forecasts "

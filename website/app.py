@@ -11,6 +11,7 @@ _WEBSITE_ROOT = Path(__file__).resolve().parent
 if str(_WEBSITE_ROOT) not in sys.path:
     sys.path.insert(0, str(_WEBSITE_ROOT))
 
+from components.intro import render_cinematic_intro  # noqa: E402
 from components.styles import inject_dashboard_css, inject_portfolio_effects  # noqa: E402
 from config import ACADEMIC_CONTEXT  # noqa: E402
 from pages.country_dashboard import render_country_dashboard  # noqa: E402
@@ -31,6 +32,13 @@ st.set_page_config(
 
 
 def main() -> None:
+    if "gw_intro_completed" not in st.session_state:
+        st.session_state["gw_intro_completed"] = False
+
+    if not st.session_state["gw_intro_completed"]:
+        if render_cinematic_intro():
+            return
+
     inject_dashboard_css()
     inject_portfolio_effects()
 
